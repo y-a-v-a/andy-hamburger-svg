@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Pop art illustration of Andy Warhol taking a bite out of a hamburger">
+  <title>Andy Warhol Eating a Hamburger</title>
+  <desc>A flat, Pop-Art styled SVG homage. Warhol in his signature silver wig and shades holds a brightly colored burger. A bite mark reveals his deadpan expression underneath, set against a four-color silkscreen grid.</desc>
+
+  <defs>
+    <!-- Subtle halftone dot pattern for the print texture -->
+    <pattern id="halftone" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#111" />
+    </pattern>
+
+    <!-- The bite mask: white keeps the art, black punches a hole through the burger -->
+    <mask id="biteMark" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="600">
+      <rect x="0" y="0" width="600" height="600" fill="white" />
+      <circle cx="306" cy="314" r="23" fill="black" />
+      <circle cx="328" cy="326" r="18" fill="black" />
+      <circle cx="299" cy="331" r="16" fill="black" />
+    </mask>
+  </defs>
+
+  <!-- 1. The 2x2 Pop-Art Grid Background -->
+  <rect x="0" y="0" width="300" height="300" fill="#00AEEF" />
+  <rect x="300" y="0" width="300" height="300" fill="#EC008C" />
+  <rect x="0" y="300" width="300" height="300" fill="#FFF200" />
+  <rect x="300" y="300" width="300" height="300" fill="#8DC63F" />
+  
+  <!-- Silkscreen texture over the background -->
+  <rect x="0" y="0" width="600" height="600" fill="url(#halftone)" opacity="0.10" />
+
+  <!-- 2. Body & Iconic Black Turtleneck -->
+  <path d="M 140 600 L 140 490 Q 300 425 460 490 L 460 600 Z" fill="#111" />
+  <rect x="270" y="395" width="60" height="70" fill="#F5F0E6" stroke="#111" stroke-width="4" />
+
+  <!-- 3. Head (with a deliberate magenta screen-printing misregistration) -->
+  <rect x="235" y="185" width="140" height="220" rx="32" fill="#EC008C" opacity="0.85" />
+  <rect x="230" y="180" width="140" height="220" rx="32" fill="#F5F0E6" stroke="#111" stroke-width="4" />
+
+  <!-- 4. The Silver Wig (jagged, deliberately unnatural) -->
+  <path d="M 225 212 
+           L 234 148 L 252 172 L 268 124 L 283 160 
+           L 305 114 L 318 156 L 342 120 L 353 164 
+           L 373 138 L 376 212 
+           Q 300 196 225 212 Z" 
+        fill="#E2E2E2" stroke="#111" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 268 130 L 262 185 M 305 120 L 302 190 M 342 126 L 348 185" 
+        stroke="#B0B0B0" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- 5. Dark Shades -->
+  <rect x="243" y="246" width="48" height="34" rx="7" fill="#111" />
+  <rect x="309" y="246" width="48" height="34" rx="7" fill="#111" />
+  <line x1="291" y1="256" x2="309" y2="256" stroke="#111" stroke-width="7" />
+  <path d="M 250 252 l 10 0 l -14 20 l -4 0 z" fill="#fff" opacity="0.25" /> <!-- lens glint -->
+
+  <!-- 6. The Deadpan Mouth (drawn BEHIND the burger, revealed by the bite mask) -->
+  <path d="M 292 330 Q 302 336 312 330" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" />
+  <circle cx="316" cy="333" r="2.5" fill="#E53935" /> <!-- tiny ketchup smudge -->
+
+  <!-- 7. THE HAMBURGER (Masked to show the bite) -->
+  <g mask="url(#biteMark)" stroke="#111" stroke-width="4" stroke-linejoin="round">
+    <!-- Top Bun -->
+    <path d="M 212 362 Q 300 292 388 362 Z" fill="#E89C4A" />
+    
+    <!-- Sesame Seeds -->
+    <g fill="#FFF8E1" stroke="none">
+      <ellipse cx="262" cy="330" rx="5" ry="2.5" transform="rotate(-25 262 330)" />
+      <ellipse cx="300" cy="315" rx="5" ry="2.5" transform="rotate(10 300 315)" />
+      <ellipse cx="340" cy="328" rx="5" ry="2.5" transform="rotate(30 340 328)" />
+      <ellipse cx="282" cy="345" rx="5" ry="2.5" transform="rotate(-10 282 345)" />
+      <ellipse cx="358" cy="348" rx="5" ry="2.5" transform="rotate(15 358 348)" />
+    </g>
+    
+    <!-- Wavy Lettuce -->
+    <path d="M 208 362 Q 225 378 242 362 T 276 362 T 310 362 T 344 362 T 378 362 L 392 362 L 392 374 L 208 374 Z" fill="#4CAF50" />
+    
+    <!-- Tomato -->
+    <rect x="212" y="372" width="176" height="15" fill="#E53935" />
+    
+    <!-- Dripping Cheese -->
+    <path d="M 210 385 L 390 385 L 390 398 L 362 398 L 346 412 L 330 398 L 280 398 L 264 410 L 248 398 L 210 398 Z" fill="#FFD700" />
+    
+    <!-- Patty -->
+    <rect x="209" y="396" width="182" height="26" rx="9" fill="#5D4037" />
+    
+    <!-- Bottom Bun -->
+    <path d="M 212 420 Q 300 454 388 420 Z" fill="#D9833B" />
+  </g>
+
+  <!-- 8. Floating Crumbs -->
+  <g fill="#E89C4A" stroke="#111" stroke-width="1.5">
+    <circle cx="332" cy="300" r="4" />
+    <circle cx="345" cy="292" r="2.5" />
+    <circle cx="325" cy="288" r="3" />
+  </g>
+
+  <!-- 9. Hands gripping the burger (drawn last so they sit in front) -->
+  <g fill="#F5F0E6" stroke="#111" stroke-width="4" stroke-linejoin="round">
+    <path d="M 165 490 Q 185 425 222 412 Q 240 418 236 438 Q 202 452 196 492 Z" />
+    <path d="M 435 490 Q 415 425 378 412 Q 360 418 364 438 Q 398 452 404 492 Z" />
+  </g>
+  <!-- Finger creases -->
+  <g stroke="#111" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 205 428 Q 218 424 228 428" />
+    <path d="M 200 438 Q 214 434 226 438" />
+    <path d="M 395 428 Q 382 424 372 428" />
+    <path d="M 400 438 Q 386 434 374 438" />
+  </g>
+
+  <!-- 10. The Signature -->
+  <text x="525" y="568" font-family="'Brush Script MT', cursive, sans-serif" font-size="26" fill="#111" transform="rotate(-6 525 568)" opacity="0.8">Andy</text>
+</svg>

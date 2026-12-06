@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <!-- 배경 -->
+  <rect width="500" height="500" fill="#fafafa"/>
+  <!-- 앤디 워홀 스타일 헤어스타일 (검은 색 덩어리) -->
+  <path d="M150 200 C120 150, 180 130, 200 150 C220 170, 190 230, 170 210 Z" fill="#000"/>
+  <path d="M250 180 C260 130, 300 120, 330 150 C360 180, 340 220, 310 200 Z" fill="#000"/>
+  <!-- 얼굴 윤곽 -->
+  <ellipse cx="210" cy="250" rx="80" ry="100" fill="#ffccbc" stroke="#333" stroke-width="2"/>
+  <!-- 눈 (검은 안경) -->
+  <rect x="180" y="230" width="20" height="12" fill="#000"/>
+  <rect x="220" y="230" width="20" height="12" fill="#000"/>
+  <!-- 입 (웃는 모양) -->
+  <path d="M190 300 Q210 330 230 300" stroke="#333" stroke-width="4" fill="none"/>
+  <!-- 몸통 (티셔츠) -->
+  <path d="M130 350 L200 380 L270 350 Z" fill="#fff5e0" stroke="#333" stroke-width="2"/>
+  <!-- 팔 -->
+  <path d="M130 350 C100 340, 80 320, 80 300" fill="none" stroke="#333" stroke-width="8"/>
+  <path d="M270 350 C300 340, 320 320, 320 300" fill="none" stroke="#333" stroke-width="8"/>
+  <!-- 햄버거 -->
+  <g transform="translate(80,300) scale(1.2)">
+    <path d="M0 0 h100 v30 h-100 Z" fill="#c04000"/> <!-- 아래 빵 -->
+    <path d="M10 5 h80 v15 h-80 Z" fill="#e8a94e"/> <!-- 패티 -->
+    <path d="M20 10 h60 v5 h-60 Z" fill="#ffdab0"/> <!-- 치즈 -->
+    <path d="M0 30 h100 v20 h-100 Z" fill="#c04000"/> <!-- 위 빵 -->
+    <ellipse cx="30" cy="15" rx="5" ry="2" fill="#ffd1a1"/> <!-- 피클 -->
+    <ellipse cx="80" cy="15" rx="5" ry="2" fill="#ffd1a1"/>
+  </g>
+</svg>

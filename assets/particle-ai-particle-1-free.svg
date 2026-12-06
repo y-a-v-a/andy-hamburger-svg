@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+  <defs>
+    <!-- Pop Art Halftone Dot Pattern -->
+    <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#000" opacity="0.15" />
+      <circle cx="7" cy="7" r="2" fill="#000" opacity="0.15" />
+    </pattern>
+    
+    <!-- Glow Filter for Pop Art Effect -->
+    <filter id="popShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="8" stdDeviation="0" flood-color="#00FFFF" />
+      <feDropShadow dx="-8" dy="-8" stdDeviation="0" flood-color="#FF00FF" />
+    </filter>
+  </defs>
+
+  <!-- Background: Warhol-style 4 Quadrant Pop Art Grid -->
+  <rect x="0" y="0" width="250" height="300" fill="#FF2A75" />
+  <rect x="250" y="0" width="250" height="300" fill="#00E5FF" />
+  <rect x="0" y="300" width="250" height="300" fill="#FFD700" />
+  <rect x="250" y="300" width="250" height="300" fill="#FF4500" />
+  
+  <!-- Halftone Overlay on Background -->
+  <rect x="0" y="0" width="500" height="600" fill="url(#halftone)" />
+
+  <!-- Pop Art Offset Shadow for the Figure -->
+  <path d="M 180 120 C 280 100, 360 180, 340 300 C 360 420, 280 480, 220 500 C 140 510, 100 400, 120 280 Z" fill="#FF00FF" opacity="0.6" transform="translate(15, 15)" />
+
+  <!-- Warhol's Face Base -->
+  <path d="M 160 140 C 240 110, 320 160, 310 280 C 310 400, 240 480, 180 480 C 120 480, 100 380, 120 280 C 130 190, 140 160, 160 140 Z" fill="#FCE4C7" stroke="#000" stroke-width="8" />
+
+  <!-- Iconic Platinum Wig / Hair -->
+  <path d="M 120 180 L 90 80 L 140 120 L 160 60 L 200 110 L 240 50 L 270 110 L 320 70 L 340 130 L 380 120 L 350 190 L 340 240 L 310 200 L 310 140 L 240 100 L 160 140 L 130 200 Z" fill="#E8E8E8" stroke="#000" stroke-width="8" stroke-linejoin="round" />
+  
+  <!-- Hair Shadows for Depth -->
+  <path d="M 140 120 L 160 60 L 180 100 L 200 110 L 240 50 L 250 90 L 270 110 L 320 70 L 330 100 L 340 130 L 350 190 L 340 160 L 310 130 L 260 90 L 200 130 L 160 140 Z" fill="#B0B0B0" />
+
+  <!-- Thick-Rimmed Glasses -->
+  <rect x="130" y="220" width="70" height="60" rx="15" fill="none" stroke="#000" stroke-width="12" />
+  <rect x="240" y="220" width="70" height="60" rx="15" fill="none" stroke="#000" stroke-width="12" />
+  
+  <!-- Glasses Bridge -->
+  <line x1="200" y1="250" x2="240" y2="250" stroke="#000" stroke-width="12" />
+  
+  <!-- Tinted Lenses -->
+  <rect x="136" y="226" width="58" height="48" rx="10" fill="#001F3F" opacity="0.85" />
+  <rect x="246" y="226" width="58" height="48" rx="10" fill="#001F3F" opacity="0.85" />
+  
+  <!-- Eye Highlights (Pop Art Style) -->
+  <circle cx="165" cy="250" r="6" fill="#FFF" />
+  <circle cx="275" cy="250" r="6" fill="#FFF" />
+
+  <!-- Nose -->
+  <path d="M 220 260 L 220 340 L 245 350" fill="none" stroke="#D0A080" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Open Mouth (Biting) -->
+  <ellipse cx="220" cy="410" rx="50" ry="30" fill="#8B0000" stroke="#000" stroke-width="6" />
+  
+  <!-- Teeth -->
+  <rect x="180" y="390" width="55" height="18" fill="#FFF" stroke="#000" stroke-width="4" />
+  <rect x="235" y="390" width="40" height="18" fill="#FFF" stroke="#000" stroke-width="4" />
+
+  <!-- HAMBURGER -->
+  
+  <!-- Bottom Bun -->
+  <path d="M 170 460 Q 240 490 300 460 L 300 450 Q 240 480 170 450 Z" fill="#D2A679" stroke="#000" stroke-width="6" stroke-linejoin="round" />
+  
+  <!-- Patty -->
+  <rect x="165" y="430" width="140" height="22" rx="10" fill="#4A2511" stroke="#000" stroke-width="6" />
+  
+  <!-- Melted Cheese -->
+  <path d="M 160 430 L 150 415 L 170 425 L 180 405 L 200 425 L 215 400 L 235 425 L 250 405 L 265 425 L 280 405 L 285 425 L 310 415 L 300 430 Z" fill="#FFC107" stroke="#000" stroke-width="6" stroke-linejoin="round" />
+  
+  <!-- Wavy Lettuce -->
+  <path d="M 155 420 Q 175 400 190 420 Q 210 400 225 420 Q 245 400 260 420 Q 280 400 295 420 Q 310 400 320 420" fill="none" stroke="#4CAF50" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 155 420 Q 175 400 190 420 Q 210 400 225 420 Q 245 400 260 420 Q 280 400 295 420 Q 310 400 320 420" fill="none" stroke="#2E7D32" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Top Bun -->
+  <path d="M 160 410 Q 240 320 320 410 Z" fill="#E6B873" stroke="#000" stroke-width="6" stroke-linejoin="round" />
+  
+  <!-- Sesame Seeds -->
+  <ellipse cx="210" cy="370" rx="6" ry="3" fill="#FFF" transform="rotate(-20 210 370)" />
+  <ellipse cx="250" cy="360" rx="6" ry="3" fill="#FFF" transform="rotate(15 250 360)" />
+  <ellipse cx="280" cy="380" rx="6" ry="3" fill="#FFF" transform="rotate(-10 280 380)" />
+  <ellipse cx="230" cy="390" rx="6" ry="3" fill="#FFF" transform="rotate(30 230 390)" />
+  <ellipse cx="180" cy="395" rx="6" ry="3" fill="#FFF" transform="rotate(-40 180 395)" />
+  <ellipse cx="260" cy="385" rx="6" ry="3" fill="#FFF" transform="rotate(5 260 385)" />
+
+  <!-- Hands Holding the Burger -->
+  <!-- Left Hand -->
+  <path d="M 120 480 Q 140 440 170 450 L 180 470 L 160 500 Z" fill="#FCE4C7" stroke="#000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Right Hand -->
+  <path d="M 320 480 Q 300 440 280 450 L 270 470 L 290 500 Z" fill="#FCE4C7" stroke="#000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- Warhol's Signature Style Details (Campbell's Soup Homage elements) -->
+  <circle cx="80" cy="100" r="15" fill="#FF0000" stroke="#000" stroke-width="4" />
+  <circle cx="420" cy="520" r="15" fill="#FF0000" stroke="#000" stroke-width="4" />
+  
+  <!-- Star / Sparkle motifs to enhance Pop Art feel -->
+  <path d="M 60 520 L 70 530 L 80 520 L 70 540 Z" fill="#FFF" />
+  <path d="M 430 80 L 440 90 L 450 80 L 440 100 Z" fill="#FFF" />
+
+</svg>

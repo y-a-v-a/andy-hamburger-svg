@@ -1,0 +1,72 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffcc99"/>
+      <stop offset="100%" style="stop-color:#ff9966"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" fill="#ffcc00"/>
+  
+  <!-- Warhol's body (blue suit, yellow shirt) -->
+  <rect x="140" y="200" width="120" height="170" fill="#0000ff"/>
+  <rect x="150" y="210" width="100" height="160" fill="#ffff00"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="160" rx="55" ry="70" fill="url(#skin)"/>
+  
+  <!-- Hair -->
+  <path d="M145 130 Q200 100 255 130 L260 165 Q200 155 140 165 Z" fill="#333333"/>
+  <path d="M140 165 Q200 155 260 165 L255 200 Q200 180 145 200 Z" fill="#333333"/>
+  
+  <!-- Glasses -->
+  <circle cx="175" cy="150" r="15" fill="#333333"/>
+  <circle cx="225" cy="150" r="15" fill="#333333"/>
+  <rect x="188" y="145" width="24" height="12" fill="#333333"/>
+  
+  <!-- Mouth -->
+  <path d="M180 175 Q200 185 220 175" stroke="#333333" stroke-width="3" fill="none"/>
+  
+  <!-- Hamburger -->
+  <ellipse cx="300" cy="250" rx="45" ry="30" fill="#8B4513"/>
+  <ellipse cx="300" cy="220" rx="45" ry="15" fill="#DAA520"/>
+  <ellipse cx="300" cy="270" rx="45" ry="12" fill="#DAA520"/>
+  
+  <!-- Burger toppings -->
+  <circle cx="285" cy="232" r="8" fill="#228B22"/>
+  <circle cx="315" cy="235" r="6" fill="#228B22"/>
+  
+  <!-- Arms -->
+  <path d="M160 230 Q130 250 140 300 L150 330 Q200 320 250 330 L260 300 Q270 250 240 230 Z" fill="#0000ff"/>
+  <path d="M240 230 Q270 250 260 300 L250 330 Q200 320 150 330 L140 300 Q130 250 170 230 Z" fill="#0000ff"/>
+  
+  <!-- Hands -->
+  <ellipse cx="145" cy="315" rx="18" ry="15" fill="url(#skin)"/>
+  <ellipse cx="255" cy="315" rx="18" ry="15" fill="url(#skin)"/>
+  
+  <!-- Burger in right hand -->
+  <rect x="220" y="250" width="60" height="60" fill="#ffcc00" opacity="0.8"/>
+  
+  <!-- Smile lines pop art style -->
+  <path d="M165 178 Q180 180 195 178" stroke="#cc0000" stroke-width="2" fill="none"/>
+  
+  <!-- Speech bubble -->
+  <path d="M280 100 Q320 80 360 100 Q360 120 330 120 Q320 130 290 120 Q280 110 280 100 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <path d="M300 120 L290 130 L310 130 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <text x="300" y="105" font-family="Arial" font-size="14" fill="#000000" text-anchor="middle">Pop!</text>
+  
+  <!-- Pop art dots -->
+  <circle cx="60" cy="60" r="3" fill="#ffffff"/>
+  <circle cx="100" cy="40" r="2" fill="#ffffff"/>
+  <circle cx="40" cy="100" r="2" fill="#ffffff"/>
+  <circle cx="80" cy="80" r="1" fill="#ffffff"/>
+  <circle cx="50" cy="50" r="1" fill="#ffffff"/>
+  <circle cx="350" cy="50" r="3" fill="#ffffff"/>
+  <circle cx="370" cy="70" r="2" fill="#ffffff"/>
+  <circle cx="330" cy="90" r="2" fill="#ffffff"/>
+  <circle cx="360" cy="100" r="1" fill="#ffffff"/>
+  
+  <!-- Title -->
+  <text x="200" y="380" font-family="Arial" font-size="16" fill="#000000" text-anchor="middle" font-weight="bold">Andy Warhol - Eating a Hamburger</text>
+</svg>
