@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <!-- Halftone dot pattern for Pop Art texture -->
+    <pattern id="halftone" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="3" fill="#000000" opacity="0.1" />
+    </pattern>
+
+    <!-- Diagonal stripes for subtle pop-art depth -->
+    <pattern id="stripes" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#ffffff" stroke-width="3" opacity="0.18" />
+    </pattern>
+
+    <!-- Skin tone gradient -->
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbe2cf" />
+      <stop offset="100%" stop-color="#eec2a4" />
+    </linearGradient>
+
+    <!-- Silver wig gradient -->
+    <linearGradient id="wigGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#dfe4ea" />
+      <stop offset="100%" stop-color="#b4bdc8" />
+    </linearGradient>
+
+    <!-- Burger bun gradient -->
+    <linearGradient id="bunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6b256" />
+      <stop offset="100%" stop-color="#d47d28" />
+    </linearGradient>
+  </defs>
+
+  <!-- POP ART BACKGROUND -->
+  <g id="background">
+    <!-- Four-quadrant silkscreen-inspired backdrop -->
+    <rect x="0" y="0" width="400" height="330" fill="#ff3b82" />
+    <rect x="400" y="0" width="400" height="330" fill="#00d2d3" />
+    <rect x="0" y="330" width="400" height="320" fill="#ffdd00" />
+    <rect x="400" y="330" width="400" height="320" fill="#ff6b35" />
+
+    <!-- Halftone overlay across background -->
+    <rect x="0" y="0" width="800" height="650" fill="url(#halftone)" />
+
+    <!-- Spotlight halo behind Andy -->
+    <circle cx="400" cy="295" r="245" fill="#fff59d" stroke="#111111" stroke-width="5" />
+    <circle cx="400" cy="295" r="228" fill="url(#stripes)" />
+  </g>
+
+  <!-- TABLE & PROPS -->
+  <g id="table">
+    <!-- Table surface -->
+    <rect x="0" y="640" width="800" height="160" fill="#f5efe6" stroke="#111111" stroke-width="5" />
+    <line x1="0" y1="655" x2="800" y2="655" stroke="#dfd3c3" stroke-width="6" />
+
+    <!-- Ketchup bottle (left) -->
+    <g id="ketchup-bottle" transform="translate(85, 455)">
+      <!-- Bottle cap & neck -->
+      <rect x="33" y="0" width="34" height="18" rx="3" fill="#ffffff" stroke="#111111" stroke-width="4" />
+      <path d="M 35 18 L 65 18 L 72 62 L 28 62 Z" fill="#d62828" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+      <!-- Bottle body -->
+      <path d="M 28 62 Q 16 74 16 95 L 16 185 Q 16 202 32 202 L 68 202 Q 84 202 84 185 L 84 95 Q 84 74 72 62 Z" fill="#e63946" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+      <!-- Glass highlight -->
+      <path d="M 27 85 L 27 180" stroke="#ff8fa3" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+      <!-- Label -->
+      <rect x="23" y="96" width="54" height="68" rx="4" fill="#fff8e7" stroke="#111111" stroke-width="3" />
+      <rect x="28" y="102" width="44" height="22" fill="#d62828" />
+      <text x="50" y="117" font-family="Arial Black, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle">POP</text>
+      <text x="50" y="140" font-family="Arial, sans-serif" font-weight="bold" font-size="9" fill="#111111" text-anchor="middle">TOMATO</text>
+      <text x="50" y="153" font-family="Arial, sans-serif" font-weight="bold" font-size="8" fill="#111111" text-anchor="middle">KETCHUP</text>
+    </g>
+
+    <!-- Crumpled Pop-Art burger wrapper on table (right) -->
+    <g id="wrapper" transform="translate(595, 595)">
+      <path d="M 10 55 L 35 20 L 85 30 L 125 12 L 150 48 L 135 72 L 50 75 Z" fill="#ffffff" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+      <path d="M 35 20 L 65 52 L 85 30" fill="none" stroke="#111111" stroke-width="3" />
+      <path d="M 22 45 L 140 45 L 135 65 L 42 68 Z" fill="#e63946" opacity="0.85" />
+      <circle cx="88" cy="48" r="10" fill="#ffdd00" stroke="#111111" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- ANDY WARHOL -->
+  <g id="warhol">
+    <!-- Black turtleneck torso & shoulders -->
+    <path d="M 205 645 C 208 505, 255 435, 345 415 L 455 415 C 545 435, 592 505, 595 645 Z" fill="#1a1a1a" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+    <!-- Subtle turtleneck fold highlights -->
+    <path d="M 255 510 Q 275 565 268 640" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linecap="round" />
+    <path d="M 545 510 Q 525 565 532 640" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Turtleneck collar -->
+    <path d="M 342 422 C 340 380, 355 360, 400 360 C 445 360, 460 380, 458 422 C 430 432, 370 432, 342 422 Z" fill="#222222" stroke="#111111" stroke-width="5" />
+    <path d="M 352 395 Q 400 406 448 395" fill="none" stroke="#3d3d3d" stroke-width="3" />
+
+    <!-- Back layer of silver wig (behind ears/head) -->
+    <path d="M 285 265 C 260 220, 270 155, 325 125 C 375 95, 455 100, 495 140 C 535 180, 535 245, 505 280 Z" fill="#aeb7c2" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Ears -->
+    <path d="M 315 265 C 296 262, 294 298, 314 306" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" stroke-linecap="round" />
+    <path d="M 485 265 C 504 262, 506 298, 486 306" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Dark roots / sideburns peeking from under wig -->
+    <path d="M 312 245 L 325 245 L 322 292 L 310 282 Z" fill="#2b2b2b" stroke="#111111" stroke-width="3" />
+    <path d="M 488 245 L 475 245 L 478 292 L 490 282 Z" fill="#2b2b2b" stroke="#111111" stroke-width="3" />
+
+    <!-- Head / Face -->
+    <path d="M 318 205 C 318 155, 482 155, 482 205 L 480 285 C 478 332, 444 378, 400 382 C 356 378, 322 332, 320 285 Z" fill="url(#skinGrad)" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Signature high cheekbone shading & nose lines -->
+    <path d="M 326 298 Q 345 316 355 332" fill="none" stroke="#d8a382" stroke-width="4" stroke-linecap="round" />
+    <path d="M 474 298 Q 455 316 445 332" fill="none" stroke="#d8a382" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Eyebrows -->
+    <path d="M 340 232 Q 362 224 385 232" fill="none" stroke="#555555" stroke-width="4" stroke-linecap="round" />
+    <path d="M 415 232 Q 438 224 460 232" fill="none" stroke="#555555" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Eyes looking toward the burger -->
+    <g id="eyes">
+      <!-- Left eye -->
+      <ellipse cx="362" cy="256" rx="16" ry="10" fill="#ffffff" stroke="#111111" stroke-width="3" />
+      <circle cx="364" cy="258" r="6" fill="#2a3439" />
+      <circle cx="366" cy="256" r="2" fill="#ffffff" />
+      <path d="M 345 253 Q 362 246 379 253" fill="none" stroke="#111111" stroke-width="3" />
+
+      <!-- Right eye -->
+      <ellipse cx="438" cy="256" rx="16" ry="10" fill="#ffffff" stroke="#111111" stroke-width="3" />
+      <circle cx="436" cy="258" r="6" fill="#2a3439" />
+      <circle cx="438" cy="256" r="2" fill="#ffffff" />
+      <path d="M 421 253 Q 438 246 455 253" fill="none" stroke="#111111" stroke-width="3" />
+    </g>
+
+    <!-- Nose -->
+    <path d="M 398 248 L 392 302 Q 400 310 410 302 L 405 288" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Iconic Clear/Thick-Rimmed Eyeglasses -->
+    <g id="glasses">
+      <!-- Left lens -->
+      <rect x="331" y="238" width="60" height="42" rx="10" fill="#ffffff" fill-opacity="0.25" stroke="#222222" stroke-width="5" />
+      <!-- Right lens -->
+      <rect x="409" y="238" width="60" height="42" rx="10" fill="#ffffff" fill-opacity="0.25" stroke="#222222" stroke-width="5" />
+      <!-- Bridge & temples -->
+      <path d="M 391 252 Q 400 247 409 252" fill="none" stroke="#222222" stroke-width="5" />
+      <line x1="316" y1="250" x2="331" y2="250" stroke="#222222" stroke-width="5" />
+      <line x1="469" y1="250" x2="484" y2="250" stroke="#222222" stroke-width="5" />
+      <!-- Diagonal lens glares -->
+      <line x1="342" y1="246" x2="355" y2="272" stroke="#ffffff" stroke-width="3" opacity="0.7" stroke-linecap="round" />
+      <line x1="420" y1="246" x2="433" y2="272" stroke="#ffffff" stroke-width="3" opacity="0.7" stroke-linecap="round" />
+    </g>
+
+    <!-- Iconic Messy Silver-White Wig (Foreground) -->
+    <g id="wig">
+      <path d="M 304 248
+               C 282 228, 272 195, 294 170
+               C 278 150, 298 118, 330 124
+               C 338 92, 380 85, 405 106
+               C 432 82, 478 96, 482 128
+               C 518 128, 535 162, 514 190
+               C 530 215, 514 245, 488 250
+               C 482 215, 466 196, 444 190
+               C 425 206, 392 212, 365 198
+               C 340 218, 322 216, 304 248 Z"
+            fill="url(#wigGrad)" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+      <!-- Layered spiky hair texture lines -->
+      <path d="M 325 148 Q 355 130 392 145" fill="none" stroke="#9aa5b1" stroke-width="4" stroke-linecap="round" />
+      <path d="M 380 125 Q 425 115 462 145" fill="none" stroke="#9aa5b1" stroke-width="4" stroke-linecap="round" />
+      <path d="M 310 190 Q 345 170 385 182" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+      <path d="M 412 168 Q 460 160 495 192" fill="none" stroke="#9aa5b1" stroke-width="4" stroke-linecap="round" />
+      <path d="M 355 195 L 338 220" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" />
+      <path d="M 435 190 L 456 214" fill="none" stroke="#9aa5b1" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <!-- Open Mouth Taking a Bite -->
+    <g id="mouth">
+      <path d="M 372 336 Q 400 322 428 336 Q 424 368 400 368 Q 376 368 372 336 Z" fill="#6b1d2f" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+      <!-- Upper teeth -->
+      <path d="M 378 337 Q 400 330 422 337 L 418 346 L 382 346 Z" fill="#ffffff" stroke="#111111" stroke-width="2" />
+      <!-- Upper lip outline -->
+      <path d="M 370 335 Q 390 326 400 331 Q 410 326 430 335" fill="none" stroke="#c96b6b" stroke-width="4" stroke-linecap="round" />
+    </g>
+
+    <!-- THE HAMBURGER (Positioned right at Andy's mouth) -->
+    <g id="hamburger" transform="translate(0, 6)">
+      <!-- Bottom Bun -->
+      <path d="M 315 440 L 485 440 C 485 466, 460 475, 400 475 C 340 475, 315 466, 315 440 Z" fill="url(#bunGrad)" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+
+      <!-- Crispy Lettuce -->
+      <path d="M 300 425 Q 315 410 335 424 Q 355 438 375 422 Q 400 410 425 425 Q 445 438 468 422 Q 488 410 500 426 Q 485 442 460 438 Q 430 448 400 438 Q 370 448 340 438 Q 315 444 300 425 Z" fill="#52b788" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+
+      <!-- Grilled Beef Patty -->
+      <rect x="305" y="402" width="190" height="28" rx="14" fill="#5c3317" stroke="#111111" stroke-width="4" />
+      <!-- Patty sear texture -->
+      <line x1="330" y1="414" x2="355" y2="414" stroke="#3b1f0e" stroke-width="4" stroke-linecap="round" />
+      <line x1="445" y1="418" x2="470" y2="418" stroke="#3b1f0e" stroke-width="4" stroke-linecap="round" />
+
+      <!-- Melted Cheddar Cheese -->
+      <path d="M 310 392 L 490 392 L 495 408 L 460 415 L 430 402 L 400 426 L 372 404 L 340 414 L 306 406 Z" fill="#ffbe0b" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+
+      <!-- Tomato Slices -->
+      <path d="M 314 385 Q 352 376 390 385 L 390 396 Q 352 399 314 396 Z" fill="#e63946" stroke="#111111" stroke-width="4" />
+      <path d="M 410 385 Q 448 376 486 385 L 486 396 Q 448 399 410 396 Z" fill="#e63946" stroke="#111111" stroke-width="4" />
+
+      <!-- Top Sesame Bun (with a bite indented near his mouth) -->
+      <path d="M 310 384
+               C 312 344, 345 330, 382 332
+               C 386 346, 414 346, 418 332
+               C 455 330, 488 344, 490 384 Z"
+            fill="url(#bunGrad)" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+
+      <!-- Exposed bread crumb inside the bite -->
+      <path d="M 382 332 C 386 346, 414 346, 418 332 C 410 338, 390 338, 382 332 Z" fill="#ffe5b4" stroke="#111111" stroke-width="3" />
+
+      <!-- Sesame Seeds -->
+      <ellipse cx="342" cy="356" rx="5" ry="3" transform="rotate(-20 342 356)" fill="#fff8e7" stroke="#111111" stroke-width="1.5" />
+      <ellipse cx="364" cy="346" rx="5" ry="3" transform="rotate(15 364 346)" fill="#fff8e7" stroke="#111111" stroke-width="1.5" />
+      <ellipse cx="355" cy="368" rx="5" ry="3" transform="rotate(5 355 368)" fill="#fff8e7" stroke="#111111" stroke-width="1.5" />
+      <ellipse cx="442" cy="348" rx="5" ry="3" transform="rotate(-10 442 348)" fill="#fff8e7" stroke="#111111" stroke-width="1.5" />
+      <ellipse cx="462" cy="360" rx="5" ry="3" transform="rotate(25 462 360)" fill="#fff8e7" stroke="#111111" stroke-width="1.5" />
+      <ellipse cx="430" cy="368" rx="5" ry="3" transform="rotate(-15 430 368)" fill="#fff8e7" stroke="#111111" stroke-width="1.5" />
+    </g>
+
+    <!-- Hands & Sleeves Holding the Hamburger -->
+    <g id="hands">
+      <!-- Left forearm/sleeve -->
+      <path d="M 218 645 L 268 442 L 325 456 L 295 645 Z" fill="#1a1a1a" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+      <!-- Left hand gripping burger -->
+      <g id="left-hand">
+        <!-- Palm/wrist -->
+        <path d="M 272 446 C 266 420, 286 392, 315 392 C 330 392, 336 445, 322 465 Z" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+        <!-- Fingers wrapped over bun/patty -->
+        <rect x="295" y="388" width="42" height="17" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+        <rect x="292" y="405" width="45" height="17" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+        <rect x="294" y="422" width="42" height="17" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+        <rect x="298" y="439" width="36" height="16" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+      </g>
+
+      <!-- Right forearm/sleeve -->
+      <path d="M 582 645 L 532 442 L 475 456 L 505 645 Z" fill="#1a1a1a" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+      <!-- Right hand gripping burger -->
+      <g id="right-hand">
+        <!-- Palm/wrist -->
+        <path d="M 528 446 C 534 420, 514 392, 485 392 C 470 392, 464 445, 478 465 Z" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+        <!-- Fingers wrapped over bun/patty -->
+        <rect x="463" y="388" width="42" height="17" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+        <rect x="463" y="405" width="45" height="17" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+        <rect x="464" y="422" width="42" height="17" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+        <rect x="466" y="439" width="36" height="16" rx="8" fill="url(#skinGrad)" stroke="#111111" stroke-width="4" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Pop Art Border Frame -->
+  <rect x="10" y="10" width="780" height="780" fill="none" stroke="#111111" stroke-width="10" />
+</svg>

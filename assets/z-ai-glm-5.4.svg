@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800"
+     role="img" aria-label="Andy Warhol eating a hamburger, pop-art style">
+
+  <defs>
+    <!-- halftone dot texture -->
+    <pattern id="halftone" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="3" fill="#000000" opacity="0.07"/>
+      <circle cx="21" cy="21" r="3" fill="#000000" opacity="0.07"/>
+    </pattern>
+
+    <!-- bite taken out of the burger (local burger coordinates) -->
+    <mask id="bite" maskUnits="userSpaceOnUse" x="-200" y="-200" width="400" height="400">
+      <rect x="-200" y="-200" width="400" height="400" fill="#ffffff"/>
+      <circle cx="56" cy="-24" r="16" fill="#000000"/>
+      <circle cx="63" cy="-4"  r="13" fill="#000000"/>
+      <circle cx="50" cy="13"  r="11" fill="#000000"/>
+    </mask>
+
+    <!-- little sparkle -->
+    <path id="spark" d="M 0 -14 L 4 -4 L 14 0 L 4 4 L 0 14 L -4 4 L -14 0 L -4 -4 Z"/>
+
+    <!-- tiny burger for the corners -->
+    <g id="mini-burger" stroke="#141414" stroke-width="2" stroke-linejoin="round">
+      <path d="M -18 -5 Q -18 -14 0 -14 Q 18 -14 18 -5 Z" fill="#F2A954"/>
+      <path d="M -19 -5 L 19 -5 L 17 1 L -17 1 Z" fill="#5FAE4A"/>
+      <rect x="-16" y="1" width="32" height="5" rx="2.5" fill="#6E4226"/>
+      <path d="M -17 6 L 17 6 L 17 10 Q 17 14 10 14 L -10 14 Q -17 14 -17 10 Z" fill="#E9A24B"/>
+    </g>
+  </defs>
+
+  <!-- ===== pop-art background quadrants ===== -->
+  <rect x="0"   y="0"   width="400" height="400" fill="#FF4E8E"/>
+  <rect x="400" y="0"   width="400" height="400" fill="#FFC93C"/>
+  <rect x="0"   y="400" width="400" height="400" fill="#1FC7B7"/>
+  <rect x="400" y="400" width="400" height="400" fill="#7B5CFF"/>
+  <rect x="0" y="0" width="800" height="800" fill="url(#halftone)"/>
+
+  <!-- backdrop medallion -->
+  <circle cx="400" cy="430" r="278" fill="#FFF7EA" stroke="#141414" stroke-width="6"/>
+
+  <!-- corner sparkles + repeat burgers (a Warholian touch) -->
+  <use href="#spark" transform="translate(200 75)"  fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <use href="#spark" transform="translate(600 75) rotate(20)" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <use href="#spark" transform="translate(70 560) rotate(-15)" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <use href="#spark" transform="translate(730 560) rotate(15)" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <use href="#mini-burger" transform="translate(85 85)"/>
+  <use href="#mini-burger" transform="translate(715 85)"/>
+  <use href="#mini-burger" transform="translate(85 655)"/>
+  <use href="#mini-burger" transform="translate(715 655)"/>
+
+  <!-- ===== Andy Warhol ===== -->
+  <g stroke-linejoin="round">
+    <!-- ears -->
+    <ellipse cx="327" cy="390" rx="12" ry="20" fill="#F3DEC8" stroke="#141414" stroke-width="3"/>
+    <ellipse cx="473" cy="390" rx="12" ry="20" fill="#F3DEC8" stroke="#141414" stroke-width="3"/>
+
+    <!-- neck + black turtleneck -->
+    <rect x="376" y="448" width="48" height="70" fill="#F3DEC8" stroke="#141414" stroke-width="3"/>
+    <rect x="356" y="510" width="88" height="36" rx="14" fill="#161616" stroke="#141414" stroke-width="3"/>
+    <path d="M 366 520 Q 400 530 434 520" fill="none" stroke="#3A3A3A" stroke-width="3"/>
+    <path d="M 240 724 C 250 630 300 570 360 552 L 440 552 C 500 570 550 630 560 724 Z"
+          fill="#161616" stroke="#141414" stroke-width="4"/>
+
+    <!-- head -->
+    <ellipse cx="400" cy="380" rx="70" ry="92" fill="#F3DEC8" stroke="#141414" stroke-width="4"/>
+    <ellipse cx="358" cy="398" rx="12" ry="4" fill="#E3C2AC" opacity="0.6"/>
+    <ellipse cx="442" cy="398" rx="12" ry="4" fill="#E3C2AC" opacity="0.6"/>
+
+    <!-- nose, eyes, mouth (mid-chew) -->
+    <path d="M 400 382 C 395 396 391 408 395 414 C 399 420 409 418 411 410"
+          fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="358" cy="374" r="5" fill="#241F1C"/>
+    <circle cx="442" cy="374" r="5" fill="#241F1C"/>
+    <ellipse cx="398" cy="442" rx="12" ry="8" fill="#6B2F2F" stroke="#141414" stroke-width="3"/>
+
+    <!-- the iconic white wig -->
+    <path d="M 326 350
+             C 316 300 326 258 368 244
+             C 384 236 416 236 432 244
+             C 474 258 484 300 474 350
+             C 468 332 458 324 446 322
+             C 444 306 430 298 416 306
+             C 408 292 388 292 380 306
+             C 364 298 352 306 352 320
+             C 342 324 332 334 326 350 Z"
+          fill="#F4F1E6" stroke="#141414" stroke-width="4"/>
+    <ellipse cx="330" cy="360" rx="14" ry="22" fill="#F4F1E6" stroke="#141414" stroke-width="3"
+             transform="rotate(12 330 360)"/>
+    <ellipse cx="470" cy="360" rx="14" ry="22" fill="#F4F1E6" stroke="#141414" stroke-width="3"
+             transform="rotate(-12 470 360)"/>
+    <path d="M 362 252 C 356 272 352 286 354 300" fill="none" stroke="#C9C6B8" stroke-width="3"/>
+    <path d="M 400 244 C 398 264 396 280 398 296" fill="none" stroke="#C9C6B8" stroke-width="3"/>
+    <path d="M 438 252 C 444 272 448 286 446 300" fill="none" stroke="#C9C6B8" stroke-width="3"/>
+
+    <!-- glasses -->
+    <line x1="333" y1="366" x2="320" y2="374" stroke="#201B18" stroke-width="5" stroke-linecap="round"/>
+    <line x1="467" y1="366" x2="480" y2="374" stroke="#201B18" stroke-width="5" stroke-linecap="round"/>
+    <rect x="333" y="352" width="50" height="40" rx="10" fill="#CFE9F5" fill-opacity="0.55"
+          stroke="#201B18" stroke-width="5"/>
+    <rect x="417" y="352" width="50" height="40" rx="10" fill="#CFE9F5" fill-opacity="0.55"
+          stroke="#201B18" stroke-width="5"/>
+    <rect x="383" y="362" width="34" height="8" rx="4" fill="#201B18"/>
+    <path d="M 341 384 L 361 360" stroke="#FFFFFF" stroke-width="3" opacity="0.7" stroke-linecap="round"/>
+    <path d="M 425 384 L 445 360" stroke="#FFFFFF" stroke-width="3" opacity="0.7" stroke-linecap="round"/>
+
+    <!-- raised arm in black sleeve -->
+    <path d="M 262 664
+             C 248 566 268 496 300 466
+             L 340 500
+             C 318 522 312 562 330 606
+             C 336 626 340 646 344 664 Z"
+          fill="#161616" stroke="#141414" stroke-width="4"/>
+    <path d="M 286 600 C 280 556 288 516 306 496" fill="none" stroke="#2E2E2E" stroke-width="3"/>
+
+    <!-- hand -->
+    <ellipse cx="298" cy="464" rx="25" ry="19" fill="#F3DEC8" stroke="#141414" stroke-width="3"/>
+
+    <!-- ===== the hamburger, with a bite taken out ===== -->
+    <g transform="translate(322 428) rotate(-8)">
+      <g mask="url(#bite)">
+        <path d="M -52 18 L 52 18 L 52 28 Q 52 40 36 40 L -36 40 Q -52 40 -52 28 Z"
+              fill="#E9A24B" stroke="#7A4A21" stroke-width="3"/>
+        <rect x="-50" y="2" width="100" height="18" rx="8" fill="#6E4226" stroke="#4A2A15" stroke-width="3"/>
+        <path d="M -54 -4 L 54 -4 L 54 4 L 40 4 L 32 16 L 24 4 L -24 4 L -32 16 L -40 4 L -54 4 Z"
+              fill="#F9C440" stroke="#C08A17" stroke-width="3"/>
+        <path d="M -58 -16 L 58 -16 L 58 -6 Q 47 4 36 -4 Q 25 4 14 -4 Q 3 4 -8 -4
+                 Q -19 4 -30 -4 Q -41 4 -58 -6 Z"
+              fill="#5FAE4A" stroke="#376E28" stroke-width="3"/>
+        <path d="M -55 -12 C -55 -42 55 -42 55 -12 Q 30 -6 0 -9 Q -30 -6 -55 -12 Z"
+              fill="#F2A954" stroke="#7A4A21" stroke-width="3"/>
+        <ellipse cx="-26" cy="-26" rx="4" ry="2.5" fill="#FBE6B7" stroke="#C99A55" stroke-width="1"
+                 transform="rotate(-20 -26 -26)"/>
+        <ellipse cx="-4" cy="-31" rx="4" ry="2.5" fill="#FBE6B7" stroke="#C99A55" stroke-width="1"
+                 transform="rotate(10 -4 -31)"/>
+        <ellipse cx="18" cy="-27" rx="4" ry="2.5" fill="#FBE6B7" stroke="#C99A55" stroke-width="1"
+                 transform="rotate(-8 18 -27)"/>
+        <ellipse cx="32" cy="-18" rx="4" ry="2.5" fill="#FBE6B7" stroke="#C99A55" stroke-width="1"
+                 transform="rotate(-30 32 -18)"/>
+        <ellipse cx="-38" cy="-16" rx="4" ry="2.5" fill="#FBE6B7" stroke="#C99A55" stroke-width="1"
+                 transform="rotate(25 -38 -16)"/>
+      </g>
+    </g>
+
+    <!-- fingers gripping the burger -->
+    <ellipse cx="276" cy="447" rx="7" ry="12" fill="#F3DEC8" stroke="#141414" stroke-width="2.5"
+             transform="rotate(-14 276 447)"/>
+    <ellipse cx="290" cy="444" rx="7" ry="13" fill="#F3DEC8" stroke="#141414" stroke-width="2.5"
+             transform="rotate(-10 290 444)"/>
+    <ellipse cx="304" cy="442" rx="7" ry="13" fill="#F3DEC8" stroke="#141414" stroke-width="2.5"
+             transform="rotate(-6 304 442)"/>
+    <ellipse cx="322" cy="466" rx="10" ry="7" fill="#F3DEC8" stroke="#141414" stroke-width="2.5"/>
+
+    <!-- crumbs + chomp lines -->
+    <circle cx="372" cy="452" r="3" fill="#B5772F"/>
+    <circle cx="384" cy="460" r="2.5" fill="#B5772F"/>
+    <circle cx="360" cy="444" r="2" fill="#B5772F"/>
+    <path d="M 424 430 q 10 2 16 10" fill="none" stroke="#141414" stroke-width="3"
+          stroke-linecap="round" opacity="0.85"/>
+    <path d="M 428 448 q 12 0 18 8" fill="none" stroke="#141414" stroke-width="3"
+          stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- ===== title card ===== -->
+  <rect x="0" y="724" width="800" height="76" fill="#FFFFFF"/>
+  <rect x="0" y="722" width="800" height="4" fill="#141414"/>
+  <text x="400" y="760" text-anchor="middle" font-family="Helvetica, Arial, sans-serif"
+        font-size="26" font-weight="bold" letter-spacing="4" fill="#141414">ANDY WARHOL EATING A HAMBURGER</text>
+  <text x="400" y="786" text-anchor="middle" font-family="Helvetica, Arial, sans-serif"
+        font-size="13" font-style="italic" fill="#555555">after Jørgen Leth — “66 Scenes from America” (1982)</text>
+
+  <!-- poster frame -->
+  <rect x="4" y="4" width="792" height="792" fill="none" stroke="#141414" stroke-width="8"/>
+</svg>
