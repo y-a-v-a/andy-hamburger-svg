@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Andy Warhol eating a hamburger</title>
+  <desc id="desc">A stylized pop-art SVG illustration of a bald man with side hair and a mustache taking a bite of a hamburger.</desc>
+
+  <rect width="400" height="400" fill="#fff9f0" />
+
+  <!-- Pop-art background blocks -->
+  <rect x="0" y="0" width="170" height="170" fill="#ff8fa3" />
+  <rect x="230" y="230" width="170" height="170" fill="#b8e1ff" />
+  <circle cx="340" cy="60" r="30" fill="#ffffff" opacity="0.5" />
+
+  <!-- Halftone dots -->
+  <g fill="#111111" opacity="0.12">
+    <circle cx="60" cy="340" r="18" />
+    <circle cx="90" cy="350" r="14" />
+    <circle cx="120" cy="340" r="10" />
+  </g>
+
+  <g id="warhol">
+    <!-- Shirt / shoulders -->
+    <path d="M110 400 Q200 305 290 400 Z" fill="#ffffff" stroke="#eeeeee" stroke-width="2" />
+    <path d="M150 300 Q200 285 250 300" fill="none" stroke="#eeeeee" stroke-width="4" />
+
+    <!-- Neck -->
+    <rect x="188" y="205" width="24" height="30" rx="6" fill="#f8d7b0" />
+
+    <!-- Bow tie -->
+    <path d="M200 218 L178 208 L178 228 Z" fill="#111111" />
+    <path d="M200 218 L222 208 L222 228 Z" fill="#111111" />
+    <circle cx="200" cy="218" r="5" fill="#111111" />
+
+    <!-- Hair on sides -->
+    <rect x="120" y="95" width="20" height="100" rx="10" fill="#111111" />
+    <rect x="260" y="95" width="20" height="100" rx="10" fill="#111111" />
+
+    <!-- Head -->
+    <circle cx="200" cy="150" r="72" fill="#f8d7b0" />
+
+    <!-- Ears -->
+    <circle cx="136" cy="158" r="9" fill="#f8d7b0" />
+    <circle cx="264" cy="158" r="9" fill="#f8d7b0" />
+
+    <!-- Eyes -->
+    <ellipse cx="175" cy="142" rx="7" ry="5" fill="#111111" />
+    <ellipse cx="225" cy="142" rx="7" ry="5" fill="#111111" />
+
+    <!-- Eyebrows -->
+    <path d="M165 128 Q175 122 185 128" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" />
+    <path d="M215 128 Q225 122 235 128" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Nose -->
+    <path d="M200 152 L196 170 L204 170 Z" fill="#eac096" />
+
+    <!-- Mustache -->
+    <path d="M168 170 Q200 184 232 170" fill="none" stroke="#111111" stroke-width="7" stroke-linecap="round" />
+
+    <!-- Open mouth -->
+    <ellipse cx="200" cy="185" rx="24" ry="16" fill="#5c2b1e" />
+    <path d="M180 182 Q200 192 220 182" fill="none" stroke="#8a4b36" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Hand holding burger -->
+    <path d="M95 315 Q170 270 192 212" fill="none" stroke="#f8d7b0" stroke-width="28" stroke-linecap="round" />
+    <ellipse cx="196" cy="206" rx="18" ry="14" fill="#f8d7b0" />
+    <path d="M184 200 Q196 192 208 200" fill="none" stroke="#eac096" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Hamburger -->
+    <g transform="translate(205,168)">
+      <!-- Bite mark -->
+      <circle cx="26" cy="-8" r="16" fill="#fff9f0" />
+
+      <!-- Top bun -->
+      <path d="M-36 0 A36 36 0 0 1 36 0 L30 0 Q12 -16 -12 -8 Q-28 6 -30 0 Z" fill="#f7c98a" />
+
+      <!-- Patty -->
+      <path d="M-34 8 Q0 20 34 8 L34 15 Q0 27 -34 15 Z" fill="#c07a45" />
+
+      <!-- Lettuce -->
+      <path d="M-32 12 Q0 24 32 12" fill="none" stroke="#8bc34a" stroke-width="9" stroke-linecap="round" />
+
+      <!-- Tomato slices -->
+      <circle cx="-18" cy="12" r="7" fill="#e53935" />
+      <circle cx="18" cy="12" r="7" fill="#e53935" />
+
+      <!-- Cheese -->
+      <path d="M-30 18 L-20 28 L-10 18 L0 28 L10 18 L20 28 L30 18 Z" fill="#f9d65d" />
+
+      <!-- Bottom bun -->
+      <path d="M-33 22 Q0 34 33 22 L33 28 Q0 40 -33 28 Z" fill="#f7c98a" />
+    </g>
+  </g>
+</svg>

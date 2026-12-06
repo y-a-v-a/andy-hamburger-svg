@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b9d"/>
+      <stop offset="100%" style="stop-color:#c44569"/>
+    </linearGradient>
+    <linearGradient id="burgerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a04a"/>
+      <stop offset="100%" style="stop-color:#b8862e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="url(#bg)"/>
+
+  <!-- Warhol-style repeating dots background -->
+  <g fill="#fff" opacity="0.3">
+    <circle cx="50" cy="50" r="8"/>
+    <circle cx="100" cy="50" r="8"/>
+    <circle cx="150" cy="50" r="8"/>
+    <circle cx="200" cy="50" r="8"/>
+    <circle cx="250" cy="50" r="8"/>
+    <circle cx="300" cy="50" r="8"/>
+    <circle cx="350" cy="50" r="8"/>
+    <circle cx="400" cy="50" r="8"/>
+    <circle cx="450" cy="50" r="8"/>
+    <circle cx="50" cy="100" r="8"/>
+    <circle cx="100" cy="100" r="8"/>
+    <circle cx="150" cy="100" r="8"/>
+    <circle cx="200" cy="100" r="8"/>
+    <circle cx="250" cy="100" r="8"/>
+    <circle cx="300" cy="100" r="8"/>
+    <circle cx="350" cy="100" r="8"/>
+    <circle cx="400" cy="100" r="8"/>
+    <circle cx="450" cy="100" r="8"/>
+  </g>
+
+  <!-- Andy Warhol figure -->
+  <g>
+    <!-- Body / Suit jacket -->
+    <path d="M150,380 Q140,340 155,310 L245,310 Q260,340 250,380 L250,450 L150,450 Z" fill="#1a1a2e"/>
+
+    <!-- White collar shirt -->
+    <path d="M200,310 L210,340 L200,360 L190,340 Z" fill="#f0f0f0"/>
+    <path d="M210,310 L220,340 L230,310 L220,300 Z" fill="#f0f0f0"/>
+
+    <!-- Neck -->
+    <rect x="195" y="280" width="20" height="30" fill="#f4c7a3"/>
+
+    <!-- Head -->
+    <ellipse cx="205" cy="260" rx="35" ry="42" fill="#f4c7a3"/>
+
+    <!-- Hair (signature wispy style) -->
+    <g fill="#1a1a2e">
+      <path d="M170,240 Q175,210 205,205 Q235,210 240,240 L235,235 Q230,215 205,212 Q180,215 178,235 Z"/>
+      <path d="M175,245 Q180,225 210,220 L208,230 Q185,232 178,245 Z"/>
+      <path d="M235,240 Q240,225 205,220 L205,230 Q225,232 232,240 Z"/>
+      <!-- Side hair strands -->
+      <ellipse cx="172" cy="250" rx="5" ry="18" fill="#1a1a2e"/>
+      <ellipse cx="238" cy="250" rx="5" ry="18" fill="#1a1a2e"/>
+    </g>
+
+    <!-- Eyes -->
+    <ellipse cx="190" cy="258" rx="5" ry="3" fill="#1a1a2e"/>
+    <ellipse cx="220" cy="258" rx="5" ry="3" fill="#1a1a2e"/>
+    <circle cx="191" cy="257" r="1.5" fill="#fff"/>
+    <circle cx="221" cy="257" r="1.5" fill="#fff"/>
+
+    <!-- Eyebrows -->
+    <path d="M183,251 L197,250" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+    <path d="M213,250 L227,251" stroke="#1a1a2e" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Nose -->
+    <path d="M205,260 L203,272 L207,272 Z" fill="#e0a882"/>
+
+    <!-- Mouth (slight smirk) -->
+    <path d="M192,278 Q205,282 218,278" stroke="#c47a5a" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Ears -->
+    <ellipse cx="170" cy="262" rx="4" ry="8" fill="#e0a882"/>
+    <ellipse cx="240" cy="262" rx="4" ry="8" fill="#e0a882"/>
+
+    <!-- Goatee -->
+    <path d="M198,282 Q205,290 212,282" stroke="#1a1a2e" stroke-width="3" fill="none"/>
+
+    <!-- Sunglasses (iconic Warhol look) -->
+    <rect x="178" y="250" width="18" height="12" rx="3" fill="#1a1a2e" stroke="#333" stroke-width="1"/>
+    <rect x="210" y="250" width="18" height="12" rx="3" fill="#1a1a2e" stroke="#333" stroke-width="1"/>
+    <line x1="196" y1="256" x2="210" y2="256" stroke="#1a1a2e" stroke-width="2"/>
+    <line x1="178" y1="253" x2="170" y2="250" stroke="#1a1a2e" stroke-width="1.5"/>
+    <line x1="228" y1="253" x2="238" y2="250" stroke="#1a1a2e" stroke-width="1.5"/>
+  </g>
+
+  <!-- Burger -->
+  <g>
+    <!-- Bottom bun -->
+    <path d="M320,280 Q320,270 380,270 Q440,270 440,280 Q440,290 380,290 Q320,290 320,280 Z" fill="url(#burgerGrad)" stroke="#8a6520" stroke-width="1.5"/>
+
+    <!-- Lettuce -->
+    <path d="M315,270 Q330,258 350,268 Q370,255 390,268 Q410,256 430,268 Q445,260 445,272 L440,280 Q420,265 400,275 Q380,260 360,275 Q340,262 320,275 Q310,268 315,270 Z" fill="#2ecc71" stroke="#27ae60" stroke-width="1"/>
+
+    <!-- Patty -->
+    <path d="M318,258 Q320,248 380,246 Q440,248 442,258 Q440,265 380,266 Q320,265 318,258 Z" fill="#6b3a2a" stroke="#4a2818" stroke-width="1.5"/>
+
+    <!-- Cheese melting -->
+    <path d="M325,252 Q340,244 360,250 Q370,242 385,248 Q400,240 415,248 Q430,244 440,252 L442,258 Q430,250 415,255 Q400,248 385,254 Q370,248 360,256 Q340,250 325,256 Q318,254 325,252 Z" fill="#f1c40f" stroke="#d4a020" stroke-width="1" opacity="0.9"/>
+    <path d="M330,250 Q350,240 370,248" stroke="#f1c40f" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M380,246 Q400,238 420,246" stroke="#f1c40f" stroke-width="2" fill="none" opacity="0.7"/>
+
+    <!-- Tomato slices -->
+    <circle cx="340" cy="262" r="5" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+    <circle cx="370" cy="260" r="5" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+    <circle cx="400" cy="262" r="5" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+
+    <!-- Top bun -->
+    <path d="M315,250 Q315,230 380,225 Q445,230 445,250 Q440,245 380,243 Q320,245 315,250 Z" fill="url(#burgerGrad)" stroke="#8a6520" stroke-width="1.5"/>
+
+    <!-- Sesame seeds -->
+    <ellipse cx="355" cy="237" rx="3" ry="2" fill="#fff" transform="rotate(-10, 355, 237)"/>
+    <ellipse cx="380" cy="232" rx="3" ry="2" fill="#fff" transform="rotate(5, 380, 232)"/>
+    <ellipse cx="405" cy="237" rx="3" ry="2" fill="#fff" transform="rotate(10, 405, 237)"/>
+    <ellipse cx="365" cy="242" rx="2.5" ry="1.5" fill="#fff" transform="rotate(-5, 365, 242)"/>
+    <ellipse cx="395" cy="241" rx="2.5" ry="1.5" fill="#fff" transform="rotate(8, 395, 241)"/>
+
+    <!-- Ketchup drizzle -->
+    <path d="M370,245 Q372,248 370,250" stroke="#e74c3c" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M390,243 Q392,246 390,248" stroke="#e74c3c" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- Hand holding burger (Warhol's hand) -->
+  <g>
+    <path d="M250,305 Q280,295 310,275 L310,265 Q300,258 290,262 L250,290 Q245,295 250,305 Z" fill="#f4c7a3" stroke="#e0a882" stroke-width="1"/>
+    <!-- Fingers wrapped -->
+    <path d="M305,272 Q310,268 312,272 Q314,276 310,278 Q306,280 305,272 Z" fill="#f4c7a3" stroke="#e0a882" stroke-width="1"/>
+    <path d="M300,268 Q304,264 306,268 Q308,272 304,274 Q300,274 300,268 Z" fill="#f4c7a3" stroke="#e0a882" stroke-width="1"/>
+  </g>
+
+  <!-- Plate -->
+  <ellipse cx="380" cy="295" rx="72" ry="12" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+  <ellipse cx="380" cy="295" rx="65" ry="10" fill="#fff" opacity="0.5"/>
+
+  <!-- Pop-art style "Andy" text -->
+  <text x="250" y="450" font-family="Arial, sans-serif" font-size="24" font-weight="bold"
+        fill="#fff" text-anchor="middle" letter-spacing="4"
+        style="text-shadow: 3px 3px 0 #c44569, -1px -1px 0 #ff6b9d;">ANDY WARHOL</text>
+
+  <!-- Decorative border -->
+  <rect x="5" y="5" width="490" height="490" fill="none" stroke="#fff" stroke-width="3" opacity="0.4"/>
+  <rect x="10" y="10" width="480" height="480" fill="none" stroke="#1a1a2e" stroke-width="1" opacity="0.3" stroke-dasharray="8,4"/>
+
+  <!-- Repeated silkscreen effect squares -->
+  <g opacity="0.15">
+    <rect x="30" y="30" width="60" height="60" fill="#e74c3c"/>
+    <rect x="100" y="30" width="60" height="60" fill="#f1c40f"/>
+    <rect x="170" y="30" width="60" height="60" fill="#2ecc71"/>
+    <rect x="240" y="30" width="60" height="60" fill="#3498db"/>
+    <rect x="310" y="30" width="60" height="60" fill="#9b59b6"/>
+    <rect x="380" y="30" width="60" height="60" fill="#e67e22"/>
+    <rect x="450" y="30" width="60" height="60" fill="#1abc9c"/>
+
+    <rect x="30" y="410" width="60" height="60" fill="#e74c3c"/>
+    <rect x="100" y="410" width="60" height="60" fill="#f1c40f"/>
+    <rect x="170" y="410" width="60" height="60" fill="#2ecc71"/>
+    <rect x="240" y="410" width="60" height="60" fill="#3498db"/>
+    <rect x="310" y="410" width="60" height="60" fill="#9b59b6"/>
+    <rect x="380" y="410" width="60" height="60" fill="#e67e22"/>
+    <rect x="450" y="410" width="60" height="60" fill="#1abc9c"/>
+  </g>
+</svg>

@@ -1,0 +1,314 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="800" viewBox="0 0 800 800"
+     role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Andy Warhol eating a hamburger</title>
+  <desc id="svgDesc">
+    A playful pop-art vector portrait of Andy Warhol with a silver wig and sunglasses,
+    raising a hamburger to his mouth against a colorful four-color background.
+  </desc>
+
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe8d8"/>
+      <stop offset="55%" stop-color="#efb59c"/>
+      <stop offset="100%" stop-color="#cd816d"/>
+    </linearGradient>
+
+    <linearGradient id="silverWig" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e7e9ec"/>
+      <stop offset="100%" stop-color="#aeb6c2"/>
+    </linearGradient>
+
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd67a"/>
+      <stop offset="55%" stop-color="#eca44a"/>
+      <stop offset="100%" stop-color="#cc752b"/>
+    </linearGradient>
+
+    <pattern id="halftone" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.5" fill="#111111" opacity="0.16"/>
+      <circle cx="18" cy="18" r="1.6" fill="#ffffff" opacity="0.35"/>
+    </pattern>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/>
+      <feOffset dx="0" dy="8" result="offsetBlur"/>
+      <feColorMatrix
+        in="offsetBlur"
+        type="matrix"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 .28 0"
+        result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <mask id="burgerBite" maskUnits="userSpaceOnUse"
+          x="-150" y="-150" width="300" height="260">
+      <rect x="-150" y="-150" width="300" height="260" fill="#ffffff"/>
+      <circle cx="96" cy="-52" r="25" fill="#000000"/>
+      <circle cx="110" cy="-26" r="23" fill="#000000"/>
+      <circle cx="112" cy="2" r="20" fill="#000000"/>
+      <circle cx="106" cy="28" r="17" fill="#000000"/>
+    </mask>
+
+    <style>
+      .ink {
+        stroke: #111111;
+        stroke-width: 6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .thick {
+        stroke: #111111;
+        stroke-width: 8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Four-color pop-art background -->
+  <rect width="800" height="800" fill="#ffffff"/>
+  <rect width="400" height="400" fill="#47e6ff"/>
+  <rect x="400" width="400" height="400" fill="#ff3fac"/>
+  <rect y="400" width="400" height="400" fill="#ffe34d"/>
+  <rect x="400" y="400" width="400" height="400" fill="#a8ff4f"/>
+
+  <rect width="400" height="400" fill="url(#halftone)"/>
+  <rect x="400" y="400" width="400" height="400" fill="url(#halftone)"/>
+
+  <path d="M400 0V800M0 400H800"
+        stroke="#ffffff" stroke-width="10" opacity="0.9"/>
+
+  <!-- Comic burst behind the portrait -->
+  <polygon
+    points="400,55 445,205 565,105 525,250 695,220 580,340 745,400
+            580,460 695,580 525,550 565,695 445,595 400,745
+            355,595 235,695 275,550 105,580 220,460 55,400
+            220,340 105,220 275,250 235,105 355,205"
+    fill="#ffffff" opacity="0.72"
+    stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Black turtleneck and shoulders -->
+  <g filter="url(#softShadow)">
+    <path d="M130 800
+             C150 640 210 525 320 480
+             L480 480
+             C590 525 650 640 670 800
+             Z"
+          fill="#181818" class="thick"/>
+
+    <path d="M320 470
+             Q400 520 480 470
+             L500 515
+             Q400 575 300 515
+             Z"
+          fill="#090909" class="ink"/>
+
+    <path d="M180 800 C205 665 245 575 320 535"
+          fill="none" stroke="#3a3a3a" stroke-width="9"/>
+    <path d="M620 800 C595 665 555 575 480 535"
+          fill="none" stroke="#3a3a3a" stroke-width="9"/>
+  </g>
+
+  <!-- Neck -->
+  <rect x="355" y="405" width="90" height="115" rx="35"
+        fill="url(#skin)" class="ink"/>
+
+  <!-- Wig silhouette -->
+  <path d="M265 455
+           C215 435 192 365 205 290
+           C217 215 240 150 300 120
+           C340 96 460 96 500 120
+           C560 150 583 215 595 290
+           C608 365 585 435 535 455
+           C510 470 490 478 460 484
+           L340 484
+           C310 478 290 470 265 455 Z"
+        fill="url(#silverWig)" class="thick"/>
+
+  <!-- Ears -->
+  <ellipse cx="258" cy="335" rx="24" ry="42"
+           fill="url(#skin)" class="ink"/>
+  <ellipse cx="542" cy="335" rx="24" ry="42"
+           fill="url(#skin)" class="ink"/>
+
+  <!-- Face -->
+  <ellipse cx="400" cy="330" rx="128" ry="158"
+           fill="url(#skin)" class="thick"/>
+
+  <!-- Curly silver hair -->
+  <g fill="url(#silverWig)" class="ink">
+    <circle cx="270" cy="225" r="40"/>
+    <circle cx="310" cy="185" r="42"/>
+    <circle cx="355" cy="165" r="44"/>
+    <circle cx="405" cy="160" r="46"/>
+    <circle cx="455" cy="170" r="44"/>
+    <circle cx="500" cy="195" r="42"/>
+    <circle cx="535" cy="240" r="40"/>
+    <circle cx="245" cy="275" r="34"/>
+    <circle cx="255" cy="330" r="35"/>
+    <circle cx="255" cy="385" r="36"/>
+    <circle cx="545" cy="285" r="34"/>
+    <circle cx="545" cy="340" r="35"/>
+    <circle cx="540" cy="395" r="36"/>
+  </g>
+
+  <!-- Face shading and features -->
+  <ellipse cx="312" cy="377" rx="35" ry="23"
+           fill="#ee8f8c" opacity="0.35"/>
+  <ellipse cx="488" cy="377" rx="35" ry="23"
+           fill="#ee8f8c" opacity="0.35"/>
+
+  <path d="M400 346
+           C394 365 386 380 397 387
+           C409 391 424 384 428 378"
+        fill="none" stroke="#955845" stroke-width="6"
+        stroke-linecap="round"/>
+
+  <path d="M348 400
+           Q400 422 452 400
+           Q446 432 400 434
+           Q354 432 348 400 Z"
+        fill="#5e1d27" class="ink"/>
+
+  <path d="M374 424 Q400 432 426 424"
+        fill="none" stroke="#d4777e" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Signature sunglasses -->
+  <g fill="#d9f5ff" fill-opacity="0.38"
+     stroke="#111111" stroke-width="10"
+     stroke-linejoin="round">
+    <rect x="274" y="296" width="108" height="64" rx="12"/>
+    <rect x="418" y="296" width="108" height="64" rx="12"/>
+    <path d="M382 318 Q400 302 418 318" fill="none"/>
+    <path d="M274 320 L245 310" fill="none" stroke-width="8"/>
+    <path d="M526 320 L555 310" fill="none" stroke-width="8"/>
+  </g>
+
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <path d="M296 315 L328 345"/>
+    <path d="M440 315 L472 345"/>
+  </g>
+
+  <!-- Raised forearm and hand behind the burger -->
+  <path d="M600 800
+           C635 700 625 610 590 550
+           C570 520 545 500 515 495
+           C495 493 480 505 472 522
+           L430 590
+           C475 625 495 675 500 735
+           L475 800 Z"
+        fill="url(#skin)" class="thick"/>
+
+  <path d="M520 500
+           C500 485 488 460 494 439
+           C498 424 512 420 523 429
+           C532 414 550 413 559 427
+           C572 422 585 432 584 447
+           L568 486
+           L540 515 Z"
+        fill="url(#skin)" class="ink"/>
+
+  <!-- Hamburger being raised to the mouth -->
+  <g transform="translate(390 405) rotate(-12)">
+    <g mask="url(#burgerBite)" filter="url(#softShadow)">
+      <!-- Bottom bun -->
+      <path d="M-105 58
+               L105 58
+               C105 85 60 100 0 100
+               C-60 100 -105 85 -105 58 Z"
+            fill="url(#bun)" class="ink"/>
+
+      <!-- Patty -->
+      <rect x="-113" y="27" width="226" height="38" rx="17"
+            fill="#6b3422" class="ink"/>
+
+      <!-- Tomato -->
+      <path d="M-108 12 L108 12 L101 32 L-101 32 Z"
+            fill="#ef4b3e" class="ink"/>
+
+      <!-- Cheese -->
+      <path d="M-106 20
+               L106 20
+               L94 49
+               L42 38
+               L10 56
+               L-35 40
+               L-92 50 Z"
+            fill="#ffcf3e" class="ink"/>
+
+      <!-- Lettuce -->
+      <path d="M-112 4
+               C-96 -8 -82 6 -68 -3
+               C-52 -12 -38 7 -22 -3
+               C-6 -12 10 7 26 -3
+               C42 -12 58 7 74 -3
+               C90 -10 102 0 112 4
+               L104 24
+               C88 14 74 30 58 20
+               C42 10 26 28 10 20
+               C-6 10 -22 28 -38 20
+               C-54 10 -70 28 -86 20
+               C-100 14 -108 24 -112 4 Z"
+            fill="#63bf43" class="ink"/>
+
+      <!-- Top bun -->
+      <path d="M-110 -4
+               C-110 -64 -55 -86 0 -86
+               C55 -86 110 -64 110 -4
+               C110 6 95 12 80 12
+               L-80 12
+               C-95 12 -110 6 -110 -4 Z"
+            fill="url(#bun)" class="ink"/>
+
+      <!-- Sesame seeds -->
+      <g fill="#fff2c6" stroke="#bd7a34" stroke-width="1.5">
+        <ellipse cx="-58" cy="-42" rx="8" ry="3.5" transform="rotate(-20 -58 -42)"/>
+        <ellipse cx="-18" cy="-58" rx="8" ry="3.5" transform="rotate(10 -18 -58)"/>
+        <ellipse cx="24" cy="-53" rx="8" ry="3.5" transform="rotate(-12 24 -53)"/>
+        <ellipse cx="62" cy="-35" rx="8" ry="3.5" transform="rotate(22 62 -35)"/>
+        <ellipse cx="-72" cy="-15" rx="8" ry="3.5" transform="rotate(28 -72 -15)"/>
+        <ellipse cx="-15" cy="-22" rx="8" ry="3.5" transform="rotate(-10 -15 -22)"/>
+        <ellipse cx="38" cy="-13" rx="8" ry="3.5" transform="rotate(18 38 -13)"/>
+      </g>
+    </g>
+
+    <!-- Fingers curling over the bun -->
+    <rect x="68" y="20" width="28" height="58" rx="14"
+          transform="rotate(-12 82 49)"
+          fill="url(#skin)" class="ink"/>
+    <rect x="94" y="26" width="25" height="53" rx="12"
+          transform="rotate(-8 106 52)"
+          fill="url(#skin)" class="ink"/>
+  </g>
+
+  <!-- Crumbs near the mouth -->
+  <g fill="#eca44a" stroke="#111111" stroke-width="3">
+    <circle cx="316" cy="367" r="5"/>
+    <circle cx="300" cy="391" r="4"/>
+    <circle cx="322" cy="421" r="3.5"/>
+    <path d="M335 449 l6 8 l-9 3 Z"/>
+  </g>
+
+  <!-- Pop-art signature -->
+  <text x="38" y="756"
+        font-family="Georgia, serif"
+        font-size="48"
+        font-style="italic"
+        fill="#ffffff"
+        stroke="#111111"
+        stroke-width="7"
+        paint-order="stroke">AW</text>
+
+  <!-- Bold outer frame -->
+  <rect x="10" y="10" width="780" height="780"
+        fill="none" stroke="#111111" stroke-width="20"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#ffffff"/>
+
+  <!-- Andy Warhol figure -->
+  <!-- Body -->
+  <rect x="150" y="120" width="100" height="60" fill="#222" stroke="#000"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="110" rx="55" ry="65" fill="#fff" stroke="#000"/>
+  <!-- Eyes -->
+  <circle cx="175" cy="105" r="6" fill="#000"/>
+  <circle cx="225" cy="105" r="6" fill="#000"/>
+  <!-- Nose -->
+  <polygon points="200,112 198,118 202,118" fill="#ccc"/>
+  <!-- Smile -->
+  <path d="M165,138 Q200,152 235,138" stroke="#000" stroke-width="2" fill="none"/>
+  <!-- Shirt -->
+  <rect x="155" y="125" width="90" height="10" fill="#111" stroke="#000"/>
+  <!-- Tie -->
+  <circle cx="200" cy="108" r="8" fill="#555"/>
+
+  <!-- Hamburger plate -->
+  <circle cx="200" cy="210" r="35" fill="#FFA500"/>
+  <!-- Bun -->
+  <circle cx="200" cy="210" r="22" fill="#FFD700"/>
+  <!-- Patty -->
+  <ellipse cx="200" cy="190" rx="28" ry="14" fill="#FF6347"/>
+  <!-- Cheese slice -->
+  <polygon points="195,207 205,207 200,210" fill="#FFD700"/>
+  <!-- Lettuce -->
+  <path d="M185,215 C180,225 190,235 200,235 L200,245 C200,255 190,255 185,255 Z" fill="#228B22"/>
+  <!-- Tomato -->
+  <circle cx="200" cy="205" r="9" fill="#FF4500"/>
+  <!-- Fork -->
+  <line x1="200" y1="180" x2="220" y2="200" stroke="#000" stroke-width="2"/>
+</svg>
