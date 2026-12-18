@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <!-- Pop Art Color Palette Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF00FF"/>
+      <stop offset="50%" stop-color="#00FFFF"/>
+      <stop offset="100% " stop-color="#FFFF00"/>
+    </linearGradient>
+
+    <linearGradient id="skin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE0BD"/>
+      <stop offset="100%" stop-color="#F5C29D"/>
+    </linearGradient>
+
+    <linearGradient id="silver-wig" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#E0E0E0"/>
+      <stop offset="70%" stop-color="#9E9E9E"/>
+      <stop offset="100%" stop-color="#616161"/>
+    </linearGradient>
+
+    <linearGradient id="bun-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4A460"/>
+      <stop offset="100%" stop-color="#D2691E"/>
+    </linearGradient>
+
+    <!-- Halftone Pattern for Pop Art effect -->
+    <pattern id="halftone" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#000000" opacity="0.15"/>
+      <circle cx="12" cy="12" r="3" fill="#FF0055" opacity="0.15"/>
+    </pattern>
+
+    <!-- Andy's Sunglasses Reflection -->
+    <linearGradient id="lens-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="50%" stop-color="#333333"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="8" dy="8" stdDeviation="0" flood-color="#000000"/>
+    </filter>
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background (Quad-split Pop Art Style) -->
+  <g>
+    <rect x="0" y="0" width="400" height="400" fill="#FFFF00" />
+    <rect x="400" y="0" width="400" height="400" fill="#FF3399" />
+    <rect x="0" y="400" width="400" height="400" fill="#00FFFF" />
+    <rect x="400" y="400" width="400" height="400" fill="#9900FF" />
+    <!-- Halftone overlay -->
+    <rect x="0" y="0" width="800" height="800" fill="url(#halftone)" />
+    <!-- Crosshair grid lines -->
+    <line x1="400" y1="0" x2="400" y2="800" stroke="#000" stroke-width="6"/>
+    <line x1="0" y1="400" x2="800" y2="400" stroke="#000" stroke-width="6"/>
+  </g>
+
+  <!-- Main Illustration Group with Hard Comic Shadows (Warhol/Lichtenstein style) -->
+  <g filter="url(#shadow)">
+    
+    <!-- Shoulders / Jacket -->
+    <!-- Black Turtleneck -->
+    <path d="M 230 750 L 230 650 Q 400 580 570 650 L 570 750 Z" fill="#111111" stroke="#000" stroke-width="8"/>
+    <!-- Jacket -->
+    <path d="M 150 800 L 230 640 Q 320 660 400 660 Q 480 660 570 640 L 650 800 Z" fill="#D32F2F" stroke="#000" stroke-width="8"/>
+    <!-- Jacket Lapels & Details -->
+    <path d="M 230 640 L 300 750 L 350 670 Z" fill="#B71C1C" stroke="#000" stroke-width="6"/>
+    <path d="M 570 640 L 500 750 L 450 670 Z" fill="#B71C1C" stroke="#000" stroke-width="6"/>
+
+    <!-- Neck -->
+    <path d="M 310 520 L 320 660 Q 400 680 480 660 L 490 520 Z" fill="url(#skin)" stroke="#000" stroke-width="8"/>
+    <!-- Neck shadow -->
+    <path d="M 320 600 Q 400 630 480 600 Q 480 650 400 660 Q 320 650 320 600 Z" fill="#D89E73"/>
+
+    <!-- Head Base -->
+    <path d="M 290 320 Q 270 480 320 540 Q 400 570 480 540 Q 530 480 510 320 Q 500 270 400 270 Q 300 270 290 320 Z" fill="url(#skin)" stroke="#000" stroke-width="8"/>
+
+    <!-- Face details / contouring (Pop Art harsh shading) -->
+    <path d="M 295 380 Q 285 460 320 520 Q 305 450 315 390 Z" fill="#E8B088" />
+    <path d="M 505 380 Q 515 460 480 520 Q 495 450 485 390 Z" fill="#D89E73" />
+    <!-- Nose -->
+    <path d="M 385 420 L 370 480 Q 390 495 410 480 L 400 420 Z" fill="#E8B088" stroke="#000" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="385" cy="485" r="5" fill="#000"/>
+    <circle cx="415" cy="485" r="5" fill="#000"/>
+
+    <!-- Andy's Iconic Silver Wig (Messy, spiky, voluminous) -->
+    <path d="M 250 350 Q 230 200 320 160 Q 400 120 480 160 Q 570 200 550 350 Q 600 280 570 180 Q 500 90 400 90 Q 300 90 230 180 Q 200 280 250 350 Z" fill="url(#silver-wig)" stroke="#000" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Wig Spikes Extra -->
+    <path d="M 230 240 Q 180 220 220 280 Q 170 290 250 340" fill="url(#silver-wig)" stroke="#000" stroke-width="7"/>
+    <path d="M 570 240 Q 620 220 580 280 Q 630 290 550 340" fill="url(#silver-wig)" stroke="#000" stroke-width="7"/>
+    <path d="M 350 100 Q 400 60 450 100 Q 400 80 350 100 Z" fill="#FFFFFF" stroke="#000" stroke-width="6"/>
+
+    <!-- Ears -->
+    <path d="M 285 410 Q 260 430 285 470" fill="url(#skin)" stroke="#000" stroke-width="6"/>
+    <path d="M 515 410 Q 540 430 515 470" fill="url(#skin)" stroke="#000" stroke-width="6"/>
+
+    <!-- Iconic Sunglasses (Wayfarer style, pitch black) -->
+    <g>
+      <!-- Left Lens -->
+      <path d="M 300 370 L 390 370 L 385 445 Q 340 455 305 440 Z" fill="url(#lens-grad)" stroke="#000" stroke-width="7"/>
+      <!-- Right Lens -->
+      <path d="M 410 370 L 500 370 L 495 440 Q 460 455 415 445 Z" fill="url(#lens-grad)" stroke="#000" stroke-width="7"/>
+      <!-- Bridge -->
+      <rect x="390" y="370" width="20" height="10" fill="#000" stroke="#000" stroke-width="3"/>
+      <!-- Frames / Brows -->
+      <path d="M 285 365 L 395 365 L 405 365 L 515 365 L 525 380 L 495 380 L 410 380 L 400 380 L 390 380 L 295 380 Z" fill="#000"/>
+      <!-- Lens Reflections (Cyan/Pink pop art flash) -->
+      <path d="M 315 380 L 360 380 L 330 420 L 315 420 Z" fill="#00FFFF" opacity="0.8"/>
+      <path d="M 425 380 L 470 380 L 440 420 L 425 420 Z" fill="#00FFFF" opacity="0.8"/>
+    </g>
+
+    <!-- The Hamburger & Hands -->
+    <g>
+      <!-- Hands holding the burger -->
+      <!-- Left Hand -->
+      <path d="M 240 570 Q 200 590 220 640 Q 250 670 290 630 Q 300 590 270 560 Z" fill="url(#skin)" stroke="#000" stroke-width="7"/>
+      <!-- Right Hand -->
+      <path d="M 560 570 Q 600 590 580 640 Q 550 670 510 630 Q 500 590 530 560 Z" fill="url(#skin)" stroke="#000" stroke-width="7"/>
+
+      <!-- THE BURGER (Oversized, appetizing, cartoon pop-art style) -->
+      <!-- Bottom Bun -->
+      <path d="M 260 580 Q 400 640 540 580 Q 560 620 400 630 Q 240 620 260 580 Z" fill="url(#bun-grad)" stroke="#000" stroke-width="7"/>
+      
+      <!-- Burger Patty (with bite taken out? No, he is *about* to eat it or just bit it) -->
+      <path d="M 250 540 Q 400 570 550 540 Q 560 580 400 590 Q 240 580 250 540 Z" fill="#3E2723" stroke="#000" stroke-width="7"/>
+      <!-- Grill marks -->
+      <line x1="320" y1="545" x2="310" y2="575" stroke="#271C19" stroke-width="5"/>
+      <line x1="400" y1="548" x2="390" y2="582" stroke="#271C19" stroke-width="5"/>
+      <line x1="480" y1="545" x2="470" y2="575" stroke="#271C19" stroke-width="5"/>
+
+      <!-- Melted Cheese (Yellow drip) -->
+      <path d="M 265 538 Q 300 560 330 538 Q 370 560 410 538 Q 450 560 480 538 Q 525 560 535 538 L 540 555 Q 480 570 410 555 Q 330 570 260 555 Z" fill="#FFC107" stroke="#000" stroke-width="6"/>
+
+      <!-- Lettuce (Ruffled green) -->
+      <path d="M 245 525 Q 270 540 300 520 Q 330 540 360 520 Q 390 540 420 520 Q 450 540 480 520 Q 510 540 545 525 Q 565 540 540 550 Q 480 560 400 550 Q 320 560 250 550 Z" fill="#4CAF50" stroke="#000" stroke-width="6"/>
+
+      <!-- Tomato Slice (Red) -->
+      <path d="M 270 515 Q 400 535 530 515 Q 535 535 400 540 Q 265 535 270 515 Z" fill="#F44336" stroke="#000" stroke-width="6"/>
+
+      <!-- Top Bun (Massive, shiny with sesame seeds) -->
+      <path d="M 260 510 Q 400 420 540 510 Q 550 540 400 545 Q 250 540 260 510 Z" fill="url(#bun-grad)" stroke="#000" stroke-width="7"/>
+      <!-- Bun Highlight -->
+      <path d="M 310 470 Q 400 440 490 470 Q 450 455 400 455 Q 350 455 310 470 Z" fill="#FFDAB9" opacity="0.6"/>
+
+      <!-- Sesame Seeds -->
+      <ellipse cx="330" cy="480" rx="4" ry="7" transform="rotate(20 330 480)" fill="#FFF" stroke="#000" stroke-width="2"/>
+      <ellipse cx="370" cy="460" rx="4" ry="7" transform="rotate(-15 370 460)" fill="#FFF" stroke="#000" stroke-width="2"/>
+      <ellipse cx="430" cy="465" rx="4" ry="7" transform="rotate(35 430 465)" fill="#FFF" stroke="#000" stroke-width="2"/>
+      <ellipse cx="470" cy="485" rx="4" ry="7" transform="rotate(-30 470 485)" fill="#FFF" stroke="#000" stroke-width="2"/>
+      <ellipse cx="400" cy="495" rx="4" ry="7" transform="rotate(5 400 495)" fill="#FFF" stroke="#000" stroke-width="2"/>
+      <ellipse cx="300" cy="505" rx="4" ry="7" transform="rotate(-10 300 505)" fill="#FFF" stroke="#000" stroke-width="2"/>
+      <ellipse cx="500" cy="505" rx="4" ry="7" transform="rotate(25 500 505)" fill="#FFF" stroke="#000" stroke-width="2"/>
+    </g>
+
+    <!-- Andy's Open Mouth & Tongue (Getting ready to take a bite) -->
+    <g>
+      <path d="M 360 520 Q 400 540 440 520 Q 440 550 400 555 Q 360 550 360 520 Z" fill="#5D001E" stroke="#000" stroke-width="5"/>
+      <path d="M 375 535 Q 400 550 425 535 Q 400 545 375 535 Z" fill="#FF5252"/>
+    </g>
+  </g>
+
+  <!-- Pop Art Action / Sound Effect Text -->
+  <g transform="translate(100, 150) rotate(-15)" filter="url(#glow)">
+    <text x="0" y="0" font-family="'Impact', sans-serif" font-size="80" fill="#FFFF00" stroke="#000" stroke-width="4">MCNURTIONAL!</text>
+  </g>
+  <g transform="translate(520, 100) rotate(10)" filter="url(#glow)">
+    <text x="0" y="0" font-family="'Impact', sans-serif" font-size="70" fill="#00FFFF" stroke="#000" stroke-width="4">ART!</text>
+  </g>
+
+  <!-- Comic Book Border Frame -->
+  <rect x="0" y="0" width="800" height="800" fill="none" stroke="#000000" stroke-width="16"/>
+</svg>

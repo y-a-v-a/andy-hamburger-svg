@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%" style="background-color:#ffeb3b;">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle like pop art -->
+  <circle cx="200" cy="200" r="180" fill="#ff4081" stroke="#000" stroke-width="4"/>
+
+  <!-- Andy's hair / wig -->
+  <g fill="#c0c0c0" stroke="#888" stroke-width="2">
+    <!-- Main hair shape -->
+    <path d="M100,160 Q80,60 150,50 Q200,30 250,50 Q320,60 300,160 Q310,120 280,90 Q220,40 180,90 Q140,120 110,160 Z" />
+    <!-- Hair texture lines -->
+    <path d="M130,100 Q150,70 180,80 M220,80 Q240,60 260,90 M140,140 Q160,120 180,130 M240,130 Q260,120 280,140" fill="none" stroke="#888" stroke-width="3"/>
+  </g>
+
+  <!-- Face -->
+  <ellipse cx="200" cy="190" rx="75" ry="85" fill="#ffe0bd" stroke="#000" stroke-width="3"/>
+
+  <!-- Neck -->
+  <rect x="175" y="270" width="50" height="40" fill="#ffe0bd" stroke="#000" stroke-width="3"/>
+
+  <!-- Sunglasses -->
+  <g fill="#111" stroke="#000" stroke-width="2">
+    <rect x="130" y="160" width="50" height="25" rx="5" transform="rotate(-5 155 172)" />
+    <rect x="220" y="160" width="50" height="25" rx="5" transform="rotate(5 245 172)" />
+  </g>
+  <!-- Sunglass bridge -->
+  <rect x="175" y="168" width="50" height="8" fill="#222" />
+  <!-- Reflection -->
+  <rect x="135" y="165" width="15" height="4" fill="#fff" opacity="0.6" transform="rotate(-5 142 167)" />
+  <rect x="255" y="165" width="15" height="4" fill="#fff" opacity="0.6" transform="rotate(5 262 167)" />
+
+  <!-- Nose -->
+  <path d="M200,185 L190,210 L210,210 Z" fill="#ffd0b0" stroke="#e0a080" stroke-width="2"/>
+
+  <!-- Mouth open -->
+  <ellipse cx="200" cy="225" rx="18" ry="12" fill="#5a1a1a" stroke="#000" stroke-width="2"/>
+
+  <!-- Hamburger -->
+  <g filter="url(#shadow)">
+    <!-- Top bun -->
+    <ellipse cx="260" cy="230" rx="35" ry="20" fill="#e6a23c" stroke="#8b5a2b" stroke-width="3"/>
+    <!-- Sesame seeds -->
+    <circle cx="250" cy="215" r="2" fill="#fff"/>
+    <circle cx="265" cy="218" r="2" fill="#fff"/>
+    <circle cx="255" cy="225" r="2" fill="#fff"/>
+    <circle cx="270" cy="228" r="2" fill="#fff"/>
+    
+    <!-- Lettuce -->
+    <path d="M230,240 Q245,230 260,240 T290,240 L285,245 Q260,255 235,245 Z" fill="#6cbf3e" stroke="#3a7a1f" stroke-width="2"/>
+    
+    <!-- Patty -->
+    <rect x="235" y="245" width="50" height="15" rx="7" fill="#7a4e2e" stroke="#5a3a20" stroke-width="2"/>
+    <!-- Grill marks -->
+    <line x1="245" y1="245" x2="245" y2="260" stroke="#5a3a20" stroke-width="2"/>
+    <line x1="260" y1="245" x2="260" y2="260" stroke="#5a3a20" stroke-width="2"/>
+    <line x1="275" y1="245" x2="275" y2="260" stroke="#5a3a20" stroke-width="2"/>
+    
+    <!-- Tomato -->
+    <rect x="240" y="240" width="40" height="5" rx="2" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+    
+    <!-- Bottom bun -->
+    <ellipse cx="260" cy="265" rx="35" ry="15" fill="#e6a23c" stroke="#8b5a2b" stroke-width="3"/>
+    
+    <!-- Hand holding burger -->
+    <path d="M220,260 Q200,270 210,290 Q230,300 240,270 Z" fill="#ffe0bd" stroke="#000" stroke-width="3"/>
+  </g>
+
+  <!-- Shoulders / Shirt -->
+  <path d="M50,380 Q150,320 200,350 Q250,320 350,380 L400,400 L0,400 Z" fill="#111" stroke="#000" stroke-width="4"/>
+
+  <!-- Text / Pop Art Label -->
+  <text x="200" y="380" text-anchor="middle" font-family="Impact, sans-serif" font-size="28" fill="#ffff00" stroke="#000" stroke-width="2" style="letter-spacing: 2px;">POP!</text>
+</svg>

@@ -58,6 +58,7 @@
   "moonshotai/kimi-k2.6",
   "moonshotai/kimi-k2.6:free",
   "moonshotai/kimi-k2.7-code",
+  "moonshotai/kimi-k3",
   "moonshotai/kimi-k3.1-pro",
   "morph/morph-v3-fast",
   "nex-agi/nex-n2-pro:free",
@@ -93,6 +94,7 @@
   "qwen/qwen3.8-2.4t-a95b",
   "qwen/qwen3.8-27b",
   "qwen/qwen3.8-27b:free",
+  "qwen/qwen3.8-27b:tee",
   "qwen/qwen3.8-flash",
   "qwen/qwen3.8-max-0902",
   "qwen/qwen3.8-max-prime",
@@ -124,6 +126,7 @@
   "z-ai/glm-5.3-flashx",
   "z-ai/glm-5.3-flashx-legal",
   "z-ai/glm-5.3-prime",
+  "z-ai/glm-5.3:free",
   "z-ai/glm-5v-turbo",
   "~anthropic/claude-fable-latest",
   "~deepseek/deepseek-pro-latest",
@@ -131,5 +134,6 @@
   "~google/gemini-carbon-latest",
   "~recursive/flint-latest:free",
   "~z-ai/glm-flash-latest",
-  "~z-ai/glm-flash-latest:tee"
+  "~z-ai/glm-flash-latest:tee",
+  "~z-ai/glm-latest:free"
 ]

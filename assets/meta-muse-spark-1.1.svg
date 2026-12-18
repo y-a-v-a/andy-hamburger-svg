@@ -1,0 +1,84 @@
+<svg width="600" height="700" viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Ben-Day dots pattern -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="2.5" fill="#FF0066" />
+    </pattern>
+  </defs>
+
+  <!-- Background - pop art colors -->
+  <rect width="600" height="700" fill="#2AFF9E"/>
+  <rect width="600" height="700" fill="url(#dots)" opacity="0.25"/>
+
+  <!-- Thick pop-art border -->
+  <rect x="10" y="10" width="580" height="680" fill="none" stroke="black" stroke-width="12"/>
+
+  <!-- Neck / Turtleneck -->
+  <rect x="330" y="480" width="140" height="110" fill="#FFDDBB" stroke="black" stroke-width="6"/>
+  <path d="M 260 580 L 330 510 L 470 510 L 540 580 L 540 680 L 260 680 Z" fill="black" stroke="black" stroke-width="6"/>
+
+  <!-- Face -->
+  <ellipse cx="400" cy="360" rx="135" ry="165" fill="#FFE4C4" stroke="black" stroke-width="7"/>
+
+  <!-- Iconic silver/white hair -->
+  <path d="M 245 350 
+           C 230 280, 260 140, 400 125 
+           C 540 140, 570 280, 555 350
+           C 555 290, 520 220, 400 210
+           C 280 220, 245 290, 245 350 Z" 
+        fill="#FFFFFF" stroke="black" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Hair texture lines -->
+  <path d="M 300 190 C 320 210, 340 195, 360 215" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 380 180 C 400 200, 430 190, 450 210" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 460 200 C 480 220, 500 210, 515 235" fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Sunglasses - Warhol's classic black shades -->
+  <g id="sunglasses">
+    <rect x="292" y="312" width="92" height="62" rx="6" fill="black" stroke="black" stroke-width="6"/>
+    <rect x="416" y="312" width="92" height="62" rx="6" fill="black" stroke="black" stroke-width="6"/>
+    <line x1="384" y1="335" x2="416" y2="335" stroke="black" stroke-width="7"/>
+    <line x1="292" y1="338" x2="265" y2="348" stroke="black" stroke-width="7"/>
+    <line x1="508" y1="338" x2="535" y2="348" stroke="black" stroke-width="7"/>
+  </g>
+
+  <!-- Nose -->
+  <path d="M 406 375 L 388 420 L 415 425" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mouth hidden behind burger -->
+  <ellipse cx="402" cy="440" rx="42" ry="32" fill="black" stroke="black" stroke-width="5"/>
+
+  <!-- HAND holding burger -->
+  <path d="M 305 545 C 330 490, 410 470, 485 495 L 495 540 C 470 580, 340 590, 305 545 Z" 
+        fill="#FFE4C4" stroke="black" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M 360 505 L 365 545 M 410 490 L 415 540 M 455 485 L 460 530" 
+        fill="none" stroke="black" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- THE HAMBURGER -->
+  <g id="hamburger">
+    <!-- Bottom bun -->
+    <ellipse cx="420" cy="478" rx="80" ry="28" fill="#F9C46A" stroke="black" stroke-width="5"/>
+    <!-- Beef patty -->
+    <ellipse cx="420" cy="453" rx="85" ry="24" fill="#5A2E18" stroke="black" stroke-width="5"/>
+    <!-- Cheese -->
+    <path d="M 350 445 L 420 465 L 490 445 L 485 435 L 355 435 Z" fill="#FFEA00" stroke="black" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Lettuce - wavy -->
+    <path d="M 340 432 Q 360 420, 380 432 Q 400 445, 420 432 Q 440 420, 460 432 Q 480 445, 500 432" 
+          fill="#3EDB5A" stroke="black" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Top bun -->
+    <ellipse cx="420" cy="410" rx="82" ry="36" fill="#F9C46A" stroke="black" stroke-width="5"/>
+    <!-- Sesame seeds -->
+    <ellipse cx="390" cy="398" rx="6" ry="3.5" fill="white" stroke="black" stroke-width="2"/>
+    <ellipse cx="415" cy="392" rx="6" ry="3.5" fill="white" stroke="black" stroke-width="2"/>
+    <ellipse cx="445" cy="400" rx="6" ry="3.5" fill="white" stroke="black" stroke-width="2"/>
+    <ellipse cx="430" cy="415" rx="5" ry="3" fill="white" stroke="black" stroke-width="2"/>
+  </g>
+
+  <!-- Beauty mole -->
+  <circle cx="485" cy="415" r="5" fill="black"/>
+
+  <!-- Caption in Warhol style -->
+  <text x="300" y="655" font-family="Impact, 'Arial Black', sans-serif" font-size="58" font-weight="900" 
+        letter-spacing="-2" fill="black" text-anchor="middle">ANDY EATS</text>
+  <text x="304" y="659" font-family="Impact, 'Arial Black', sans-serif" font-size="58" font-weight="900" 
+        letter-spacing="-2" fill="white" text-anchor="middle" opacity="0">ANDY EATS</text>
+</svg>
