@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100">
+  <title>Andy Warhol Eating a Hamburger</title>
+  <desc>A colorful illustrated portrait of Andy Warhol holding and eating a hamburger.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdf19"/>
+      <stop offset="48%" stop-color="#ff4e85"/>
+      <stop offset="100%" stop-color="#19c7dd"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="8" dy="10" stdDeviation="2" flood-color="#111" flood-opacity=".45"/>
+    </filter>
+
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="3" fill="#fff" opacity=".42"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <rect width="900" height="1100" fill="url(#dots)"/>
+
+  <!-- Decorative panels -->
+  <rect x="35" y="40" width="250" height="120" rx="16" fill="#ff6c00" stroke="#151515" stroke-width="8"/>
+  <text x="160" y="116" text-anchor="middle"
+        font-family="Arial Black, Impact, sans-serif" font-size="47" fill="#151515">POP!</text>
+
+  <rect x="620" y="895" width="240" height="130" rx="16" fill="#d5ff27" stroke="#151515" stroke-width="8"/>
+  <text x="740" y="955" text-anchor="middle"
+        font-family="Arial Black, Impact, sans-serif" font-size="28" fill="#151515">HAMBURGER</text>
+  <text x="740" y="992" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="20" fill="#151515">1960s-inspired portrait</text>
+
+  <!-- Body / black turtleneck -->
+  <path d="M188 1080 L223 768
+           Q270 676 377 663
+           L528 663
+           Q648 687 700 790
+           L744 1080 Z"
+        fill="#191919" stroke="#111" stroke-width="10" filter="url(#shadow)"/>
+
+  <!-- Shirt highlights -->
+  <path d="M300 1080 L330 765 Q382 722 430 745 L412 1080 Z"
+        fill="#2d2d2d" opacity=".85"/>
+  <path d="M590 1080 L565 760 Q620 786 659 848 L694 1080 Z"
+        fill="#303030" opacity=".8"/>
+
+  <!-- Neck -->
+  <path d="M392 605 L506 605 L523 711
+           Q454 757 377 704 Z"
+        fill="#f4c7a6" stroke="#111" stroke-width="9"/>
+  <path d="M367 688 Q451 728 531 685 L543 760
+           Q449 790 356 751 Z"
+        fill="#171717" stroke="#111" stroke-width="9"/>
+
+  <!-- Head -->
+  <path d="M298 286
+           Q350 196 452 198
+           Q560 192 615 285
+           L608 463
+           Q591 577 505 644
+           Q445 680 370 635
+           Q300 577 284 467 Z"
+        fill="#f5c9a8" stroke="#111" stroke-width="10" filter="url(#shadow)"/>
+
+  <!-- Ear -->
+  <path d="M588 413 Q651 388 645 455 Q639 514 592 514"
+        fill="#efbb99" stroke="#111" stroke-width="9"/>
+  <path d="M608 438 Q629 426 625 461 Q621 478 602 485"
+        fill="none" stroke="#b56d5e" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Hair, silver spiky wig -->
+  <path d="M277 355
+           Q251 284 296 226
+           L284 154 L335 191
+           L353 111 L389 179
+           L426 96 L449 169
+           L495 99 L506 177
+           L563 120 L548 198
+           L618 157 L581 235
+           L643 228 L603 303
+           Q576 273 548 282
+           Q513 246 472 263
+           Q432 236 394 263
+           Q348 239 306 286 Z"
+        fill="#e7edf1" stroke="#111" stroke-width="10" stroke-linejoin="round"/>
+
+  <path d="M300 286 Q360 230 421 260 Q486 219 577 284"
+        fill="none" stroke="#aab4ba" stroke-width="16" stroke-linecap="round"/>
+  <path d="M325 223 L351 287 M390 178 L407 256 M456 164 L457 251
+           M519 171 L500 255 M569 195 L539 268"
+        stroke="#aab4ba" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- Face shadows -->
+  <path d="M302 417 Q345 384 377 405 L368 538 Q332 513 311 481 Z"
+        fill="#e9ae90" opacity=".65"/>
+  <path d="M548 352 Q588 379 596 447 L579 514 Q547 483 544 437 Z"
+        fill="#e7ad8e" opacity=".55"/>
+
+  <!-- Eyebrows -->
+  <path d="M341 360 Q383 337 420 360"
+        fill="none" stroke="#634b43" stroke-width="12" stroke-linecap="round"/>
+  <path d="M485 357 Q528 334 564 361"
+        fill="none" stroke="#634b43" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Eyes -->
+  <ellipse cx="383" cy="397" rx="27" ry="17" fill="#fff" stroke="#111" stroke-width="7"/>
+  <ellipse cx="527" cy="397" rx="27" ry="17" fill="#fff" stroke="#111" stroke-width="7"/>
+  <circle cx="386" cy="399" r="10" fill="#4387a1"/>
+  <circle cx="530" cy="399" r="10" fill="#4387a1"/>
+  <circle cx="389" cy="396" r="4" fill="#111"/>
+  <circle cx="533" cy="396" r="4" fill="#111"/>
+
+  <!-- Nose -->
+  <path d="M454 399 L435 471 L466 482"
+        fill="none" stroke="#b66d5d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mouth behind burger -->
+  <path d="M402 540 Q450 563 497 537"
+        fill="none" stroke="#9d3f48" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- Left arm / hand holding burger -->
+  <path d="M218 850 Q257 766 335 759
+           Q369 761 391 794
+           L436 862 L352 936
+           Q288 907 235 895 Z"
+        fill="#1c1c1c" stroke="#111" stroke-width="10"/>
+
+  <path d="M329 811 Q359 779 391 801
+           L459 861 Q478 880 463 903
+           Q447 925 422 909
+           L361 863 L333 880
+           Q305 876 304 849 Z"
+        fill="#f5c9a8" stroke="#111" stroke-width="9"/>
+
+  <!-- Right hand near burger -->
+  <path d="M564 813 Q599 777 630 800
+           L684 849 Q707 872 688 896
+           Q668 915 646 897
+           L599 861 L574 892
+           Q545 886 543 858 Z"
+        fill="#f5c9a8" stroke="#111" stroke-width="9"/>
+
+  <!-- Burger shadow -->
+  <ellipse cx="499" cy="846" rx="163" ry="44" fill="#111" opacity=".3"/>
+
+  <!-- Hamburger -->
+  <g filter="url(#shadow)" stroke="#111" stroke-width="9" stroke-linejoin="round">
+    <!-- Bottom bun -->
+    <path d="M365 855 Q499 892 635 855
+             L623 910 Q500 944 377 910 Z"
+          fill="#e79840"/>
+
+    <!-- Patty -->
+    <path d="M351 807 Q499 839 649 804
+             L637 856 Q499 889 364 856 Z"
+          fill="#6b2e1e"/>
+
+    <!-- Cheese -->
+    <path d="M360 766 L641 759 L607 822 L550 806 L504 842
+             L454 805 L393 827 Z"
+          fill="#ffd52a"/>
+
+    <!-- Lettuce -->
+    <path d="M350 743 Q381 722 415 743
+             Q445 716 481 740
+             Q514 713 546 739
+             Q584 716 643 746
+             L631 778 Q602 792 574 774
+             Q537 796 501 774
+             Q463 797 429 775
+             Q389 795 357 773 Z"
+          fill="#49af51"/>
+
+    <!-- Tomato -->
+    <path d="M374 727 Q500 750 627 724
+             L625 758 Q501 784 376 758 Z"
+          fill="#e74b45"/>
+
+    <!-- Top bun -->
+    <path d="M357 730 Q369 627 497 614
+             Q625 627 643 730
+             Q505 757 357 730 Z"
+          fill="#efac50"/>
+
+    <!-- Bun highlight -->
+    <path d="M388 700 Q425 648 498 646 Q565 650 610 700
+             Q500 681 388 700 Z"
+          fill="#ffc86f" opacity=".8" stroke="none"/>
+
+    <!-- Sesame seeds -->
+    <g fill="#fff3c9" stroke="none">
+      <ellipse cx="422" cy="678" rx="10" ry="4" transform="rotate(-22 422 678)"/>
+      <ellipse cx="461" cy="654" rx="10" ry="4" transform="rotate(12 461 654)"/>
+      <ellipse cx="506" cy="646" rx="10" ry="4" transform="rotate(-12 506 646)"/>
+      <ellipse cx="551" cy="662" rx="10" ry="4" transform="rotate(24 551 662)"/>
+      <ellipse cx="586" cy="691" rx="10" ry="4" transform="rotate(-18 586 691)"/>
+      <ellipse cx="474" cy="697" rx="10" ry="4" transform="rotate(-18 474 697)"/>
+    </g>
+  </g>
+
+  <!-- Fingers over burger -->
+  <path d="M344 803 Q361 780 380 795 L416 824
+           Q428 838 415 851 Q402 862 388 851
+           L357 829 Z"
+        fill="#f5c9a8" stroke="#111" stroke-width="7"/>
+  <path d="M653 799 Q636 778 619 795 L583 825
+           Q572 839 585 852 Q599 863 612 851
+           L642 829 Z"
+        fill="#f5c9a8" stroke="#111" stroke-width="7"/>
+
+  <!-- Caption -->
+  <text x="450" y="1060" text-anchor="middle"
+        font-family="Arial Black, Impact, sans-serif"
+        font-size="34" letter-spacing="3" fill="#fff">ANDY &amp; THE BURGER</text>
+</svg>

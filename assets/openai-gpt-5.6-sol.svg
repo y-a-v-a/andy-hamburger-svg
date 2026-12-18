@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Andy Warhol Eating a Hamburger</title>
+  <desc>A colorful pop-art-style vector illustration of Andy Warhol taking a bite from a hamburger.</desc>
+
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe2cf"/>
+      <stop offset="1" stop-color="#f2ad9d"/>
+    </linearGradient>
+
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc94f"/>
+      <stop offset="1" stop-color="#e98919"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="8" dy="10" stdDeviation="4"
+                    flood-color="#24104f" flood-opacity=".45"/>
+    </filter>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3" fill="#ffec00" opacity=".55"/>
+    </pattern>
+  </defs>
+
+  <!-- Pop-art background -->
+  <rect width="800" height="800" fill="#ef3fa9"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <path d="M0 160 L800 20 L800 135 L0 280Z" fill="#18d5d1" opacity=".9"/>
+  <path d="M0 650 L800 510 L800 800 L0 800Z" fill="#ffec00"/>
+  <path d="M70 0 L180 0 L80 800 L0 800Z" fill="#ff5a32" opacity=".75"/>
+
+  <!-- Pop-art burst -->
+  <g transform="translate(600 245)" fill="#fff" stroke="#24104f" stroke-width="7">
+    <path d="M0-150 L22-72 L75-130 L70-52 L145-75 L88-20
+             L160 0 L88 22 L145 76 L70 53 L75 132 L22 73
+             L0 152 L-22 73 L-75 132 L-70 53 L-145 76
+             L-88 22 L-160 0 L-88-20 L-145-75 L-70-52
+             L-75-130 L-22-72Z"/>
+  </g>
+  <text x="600" y="230" text-anchor="middle"
+        font-family="Arial Black, sans-serif" font-size="35"
+        fill="#ef3fa9" stroke="#24104f" stroke-width="2">YUM!</text>
+
+  <!-- Torso and black turtleneck -->
+  <path d="M190 800 Q190 600 275 540 Q350 505 455 540
+           Q565 575 610 800Z"
+        fill="#15121d" stroke="#24104f" stroke-width="10"/>
+  <path d="M315 505 Q365 480 430 505 L455 615
+           Q375 655 290 610Z"
+        fill="#09090d" stroke="#24104f" stroke-width="9"/>
+
+  <!-- Neck -->
+  <path d="M315 420 L430 420 L438 545
+           Q375 575 305 535Z"
+        fill="url(#face)" stroke="#24104f" stroke-width="9"/>
+
+  <!-- Face -->
+  <path d="M246 185
+           Q280 107 386 112
+           Q491 120 506 218
+           L487 376
+           Q475 449 392 490
+           Q337 503 286 449
+           Q252 408 239 323
+           Q215 265 246 185Z"
+        fill="url(#face)" stroke="#24104f" stroke-width="10"
+        filter="url(#shadow)"/>
+
+  <!-- Ear -->
+  <path d="M245 270 Q207 255 214 315 Q220 370 259 360"
+        fill="#efb09e" stroke="#24104f" stroke-width="9"/>
+
+  <!-- Silver Warhol-style wig -->
+  <g fill="#ececf3" stroke="#24104f" stroke-width="8" stroke-linejoin="round">
+    <path d="M235 240
+             Q187 182 242 145
+             Q230 92 292 106
+             Q312 48 354 91
+             Q392 35 414 92
+             Q470 53 469 116
+             Q529 110 495 170
+             Q531 199 498 245
+             Q473 195 445 178
+             Q405 145 351 158
+             Q292 165 235 240Z"/>
+    <path d="M249 177 L223 121 L278 151 L270 84 L318 138
+             L341 64 L363 136 L411 62 L404 141 L473 88
+             L446 158 L508 139 L467 198"
+          fill="none"/>
+  </g>
+
+  <!-- Hair streaks -->
+  <g stroke="#9da2b1" stroke-width="6" stroke-linecap="round">
+    <path d="M264 153 Q292 112 319 106"/>
+    <path d="M307 145 Q341 98 356 91"/>
+    <path d="M358 145 Q390 101 411 91"/>
+    <path d="M409 151 Q446 117 464 119"/>
+  </g>
+
+  <!-- Brows -->
+  <path d="M270 265 Q313 238 350 263"
+        fill="none" stroke="#5c3334" stroke-width="11" stroke-linecap="round"/>
+  <path d="M390 258 Q437 235 469 263"
+        fill="none" stroke="#5c3334" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- Eyes -->
+  <path d="M276 286 Q314 265 348 289 Q313 308 276 286Z"
+        fill="#fff" stroke="#24104f" stroke-width="6"/>
+  <circle cx="316" cy="287" r="10" fill="#38c9d4"/>
+  <circle cx="316" cy="287" r="5" fill="#24104f"/>
+
+  <path d="M390 283 Q430 262 464 286 Q427 305 390 283Z"
+        fill="#fff" stroke="#24104f" stroke-width="6"/>
+  <circle cx="428" cy="284" r="10" fill="#38c9d4"/>
+  <circle cx="428" cy="284" r="5" fill="#24104f"/>
+
+  <!-- Nose -->
+  <path d="M373 282 Q350 342 365 357 Q382 367 401 353"
+        fill="none" stroke="#b86f70" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Cheek accents -->
+  <path d="M270 350 Q305 365 326 350" fill="none"
+        stroke="#ef4f84" stroke-width="8" opacity=".55"/>
+  <path d="M417 344 Q453 354 473 335" fill="none"
+        stroke="#ef4f84" stroke-width="8" opacity=".55"/>
+
+  <!-- Open mouth -->
+  <path d="M338 397 Q382 375 430 397
+           Q390 442 341 415Z"
+        fill="#7b173d" stroke="#24104f" stroke-width="8"/>
+  <path d="M349 401 Q383 391 417 400"
+        fill="none" stroke="#fff" stroke-width="9"/>
+  <path d="M360 422 Q388 406 413 419"
+        fill="none" stroke="#f65a82" stroke-width="7"/>
+
+  <!-- Arm -->
+  <path d="M520 800 Q500 680 530 602 Q552 548 606 546
+           Q659 547 664 596 Q667 638 626 674
+           L590 800Z"
+        fill="#191622" stroke="#24104f" stroke-width="10"/>
+
+  <!-- Hand holding burger -->
+  <path d="M505 589
+           Q481 569 493 544
+           Q503 524 527 535
+           L555 553
+           Q557 518 580 519
+           Q599 519 598 544
+           Q611 515 631 525
+           Q649 535 638 561
+           Q657 546 671 564
+           Q686 585 657 610
+           Q612 650 548 639
+           Q521 632 505 589Z"
+        fill="url(#face)" stroke="#24104f" stroke-width="9"/>
+
+  <!-- Hamburger -->
+  <g filter="url(#shadow)" stroke="#24104f" stroke-width="7" stroke-linejoin="round">
+    <!-- Bottom bun -->
+    <path d="M458 527 Q541 549 655 520
+             L648 559 Q540 594 461 559Z"
+          fill="url(#bun)"/>
+
+    <!-- Patty -->
+    <path d="M455 500 Q530 482 659 501
+             L651 530 Q543 548 456 526Z"
+          fill="#63301f"/>
+
+    <!-- Cheese -->
+    <path d="M461 482 Q548 467 658 486
+             L635 509 L603 499 L570 520 L536 498
+             L500 513 L457 502Z"
+          fill="#ffdc2e"/>
+
+    <!-- Lettuce -->
+    <path d="M457 470
+             Q478 450 501 468
+             Q523 442 546 466
+             Q570 444 591 466
+             Q615 444 662 470
+             L653 490 Q620 478 589 490
+             Q560 477 530 491
+             Q493 478 458 493Z"
+          fill="#46c957"/>
+
+    <!-- Tomato -->
+    <path d="M467 453 Q550 432 654 453 L650 474
+             Q552 490 462 474Z"
+          fill="#f04a3c"/>
+
+    <!-- Top bun -->
+    <path d="M458 454
+             Q470 376 559 371
+             Q637 369 661 449
+             Q560 468 458 454Z"
+          fill="url(#bun)"/>
+  </g>
+
+  <!-- Bite marks facing the mouth -->
+  <g fill="#ef3fa9">
+    <circle cx="459" cy="432" r="20"/>
+    <circle cx="471" cy="455" r="17"/>
+    <circle cx="460" cy="477" r="15"/>
+  </g>
+
+  <!-- Sesame seeds -->
+  <g fill="#fff4b0" stroke="#b66c1c" stroke-width="2">
+    <ellipse cx="508" cy="408" rx="8" ry="4" transform="rotate(-20 508 408)"/>
+    <ellipse cx="550" cy="397" rx="8" ry="4" transform="rotate(18 550 397)"/>
+    <ellipse cx="594" cy="407" rx="8" ry="4" transform="rotate(-12 594 407)"/>
+    <ellipse cx="625" cy="427" rx="8" ry="4" transform="rotate(22 625 427)"/>
+    <ellipse cx="535" cy="433" rx="8" ry="4" transform="rotate(9 535 433)"/>
+  </g>
+
+  <!-- Crumbs -->
+  <g fill="#ffc94f" stroke="#24104f" stroke-width="3">
+    <circle cx="456" cy="401" r="6"/>
+    <circle cx="478" cy="382" r="5"/>
+    <circle cx="448" cy="457" r="4"/>
+  </g>
+
+  <!-- Graphic outline accents -->
+  <path d="M85 710 Q170 674 238 696"
+        fill="none" stroke="#18d5d1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M610 718 L729 684"
+        fill="none" stroke="#ef3fa9" stroke-width="18" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <rect width="400" height="480" fill="#f5f0e6"/>
+  
+  <!-- Table / surface hint -->
+  <ellipse cx="200" cy="420" rx="140" ry="28" fill="#d4c4a8" opacity="0.5"/>
+  
+  <!-- Body / black turtleneck -->
+  <ellipse cx="200" cy="380" rx="95" ry="70" fill="#1a1a1a"/>
+  <path d="M120 340 Q200 300 280 340 L280 420 Q200 450 120 420 Z" fill="#1a1a1a"/>
+  
+  <!-- Neck -->
+  <rect x="175" y="250" width="50" height="55" rx="8" fill="#f0c9a0"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="175" rx="78" ry="90" fill="#f0c9a0"/>
+  
+  <!-- Warhol white-blonde hair (signature look) -->
+  <path d="M115 160 Q100 90 140 55 Q170 30 200 35 Q230 30 260 55 Q300 90 285 160
+           Q275 100 250 75 Q220 55 200 58 Q180 55 150 75 Q125 100 115 160 Z" fill="#f7f2e0"/>
+  <path d="M125 155 Q130 110 155 85 Q180 65 200 68 Q220 65 245 85 Q270 110 275 155
+           Q260 120 235 100 Q210 85 200 88 Q190 85 165 100 Q140 120 125 155 Z" fill="#ebe6d4"/>
+  <!-- Hair texture streaks -->
+  <path d="M145 70 Q160 90 155 120" stroke="#ddd8c4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M200 50 Q205 80 198 115" stroke="#ddd8c4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M250 70 Q245 95 255 125" stroke="#ddd8c4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Ears -->
+  <ellipse cx="122" cy="175" rx="14" ry="22" fill="#e8b890"/>
+  <ellipse cx="278" cy="175" rx="14" ry="22" fill="#e8b890"/>
+  
+  <!-- Glasses frames (round/thick Warhol style) -->
+  <circle cx="168" cy="175" r="28" fill="none" stroke="#2a2a2a" stroke-width="5"/>
+  <circle cx="232" cy="175" r="28" fill="none" stroke="#2a2a2a" stroke-width="5"/>
+  <line x1="196" y1="175" x2="204" y2="175" stroke="#2a2a2a" stroke-width="4"/>
+  <line x1="140" y1="172" x2="128" y2="168" stroke="#2a2a2a" stroke-width="4"/>
+  <line x1="260" y1="172" x2="272" y2="168" stroke="#2a2a2a" stroke-width="4"/>
+  
+  <!-- Eyes behind glasses -->
+  <ellipse cx="168" cy="175" rx="10" ry="8" fill="#2c1810"/>
+  <ellipse cx="232" cy="175" rx="10" ry="8" fill="#2c1810"/>
+  <circle cx="171" cy="172" r="3" fill="#fff"/>
+  <circle cx="235" cy="172" r="3" fill="#fff"/>
+  
+  <!-- Nose -->
+  <path d="M200 175 L195 205 Q200 212 205 205 Z" fill="#e0b080"/>
+  <path d="M200 188 L198 205" stroke="#d4a070" stroke-width="1.5" fill="none"/>
+  
+  <!-- Cheeks -->
+  <ellipse cx="145" cy="200" rx="18" ry="12" fill="#e8a888" opacity="0.35"/>
+  <ellipse cx="255" cy="200" rx="18" ry="12" fill="#e8a888" opacity="0.35"/>
+  
+  <!-- Mouth open, eating -->
+  <ellipse cx="200" cy="235" rx="22" ry="16" fill="#5a2030"/>
+  <path d="M182 230 Q200 242 218 230" fill="#c47878"/>
+  <!-- Teeth -->
+  <rect x="188" y="228" width="8" height="6" rx="1" fill="#fff"/>
+  <rect x="198" y="228" width="8" height="6" rx="1" fill="#fff"/>
+  <rect x="208" y="228" width="6" height="6" rx="1" fill="#fff"/>
+  
+  <!-- Hamburger held up to mouth -->
+  <!-- Hands -->
+  <ellipse cx="130" cy="280" rx="28" ry="18" fill="#f0c9a0" transform="rotate(-25 130 280)"/>
+  <ellipse cx="270" cy="280" rx="28" ry="18" fill="#f0c9a0" transform="rotate(25 270 280)"/>
+  <!-- Fingers left -->
+  <ellipse cx="115" cy="268" rx="8" ry="14" fill="#f0c9a0" transform="rotate(-40 115 268)"/>
+  <ellipse cx="125" cy="262" rx="7" ry="13" fill="#f0c9a0" transform="rotate(-20 125 262)"/>
+  <!-- Fingers right -->
+  <ellipse cx="285" cy="268" rx="8" ry="14" fill="#f0c9a0" transform="rotate(40 285 268)"/>
+  <ellipse cx="275" cy="262" rx="7" ry="13" fill="#f0c9a0" transform="rotate(20 275 262)"/>
+  
+  <!-- Burger bun bottom -->
+  <ellipse cx="200" cy="295" rx="55" ry="18" fill="#d4a017"/>
+  <ellipse cx="200" cy="290" rx="52" ry="14" fill="#e8b84a"/>
+  
+  <!-- Patty -->
+  <ellipse cx="200" cy="275" rx="50" ry="12" fill="#5c3310"/>
+  <ellipse cx="200" cy="272" rx="48" ry="9" fill="#6b3a14"/>
+  
+  <!-- Cheese -->
+  <path d="M150 268 L250 268 L255 278 L145 278 Z" fill="#f5c518"/>
+  <path d="M148 278 Q140 290 155 288" fill="#f5c518"/>
+  <path d="M252 278 Q260 292 245 288" fill="#f5c518"/>
+  
+  <!-- Lettuce -->
+  <path d="M155 262 Q170 255 185 262 Q200 252 215 262 Q230 255 245 262 L248 270 Q230 265 215 270 Q200 260 185 270 Q170 265 152 270 Z" fill="#4a9c3f"/>
+  
+  <!-- Tomato -->
+  <ellipse cx="175" cy="265" rx="18" ry="6" fill="#c43c2c"/>
+  <ellipse cx="225" cy="266" rx="16" ry="5" fill="#c43c2c"/>
+  
+  <!-- Bun top -->
+  <ellipse cx="200" cy="250" rx="55" ry="22" fill="#e8b84a"/>
+  <path d="M145 250 Q200 220 255 250 Q200 255 145 250 Z" fill="#f0c85c"/>
+  <!-- Sesame seeds -->
+  <ellipse cx="175" cy="238" rx="4" ry="2.5" fill="#f5f0d8" transform="rotate(-20 175 238)"/>
+  <ellipse cx="195" cy="232" rx="4" ry="2.5" fill="#f5f0d8" transform="rotate(10 195 232)"/>
+  <ellipse cx="215" cy="235" rx="4" ry="2.5" fill="#f5f0d8" transform="rotate(-5 215 235)"/>
+  <ellipse cx="230" cy="242" rx="3.5" ry="2" fill="#f5f0d8" transform="rotate(15 230 242)"/>
+  <ellipse cx="160" cy="245" rx="3.5" ry="2" fill="#f5f0d8" transform="rotate(-30 160 245)"/>
+  <ellipse cx="205" cy="245" rx="3" ry="2" fill="#f5f0d8"/>
+  
+  <!-- Bite taken / connection to mouth -->
+  <path d="M185 235 Q200 248 215 235" fill="#e8b84a" opacity="0.9"/>
+  
+  <!-- Subtle pop-art dots (Warhol nod) -->
+  <circle cx="50" cy="50" r="4" fill="#e85a4f" opacity="0.4"/>
+  <circle cx="70" cy="40" r="3" fill="#e85a4f" opacity="0.3"/>
+  <circle cx="45" cy="75" r="3.5" fill="#e85a4f" opacity="0.35"/>
+  <circle cx="350" cy="55" r="4" fill="#4a90d9" opacity="0.4"/>
+  <circle cx="330" cy="40" r="3" fill="#4a90d9" opacity="0.3"/>
+  <circle cx="355" cy="80" r="3.5" fill="#4a90d9" opacity="0.35"/>
+  <circle cx="40" cy="400" r="3" fill="#f0c85c" opacity="0.35"/>
+  <circle cx="360" cy="390" r="3" fill="#f0c85c" opacity="0.35"/>
+</svg>

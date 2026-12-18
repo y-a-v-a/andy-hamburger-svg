@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <style>
+      .outline { fill: none; stroke: #111; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- pop background -->
+  <rect width="400" height="480" fill="#ff3cac"/>
+  <rect x="18" y="18" width="364" height="444" fill="#ffe600" stroke="#111" stroke-width="6"/>
+
+  <!-- hair -->
+  <path d="M110 150
+           C100 70 150 40 200 48
+           C260 36 310 80 300 150
+           C292 120 250 100 200 108
+           C155 100 118 122 110 150 Z" fill="#f4f1e8" class="outline"/>
+  <path d="M128 118 C150 90 180 82 200 90 C175 100 150 112 128 118 Z" fill="#ddd8cc"/>
+
+  <!-- face -->
+  <ellipse cx="205" cy="175" rx="78" ry="90" fill="#f6c7a1" class="outline"/>
+
+  <!-- ears -->
+  <ellipse cx="128" cy="180" rx="14" ry="22" fill="#f6c7a1" class="outline"/>
+  <ellipse cx="282" cy="178" rx="14" ry="22" fill="#f6c7a1" class="outline"/>
+
+  <!-- glasses -->
+  <rect x="138" y="148" width="52" height="36" rx="6" fill="#7ec8ff" class="outline"/>
+  <rect x="210" y="148" width="52" height="36" rx="6" fill="#7ec8ff" class="outline"/>
+  <path d="M190 166 H210" class="outline"/>
+  <path d="M138 164 H122" class="outline"/>
+  <path d="M262 164 H292" class="outline"/>
+  <!-- eyes -->
+  <circle cx="164" cy="166" r="6" fill="#111"/>
+  <circle cx="236" cy="166" r="6" fill="#111"/>
+
+  <!-- nose -->
+  <path d="M198 168 C190 190 198 200 210 198" class="outline"/>
+
+  <!-- mouth open around burger -->
+  <path d="M168 210 Q205 228 242 208" fill="#c45a6a" class="outline"/>
+
+  <!-- neck / shirt -->
+  <path d="M160 250 L150 310 L260 310 L248 250" fill="#f6c7a1" class="outline"/>
+  <path d="M120 310
+           L90 430
+           L310 430
+           L280 310 Z" fill="#111"/>
+  <path d="M175 310 L200 360 L225 310" fill="#fff"/>
+  <circle cx="200" cy="345" r="6" fill="#111"/>
+
+  <!-- hand -->
+  <ellipse cx="248" cy="300" rx="28" ry="18" fill="#f6c7a1" class="outline" transform="rotate(-20 248 300)"/>
+
+  <!-- hamburger -->
+  <g transform="translate(70,188)">
+    <!-- top bun -->
+    <path d="M20 48
+             C20 18 150 10 175 42
+             C178 52 20 58 20 48 Z" fill="#f4a261" class="outline"/>
+    <circle cx="55" cy="32" r="3" fill="#e9c46a"/>
+    <circle cx="80" cy="26" r="3" fill="#e9c46a"/>
+    <circle cx="108" cy="30" r="3" fill="#e9c46a"/>
+    <circle cx="132" cy="36" r="3" fill="#e9c46a"/>
+    <!-- lettuce -->
+    <path d="M18 52 Q40 42 60 54 Q80 40 100 54 Q125 40 150 52 Q170 44 182 54 L175 62 L22 62 Z" fill="#2a9d8f" class="outline"/>
+    <!-- cheese -->
+    <path d="M22 60 L178 58 L170 74 L16 76 Z" fill="#ffe600" class="outline"/>
+    <!-- patty -->
+    <path d="M16 72
+             C16 66 180 62 184 74
+             C186 90 20 94 16 80 Z" fill="#6f4e37" class="outline"/>
+    <!-- bottom bun -->
+    <path d="M22 88
+             C30 108 160 110 176 86
+             L170 78 L28 80 Z" fill="#e76f51" class="outline"/>
+  </g>
+
+  <!-- caption, pop-art style -->
+  <rect x="48" y="400" width="304" height="36" fill="#fff" stroke="#111" stroke-width="4"/>
+  <text x="200" y="424" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#111" letter-spacing="1">WARHOL EATS</text>
+</svg>
