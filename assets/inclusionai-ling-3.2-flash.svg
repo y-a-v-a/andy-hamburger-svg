@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 960" width="860" height="960" role="img" aria-labelledby="t d">
+  <title id="t">Andy Warhol eats a hamburger — four panel pop-art print</title>
+  <desc id="d">A two-by-two grid of screen-print style portraits of a man with a silver wig and thick glasses
+  holding a hamburger to his mouth, each panel in a different bold colour combination.</desc>
+
+  <defs>
+    <!-- halftone screen-print dots -->
+    <pattern id="halftone" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="6.5" cy="6.5" r="2.8" fill="#000000"/>
+    </pattern>
+
+    <!-- the figure: skin is "currentColor" so each panel can tint it -->
+    <g id="warhol">
+      <!-- neck -->
+      <rect x="172" y="228" width="46" height="58" rx="6" fill="currentColor"/>
+      <path d="M172 232 h46 v14 c-15 10 -31 10 -46 0 Z" fill="#000" opacity=".15"/>
+
+      <!-- head + ears -->
+      <ellipse cx="138" cy="170" rx="9" ry="15" fill="currentColor"/>
+      <ellipse cx="252" cy="170" rx="9" ry="15" fill="currentColor"/>
+      <ellipse cx="195" cy="165" rx="58" ry="68" fill="currentColor"/>
+
+      <!-- silver wig -->
+      <path d="M134 175 C126 105 156 76 195 76 C234 76 264 105 256 175 L246 175
+               C250 126 236 100 195 100 C154 100 140 126 144 175 Z" fill="#E8E8E8"/>
+      <path d="M134 166 L134 216 L150 216 L150 172 Z" fill="#E8E8E8"/>
+      <path d="M256 166 L256 216 L240 216 L240 172 Z" fill="#E8E8E8"/>
+      <path d="M158 104 L170 134 L180 106 L194 140 L208 106 L218 132 L230 104 Z" fill="#E8E8E8"/>
+      <g stroke="#B4B4B4" stroke-width="2" opacity=".7" fill="none" stroke-linecap="round">
+        <path d="M152 92 C148 118 148 146 150 168"/>
+        <path d="M172 84 C170 110 168 140 168 162"/>
+        <path d="M196 80 C196 106 196 136 196 158"/>
+        <path d="M220 84 C222 110 224 140 224 162"/>
+        <path d="M240 92 C244 118 246 146 246 168"/>
+      </g>
+
+      <!-- glasses -->
+      <g fill="#FFFFFF" fill-opacity=".14" stroke="#111111" stroke-width="7">
+        <rect x="142" y="146" width="46" height="34" rx="11"/>
+        <rect x="202" y="146" width="46" height="34" rx="11"/>
+        <path d="M188 162 H202" fill="none"/>
+        <path d="M142 160 L132 166" fill="none"/>
+        <path d="M248 160 L258 166" fill="none"/>
+      </g>
+
+      <!-- eyes, nose, mouth -->
+      <circle cx="165" cy="164" r="4.5" fill="#111111"/>
+      <circle cx="225" cy="164" r="4.5" fill="#111111"/>
+      <path d="M195 178 L191 200 Q195 206 200 201" stroke="#C08A63" stroke-width="4"
+            fill="none" stroke-linecap="round"/>
+      <path d="M176 228 Q195 240 214 228" stroke="#A34A4A" stroke-width="4.5"
+            fill="none" stroke-linecap="round"/>
+
+      <!-- arm reaching up with the burger -->
+      <path d="M282 392 C282 332 280 302 272 290" stroke="currentColor" stroke-width="34"
+            fill="none" stroke-linecap="round"/>
+      <ellipse cx="272" cy="288" rx="44" ry="26" fill="currentColor" transform="rotate(-8 272 288)"/>
+
+      <!-- hamburger -->
+      <g>
+        <path d="M225 232 C225 205 243 194 265 194 C287 194 305 205 305 232 Z" fill="#E3A44F"/>
+        <g fill="#FFF3D6">
+          <ellipse cx="248" cy="212" rx="4" ry="2.4" transform="rotate(-18 248 212)"/>
+          <ellipse cx="265" cy="206" rx="4" ry="2.4"/>
+          <ellipse cx="283" cy="212" rx="4" ry="2.4" transform="rotate(18 283 212)"/>
+        </g>
+        <path d="M224 234 Q233 226 242 234 Q251 242 260 234 Q269 226 278 234
+                 Q287 242 296 234 Q303 228 308 235" stroke="#7CC24A" stroke-width="6"
+              fill="none" stroke-linecap="round"/>
+        <path d="M226 240 H304 V248 H292 L288 255 L282 248 H240 L236 255 L230 248 H226 Z" fill="#F2C23C"/>
+        <rect x="224" y="250" width="82" height="11" rx="5.5" fill="#6E3F1E"/>
+        <rect x="226" y="262" width="78" height="10" rx="5" fill="#D99A4E"/>
+      </g>
+
+      <!-- fingers gripping the burger -->
+      <g fill="currentColor">
+        <rect x="224" y="252" width="26" height="17" rx="8"/>
+        <rect x="252" y="250" width="26" height="18" rx="8"/>
+        <rect x="280" y="252" width="26" height="17" rx="8"/>
+        <ellipse cx="220" cy="272" rx="14" ry="10"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- black frame / mat -->
+  <rect x="0" y="0" width="860" height="960" fill="#111111"/>
+
+  <!-- PANEL 1 -->
+  <g transform="translate(40,40)">
+    <rect width="390" height="390" fill="#FFD400"/>
+    <rect width="390" height="390" fill="url(#halftone)" opacity=".13"/>
+    <path d="M80 390 C92 322 132 292 168 278 L222 278 C258 292 298 322 310 390 Z" fill="#00A6D6"/>
+    <use href="#warhol" color="#F7E7C6"/>
+  </g>
+
+  <!-- PANEL 2 -->
+  <g transform="translate(430,40)">
+    <rect width="390" height="390" fill="#E62E7A"/>
+    <rect width="390" height="390" fill="url(#halftone)" opacity=".18"/>
+    <path d="M80 390 C92 322 132 292 168 278 L222 278 C258 292 298 322 310 390 Z" fill="#22B14C"/>
+    <use href="#warhol" color="#F5D9A8"/>
+  </g>
+
+  <!-- PANEL 3 -->
+  <g transform="translate(40,430)">
+    <rect width="390" height="390" fill="#00A6D6"/>
+    <rect width="390" height="390" fill="url(#halftone)" opacity=".16"/>
+    <path d="M80 390 C92 322 132 292 168 278 L222 278 C258 292 298 322 310 390 Z" fill="#FF3B30"/>
+    <use href="#warhol" color="#FFE0B2"/>
+  </g>
+
+  <!-- PANEL 4 -->
+  <g transform="translate(430,430)">
+    <rect width="390" height="390" fill="#7ED321"/>
+    <rect width="390" height="390" fill="url(#halftone)" opacity=".15"/>
+    <path d="M80 390 C92 322 132 292 168 278 L222 278 C258 292 298 322 310 390 Z" fill="#6A0DAD"/>
+    <use href="#warhol" color="#F3C79B"/>
+  </g>
+
+  <!-- caption -->
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="430" y="866" font-size="42" font-weight="bold" fill="#FFFFFF" letter-spacing="4">
+      ANDY WARHOL EATS A HAMBURGER
+    </text>
+    <text x="430" y="908" font-size="20" fill="#FFD400" letter-spacing="6">
+      FOUR SERVINGS · SILKSCREEN · 1962
+    </text>
+  </g>
+</svg>

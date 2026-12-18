@@ -1,0 +1,422 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Andy Warhol Eating a Hamburger</title>
+
+  <defs>
+    <!-- Inner print clip path -->
+    <clipPath id="frameClip">
+      <rect x="24" y="24" width="552" height="552" />
+    </clipPath>
+
+    <!-- Pop-art halftone dot pattern -->
+    <pattern id="halftonePink" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="2.2" fill="#E32B74" opacity="0.45" />
+      <circle cx="10.5" cy="10.5" r="2.2" fill="#E32B74" opacity="0.45" />
+    </pattern>
+
+    <!-- Subtle yellow dot texture for halo -->
+    <pattern id="halftoneYellow" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.4" fill="#F2B705" opacity="0.45" />
+    </pattern>
+
+    <!-- Glasses lens clip paths -->
+    <clipPath id="leftLensClip">
+      <rect x="229" y="206" width="63" height="50" rx="14" />
+    </clipPath>
+    <clipPath id="rightLensClip">
+      <rect x="308" y="206" width="63" height="50" rx="14" />
+    </clipPath>
+
+    <!-- Ketchup bottle body clip -->
+    <clipPath id="bottleClip">
+      <path d="M 98 304 L 122 304 L 123 340 C 124 358, 148 370, 148 395 L 148 486 C 148 494, 140 499, 130 499 L 90 499 C 80 499, 72 494, 72 486 L 72 395 C 72 370, 96 358, 97 340 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Gallery white mat background -->
+  <rect x="0" y="0" width="600" height="600" fill="#FFFDF7" />
+
+  <!-- Artwork clipped to inner frame -->
+  <g clip-path="url(#frameClip)">
+
+    <!-- Background: Vibrant Warhol pink with halftone dots -->
+    <g id="background">
+      <rect x="24" y="24" width="552" height="432" fill="#FF4D94" />
+      <rect x="24" y="24" width="552" height="432" fill="url(#halftonePink)" />
+
+      <!-- Offset cyan screenprint halo shadow -->
+      <circle cx="312" cy="240" r="184" fill="#00D2E8" />
+      <!-- Electric yellow pop-art halo behind Andy -->
+      <circle cx="298" cy="230" r="184" fill="#FFE033" stroke="#16161C" stroke-width="5" />
+      <circle cx="298" cy="230" r="184" fill="url(#halftoneYellow)" />
+
+      <!-- Little decorative pop-art sparkles -->
+      <g fill="#FFFDF7" stroke="#16161C" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M 78 96 L 84 114 L 102 120 L 84 126 L 78 144 L 72 126 L 54 120 L 72 114 Z" />
+        <path d="M 518 118 L 522 130 L 534 134 L 522 138 L 518 150 L 514 138 L 502 134 L 514 130 Z" />
+      </g>
+      <circle cx="114" cy="78" r="7" fill="#FFE033" stroke="#16161C" stroke-width="2.5" />
+      <circle cx="496" cy="84" r="9" fill="#00D2E8" stroke="#16161C" stroke-width="2.5" />
+    </g>
+
+    <!-- Andy's torso / black turtleneck (behind table) -->
+    <g id="torso">
+      <path d="M 108 462
+               C 114 404, 178 378, 256 364
+               L 344 364
+               C 422 378, 486 404, 492 462 Z"
+            fill="#17171D" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+
+      <!-- Pop-art angular cool-slate shoulder highlights -->
+      <path d="M 134 452 C 142 414, 184 392, 240 378 L 222 418 L 166 452 Z" fill="#2E3245" />
+      <path d="M 466 452 C 458 414, 416 392, 360 378 L 378 418 L 434 452 Z" fill="#2E3245" />
+
+      <!-- Neck -->
+      <rect x="266" y="314" width="68" height="62" fill="#FAD7C7" stroke="#16161C" stroke-width="4.5" />
+      <path d="M 268 320 L 332 320 L 332 346 C 310 358, 286 358, 268 342 Z" fill="#EFA898" />
+
+      <!-- Turtleneck collar -->
+      <path d="M 254 348
+               C 278 356, 322 356, 346 348
+               L 354 396
+               C 324 410, 276 410, 246 396 Z"
+            fill="#17171D" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+      <!-- Ribbed turtleneck lines -->
+      <path d="M 278 356 L 274 398 M 300 358 L 300 402 M 322 356 L 326 398"
+            stroke="#363B52" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <!-- Andy's wig (back volume) -->
+    <g id="hair-back">
+      <path d="M 206 238
+               L 176 226 L 194 202 L 162 184 L 188 164 L 166 136
+               L 202 128 L 196 96 L 232 106 L 246 74 L 282 94
+               L 304 68 L 328 92 L 364 76 L 372 106 L 408 98
+               L 402 132 L 434 146 L 410 172 L 436 196 L 404 214
+               L 420 238 L 386 244 L 214 244 Z"
+            fill="#B8C3D4" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+    </g>
+
+    <!-- Andy's head & face -->
+    <g id="head">
+      <!-- Ears -->
+      <path d="M 222 216 C 204 214, 200 242, 210 258 C 216 268, 226 268, 232 260"
+            fill="#FAD7C7" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M 218 228 C 210 232, 212 248, 220 252"
+            fill="none" stroke="#16161C" stroke-width="3" stroke-linecap="round" />
+
+      <path d="M 378 216 C 396 214, 400 242, 390 258 C 384 268, 374 268, 368 260"
+            fill="#FAD7C7" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M 382 228 C 390 232, 388 248, 380 252"
+            fill="none" stroke="#16161C" stroke-width="3" stroke-linecap="round" />
+
+      <!-- Slender angular face contour -->
+      <path d="M 226 190
+               C 224 142, 260 120, 300 120
+               C 340 120, 376 142, 374 190
+               L 372 252
+               C 370 296, 344 334, 300 338
+               C 256 334, 230 296, 228 252 Z"
+            fill="#FAD7C7" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+
+      <!-- Pop-art shadow planes on face -->
+      <path d="M 372 192 L 370 252 C 368 294, 344 326, 314 334 C 330 308, 342 284, 344 252 L 352 196 Z"
+            fill="#F0AA99" />
+      <path d="M 229 246 L 232 252 C 234 278, 244 298, 258 312 C 246 290, 244 270, 244 248 Z"
+            fill="#F0AA99" />
+      <path d="M 228 190 C 260 198, 340 198, 372 190 L 372 170 L 228 170 Z"
+            fill="#F0AA99" opacity="0.55" />
+
+      <!-- Eyebrows (calm, slightly raised deadpan Warhol look) -->
+      <path d="M 244 202 Q 264 193 284 200" fill="none" stroke="#8C97A8" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M 316 200 Q 336 193 356 202" fill="none" stroke="#8C97A8" stroke-width="4.5" stroke-linecap="round" />
+
+      <!-- Eyes -->
+      <g id="eyes">
+        <!-- Left eye -->
+        <ellipse cx="262" cy="232" rx="14" ry="8.5" fill="#FFFFFF" stroke="#16161C" stroke-width="3.5" />
+        <circle cx="262" cy="232" r="5" fill="#16161C" />
+        <circle cx="260" cy="230" r="1.7" fill="#FFFFFF" />
+        <!-- Right eye -->
+        <ellipse cx="338" cy="232" rx="14" ry="8.5" fill="#FFFFFF" stroke="#16161C" stroke-width="3.5" />
+        <circle cx="338" cy="232" r="5" fill="#16161C" />
+        <circle cx="336" cy="230" r="1.7" fill="#FFFFFF" />
+      </g>
+
+      <!-- Nose -->
+      <path d="M 300 226 L 292 271 Q 300 278 310 271"
+            fill="none" stroke="#16161C" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 301 232 L 310 270 C 306 274, 300 275, 296 272 Z" fill="#F0AA99" opacity="0.7" />
+      <!-- Subtle nostrils -->
+      <ellipse cx="294" cy="274" rx="3" ry="1.8" fill="#16161C" opacity="0.65" />
+      <ellipse cx="307" cy="274" rx="3" ry="1.8" fill="#16161C" opacity="0.65" />
+
+      <!-- Open mouth about to bite the hamburger -->
+      <path d="M 274 294 C 284 287, 294 288, 300 291 C 306 288, 316 287, 326 294 C 324 312, 276 312, 274 294 Z"
+            fill="#8F1D30" stroke="#16161C" stroke-width="3.5" stroke-linejoin="round" />
+      <!-- Upper teeth peek -->
+      <path d="M 281 293 C 292 290, 308 290, 319 293 L 317 300 L 283 300 Z"
+            fill="#FFFFFF" />
+      <!-- Upper lip pop-art tint -->
+      <path d="M 272 295 C 282 285, 294 285, 300 289 C 306 285, 318 285, 328 295 C 318 291, 308 291, 300 293 C 292 291, 282 291, 272 295 Z"
+            fill="#E37C7C" stroke="#16161C" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+
+    <!-- Iconic chunky translucent glasses -->
+    <g id="glasses">
+      <!-- Left lens fill & glare -->
+      <rect x="229" y="206" width="63" height="50" rx="14" fill="#9EEFFF" fill-opacity="0.24" />
+      <g clip-path="url(#leftLensClip)">
+        <polygon points="236,204 252,204 234,258 220,258" fill="#FFFFFF" opacity="0.55" />
+        <polygon points="258,204 265,204 247,258 240,258" fill="#FFFFFF" opacity="0.4" />
+      </g>
+
+      <!-- Right lens fill & glare -->
+      <rect x="308" y="206" width="63" height="50" rx="14" fill="#9EEFFF" fill-opacity="0.24" />
+      <g clip-path="url(#rightLensClip)">
+        <polygon points="315,204 331,204 313,258 299,258" fill="#FFFFFF" opacity="0.55" />
+        <polygon points="337,204 344,204 326,258 319,258" fill="#FFFFFF" opacity="0.4" />
+      </g>
+
+      <!-- Translucent acetate rims (double-layered for chunky look) -->
+      <rect x="229" y="206" width="63" height="50" rx="14" fill="none" stroke="#E4EEF2" stroke-width="7.5" />
+      <rect x="308" y="206" width="63" height="50" rx="14" fill="none" stroke="#E4EEF2" stroke-width="7.5" />
+      <rect x="229" y="206" width="63" height="50" rx="14" fill="none" stroke="#16161C" stroke-width="4" />
+      <rect x="308" y="206" width="63" height="50" rx="14" fill="none" stroke="#16161C" stroke-width="4" />
+
+      <!-- Bridge -->
+      <path d="M 292 222 Q 300 215 308 222" fill="none" stroke="#E4EEF2" stroke-width="7.5" stroke-linecap="round" />
+      <path d="M 292 219 Q 300 213 308 219" fill="none" stroke="#16161C" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 292 225 Q 300 220 308 225" fill="none" stroke="#16161C" stroke-width="3" stroke-linecap="round" />
+
+      <!-- Temple hinges -->
+      <line x1="216" y1="220" x2="229" y2="220" stroke="#16161C" stroke-width="5" stroke-linecap="round" />
+      <line x1="371" y1="220" x2="384" y2="220" stroke="#16161C" stroke-width="5" stroke-linecap="round" />
+    </g>
+
+    <!-- Iconic spiky platinum-silver wig (front tufts overlapping forehead) -->
+    <g id="hair-front">
+      <path d="M 218 220
+               L 200 206 L 214 190 L 182 174 L 208 156 L 186 130
+               L 222 126 L 222 92 L 254 108 L 270 76 L 296 102
+               L 318 74 L 336 106 L 372 86 L 372 118 L 408 112
+               L 394 144 L 424 158 L 398 180 L 418 202 L 384 216
+               C 380 198, 376 184, 368 176
+               L 358 194 L 346 164 L 328 190 L 316 154 L 296 188
+               L 280 154 L 266 190 L 252 162 L 238 194
+               C 228 186, 224 202, 218 220 Z"
+            fill="#F4F6FA" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+
+      <!-- Cool silver shadow strands -->
+      <path d="M 234 152 L 250 118 L 258 150 L 274 108 L 284 146 L 266 184 L 254 156 Z" fill="#CFD7E3" />
+      <path d="M 316 146 L 328 108 L 344 146 L 364 114 L 366 156 L 346 158 L 328 184 Z" fill="#CFD7E3" />
+
+      <!-- Crisp bright white pop-art spike highlights -->
+      <path d="M 272 90 L 296 112 L 314 86 L 306 130 L 286 128 Z" fill="#FFFFFF" />
+      <path d="M 226 102 L 248 116 L 236 142 L 210 132 Z" fill="#FFFFFF" />
+      <path d="M 374 98 L 398 118 L 378 148 L 368 122 Z" fill="#FFFFFF" />
+
+      <!-- Energetic ink flick lines -->
+      <path d="M 262 128 L 254 166 M 298 120 L 294 166 M 332 124 L 338 164 M 368 136 L 364 172 M 228 144 L 222 182"
+            stroke="#16161C" stroke-width="2.5" stroke-linecap="round" opacity="0.65" />
+    </g>
+
+    <!-- Retro diner table surface -->
+    <g id="table">
+      <!-- Top plane -->
+      <rect x="24" y="452" width="552" height="96" fill="#00C4CC" stroke="#16161C" stroke-width="5" />
+      <!-- Table front edge -->
+      <rect x="24" y="548" width="552" height="28" fill="#009AA3" stroke="#16161C" stroke-width="5" />
+      <!-- Cast shadows on table -->
+      <ellipse cx="110" cy="500" rx="46" ry="12" fill="#00949D" />
+      <ellipse cx="502" cy="498" rx="40" ry="10" fill="#00949D" />
+      <ellipse cx="300" cy="512" rx="122" ry="20" fill="#00949D" />
+    </g>
+
+    <!-- Paper burger wrapper resting flat on the table -->
+    <g id="wrapper">
+      <polygon points="184,486 248,468 352,468 424,488 410,536 296,542 192,530"
+               fill="#FFFFFF" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <!-- Wrapper fold shading -->
+      <polygon points="248,468 296,506 192,530 184,486" fill="#E6ECF5" />
+      <polygon points="352,468 424,488 410,536 334,504" fill="#DCE4F0" />
+      <path d="M 248 468 L 296 506 L 352 468 M 192 530 L 296 506 L 410 536"
+            fill="none" stroke="#16161C" stroke-width="2.5" stroke-linejoin="round" opacity="0.55" />
+
+      <!-- Classic ketchup puddle poured on corner of wrapper -->
+      <path d="M 356 510 C 362 498, 384 497, 396 505 C 406 511, 404 522, 386 525 C 370 528, 350 522, 356 510 Z"
+            fill="#E62429" stroke="#16161C" stroke-width="3" />
+      <path d="M 366 507 Q 376 503 386 507" fill="none" stroke="#FF8A8D" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <!-- Iconic glass ketchup bottle (left) -->
+    <g id="ketchup-bottle">
+      <!-- Red bottle body & glass shading -->
+      <g clip-path="url(#bottleClip)">
+        <rect x="70" y="302" width="80" height="200" fill="#E62429" />
+        <!-- Right dark shadow side -->
+        <rect x="122" y="302" width="32" height="200" fill="#A61418" />
+        <!-- Glossy left glass highlight -->
+        <path d="M 84 484 L 84 398 C 84 378, 102 364, 103 344 L 103 310"
+              fill="none" stroke="#FF8A8D" stroke-width="7" stroke-linecap="round" opacity="0.85" />
+      </g>
+
+      <!-- Bottle outline -->
+      <path d="M 98 304 L 122 304 L 123 340 C 124 358, 148 370, 148 395 L 148 486 C 148 494, 140 499, 130 499 L 90 499 C 80 499, 72 494, 72 486 L 72 395 C 72 370, 96 358, 97 340 Z"
+            fill="none" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+
+      <!-- Screw cap -->
+      <rect x="94" y="286" width="32" height="19" rx="4" fill="#FFFDF7" stroke="#16161C" stroke-width="4" />
+      <path d="M 101 286 L 101 305 M 108 286 L 108 305 M 115 286 L 115 305 M 121 286 L 121 305"
+            stroke="#16161C" stroke-width="2" opacity="0.5" />
+
+      <!-- Iconic angled label -->
+      <path d="M 82 396 L 138 396 L 138 446 C 138 462, 122 470, 110 472 C 98 470, 82 462, 82 446 Z"
+            fill="#FFFDF7" stroke="#16161C" stroke-width="3.5" stroke-linejoin="round" />
+      <path d="M 87 401 L 133 401 L 133 444 C 133 456, 120 463, 110 465 C 100 463, 87 456, 87 444 Z"
+            fill="none" stroke="#1C8C48" stroke-width="2.5" />
+      <text x="110" y="420" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="11" font-weight="900" fill="#16161C">57</text>
+      <text x="110" y="438" text-anchor="middle" font-family="Arial Narrow, Impact, Arial, sans-serif" font-size="10.5" font-weight="900" letter-spacing="0.2" fill="#E62429">KETCHUP</text>
+      <!-- Tiny tomato dot on label -->
+      <circle cx="110" cy="451" r="6" fill="#E62429" stroke="#16161C" stroke-width="1.5" />
+      <path d="M 107 446 Q 110 443 113 446" fill="none" stroke="#1C8C48" stroke-width="2" stroke-linecap="round" />
+
+      <!-- Neck label band -->
+      <path d="M 96 328 L 124 328 L 125 344 L 95 344 Z" fill="#FFFDF7" stroke="#16161C" stroke-width="3" />
+    </g>
+
+    <!-- Retro soda cup & striped straw (right, balances composition) -->
+    <g id="soda-cup">
+      <!-- Bendy straw -->
+      <path d="M 498 394 L 494 316 L 522 292"
+            fill="none" stroke="#16161C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 498 394 L 494 316 L 522 292"
+            fill="none" stroke="#FFFDF7" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 497 372 L 496 362 M 495 346 L 495 336 M 502 310 L 510 303"
+            fill="none" stroke="#FF4D94" stroke-width="6.5" stroke-linecap="butt" />
+
+      <!-- Cup body -->
+      <polygon points="468,398 536,398 524,494 480,494"
+               fill="#FFFDF7" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <!-- Retro pink/yellow pop stripes -->
+      <polygon points="472,424 533,424 530,446 474,446" fill="#FF4D94" stroke="#16161C" stroke-width="2.5" />
+      <polygon points="476,456 529,456 526,474 478,474" fill="#FFE033" stroke="#16161C" stroke-width="2.5" />
+      <!-- Right shadow side on cup -->
+      <polygon points="514,398 536,398 524,494 508,494" fill="#16161C" opacity="0.12" />
+
+      <!-- Plastic lid -->
+      <rect x="462" y="388" width="80" height="14" rx="5" fill="#E6ECF5" stroke="#16161C" stroke-width="4" />
+    </g>
+
+    <!-- Andy's forearms rising onto the table -->
+    <g id="arms">
+      <!-- Left sleeve -->
+      <path d="M 118 468 L 198 398 L 228 438 L 160 494 C 142 508, 114 490, 118 468 Z"
+            fill="#17171D" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+      <path d="M 134 468 L 194 414 L 204 428 L 146 480 Z" fill="#2E3245" />
+
+      <!-- Right sleeve -->
+      <path d="M 482 468 L 402 398 L 372 438 L 440 494 C 458 508, 486 490, 482 468 Z"
+            fill="#17171D" stroke="#16161C" stroke-width="5" stroke-linejoin="round" />
+      <path d="M 466 468 L 406 414 L 396 428 L 454 480 Z" fill="#2E3245" />
+    </g>
+
+    <!-- THE HAMBURGER (focal centerpiece) -->
+    <g id="hamburger">
+      <!-- Bottom bun -->
+      <path d="M 218 400 L 382 400 C 384 420, 368 430, 344 430 L 256 430 C 232 430, 216 420, 218 400 Z"
+            fill="#E08426" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M 222 414 C 240 426, 360 426, 378 414 L 372 424 C 350 432, 250 432, 228 424 Z"
+            fill="#BA6616" />
+
+      <!-- Beef patty -->
+      <rect x="208" y="376" width="184" height="28" rx="12"
+            fill="#6E3721" stroke="#16161C" stroke-width="4.5" />
+      <!-- Patty grill marks / texture -->
+      <path d="M 232 390 L 248 390 M 266 385 L 284 385 M 298 394 L 318 394 M 332 386 L 350 386 M 360 392 L 374 392"
+            stroke="#4A2111" stroke-width="4" stroke-linecap="round" />
+
+      <!-- Melted cheese slice with appetizing drips -->
+      <path d="M 210 368 L 390 368 L 386 380 L 348 380 C 344 392, 336 394, 332 380 L 298 380 C 292 400, 276 400, 272 380 L 214 380 Z"
+            fill="#FFD60A" stroke="#16161C" stroke-width="4" stroke-linejoin="round" />
+
+      <!-- Tomato slices -->
+      <rect x="218" y="356" width="76" height="14" rx="6" fill="#FF3B30" stroke="#16161C" stroke-width="4" />
+      <rect x="306" y="356" width="76" height="14" rx="6" fill="#FF3B30" stroke="#16161C" stroke-width="4" />
+
+      <!-- Wavy green lettuce -->
+      <path d="M 204 348
+               Q 216 338, 228 350 Q 242 362, 256 348 Q 270 338, 284 352
+               Q 300 364, 316 348 Q 332 338, 346 352 Q 360 362, 374 348
+               Q 386 338, 396 348
+               C 400 356, 392 362, 382 360
+               Q 362 368, 344 360 Q 320 368, 300 360 Q 278 368, 256 360
+               Q 234 368, 214 360 C 204 362, 198 356, 204 348 Z"
+            fill="#43D45A" stroke="#16161C" stroke-width="4" stroke-linejoin="round" />
+
+      <!-- Golden top bun (with subtle bite indent tucked under Warhol's mouth) -->
+      <path d="M 214 342
+               C 214 314, 248 302, 282 303
+               Q 300 310, 318 303
+               C 352 302, 386 314, 386 342
+               C 386 348, 378 350, 368 350
+               L 232 350
+               C 222 350, 214 348, 214 342 Z"
+            fill="#F29F3D" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+
+      <!-- Top bun shadow & glossy curve highlight -->
+      <path d="M 222 342 C 250 347, 350 347, 378 342 C 378 346, 372 348, 366 348 L 234 348 C 228 348, 222 346, 222 342 Z"
+            fill="#D47A1E" />
+      <path d="M 232 326 C 242 316, 260 312, 276 312"
+            fill="none" stroke="#FFCE80" stroke-width="5" stroke-linecap="round" opacity="0.85" />
+
+      <!-- Sesame seeds -->
+      <g fill="#FFF4D2" stroke="#16161C" stroke-width="1.6">
+        <ellipse cx="250" cy="324" rx="4.5" ry="2.4" transform="rotate(-18 250 324)" />
+        <ellipse cx="272" cy="316" rx="4.5" ry="2.4" transform="rotate(-6 272 316)" />
+        <ellipse cx="266" cy="333" rx="4.5" ry="2.4" transform="rotate(14 266 333)" />
+        <ellipse cx="298" cy="324" rx="4.5" ry="2.4" transform="rotate(6 298 324)" />
+        <ellipse cx="322" cy="317" rx="4.5" ry="2.4" transform="rotate(12 322 317)" />
+        <ellipse cx="332" cy="332" rx="4.5" ry="2.4" transform="rotate(-14 332 332)" />
+        <ellipse cx="352" cy="323" rx="4.5" ry="2.4" transform="rotate(20 352 323)" />
+        <ellipse cx="236" cy="336" rx="4" ry="2.2" transform="rotate(-24 236 336)" />
+        <ellipse cx="362" cy="337" rx="4" ry="2.2" transform="rotate(18 362 337)" />
+      </g>
+
+      <!-- Tiny energetic comic crumbs near mouth -->
+      <g fill="#F29F3D" stroke="#16161C" stroke-width="1.8">
+        <circle cx="264" cy="296" r="2.8" />
+        <circle cx="336" cy="295" r="2.5" />
+        <circle cx="348" cy="304" r="1.9" />
+      </g>
+    </g>
+
+    <!-- Andy's hands gripping both sides of the hamburger -->
+    <g id="hands">
+      <!-- Left hand -->
+      <path d="M 192 406 C 188 386, 198 366, 212 362 L 228 364 C 234 384, 232 414, 224 434 L 204 426 Z"
+            fill="#FAD7C7" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <!-- Left fingers wrapped forward -->
+      <g fill="#FAD7C7" stroke="#16161C" stroke-width="4">
+        <rect x="200" y="346" width="32" height="17" rx="8.5" transform="rotate(-6 216 354)" />
+        <rect x="198" y="363" width="36" height="17" rx="8.5" transform="rotate(-3 216 371)" />
+        <rect x="200" y="380" width="35" height="17" rx="8.5" />
+        <rect x="205" y="397" width="30" height="16" rx="8" transform="rotate(5 220 405)" />
+      </g>
+
+      <!-- Right hand -->
+      <path d="M 408 406 C 412 386, 402 366, 388 362 L 372 364 C 366 384, 368 414, 376 434 L 396 426 Z"
+            fill="#FAD7C7" stroke="#16161C" stroke-width="4.5" stroke-linejoin="round" />
+      <!-- Right fingers wrapped forward -->
+      <g fill="#FAD7C7" stroke="#16161C" stroke-width="4">
+        <rect x="368" y="346" width="32" height="17" rx="8.5" transform="rotate(6 384 354)" />
+        <rect x="366" y="363" width="36" height="17" rx="8.5" transform="rotate(3 384 371)" />
+        <rect x="365" y="380" width="35" height="17" rx="8.5" />
+        <rect x="365" y="397" width="30" height="16" rx="8" transform="rotate(-5 380 405)" />
+      </g>
+    </g>
+
+  </g>
+
+  <!-- Bold screenprint frame border -->
+  <rect x="24" y="24" width="552" height="552" fill="none" stroke="#16161C" stroke-width="7" />
+</svg>

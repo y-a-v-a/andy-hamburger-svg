@@ -120,6 +120,7 @@
   "z-ai/glm-5.1",
   "z-ai/glm-5.2",
   "z-ai/glm-5.3-flash",
+  "z-ai/glm-5.3-flash:tee",
   "z-ai/glm-5.3-flashx",
   "z-ai/glm-5.3-flashx-legal",
   "z-ai/glm-5.3-prime",
@@ -129,5 +130,6 @@
   "~deepseek/deepseek-v4-flash-latest",
   "~google/gemini-carbon-latest",
   "~recursive/flint-latest:free",
-  "~z-ai/glm-flash-latest"
+  "~z-ai/glm-flash-latest",
+  "~z-ai/glm-flash-latest:tee"
 ]

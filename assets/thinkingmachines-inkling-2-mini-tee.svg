@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">Original pop-art homage: Andy Warhol eating a hamburger</title>
+  <desc id="desc">Stylized cartoon portrait with a hamburger, inspired by pop-art style rather than a copy of an existing Warhol image.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd54a"/>
+      <stop offset="1" stop-color="#ff6b9d"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="4" fill="#111" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <rect width="640" height="640" fill="url(#dots)"/>
+  <rect x="18" y="18" width="604" height="604" rx="26" fill="none" stroke="#111" stroke-width="8"/>
+
+  <text x="46" y="70" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800" fill="#111" letter-spacing="2">ANDY &amp; THE HAMBURGER</text>
+  <text x="48" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111">original homage • not a Warhol artwork</text>
+
+  <path d="M72 228 h56 M68 284 h50 M560 228 h-56 M568 284 h-50" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- body -->
+  <path d="M142 640 C150 478 238 405 320 405 C402 405 490 478 498 640 Z" fill="#20242f" stroke="#111" stroke-width="8"/>
+  <path d="M274 408 L320 508 L366 408 L344 392 L320 438 L296 392 Z" fill="#f8f4e8" stroke="#111" stroke-width="5"/>
+  <rect x="286" y="345" width="68" height="62" rx="18" fill="#f0b287" stroke="#111" stroke-width="6"/>
+
+  <!-- head -->
+  <circle cx="225" cy="248" r="16" fill="#ffc9a3" stroke="#111" stroke-width="6"/>
+  <circle cx="415" cy="248" r="16" fill="#ffc9a3" stroke="#111" stroke-width="6"/>
+  <ellipse cx="320" cy="236" rx="96" ry="102" fill="#ffc9a3" stroke="#111" stroke-width="7"/>
+
+  <!-- blond style hair -->
+  <path d="M228 215 C231 142 306 110 344 117 C398 123 412 171 412 213 C374 182 340 197 318 184 C278 168 244 198 228 215 Z" fill="#ffe066" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M260 148 C282 132 328 132 356 151" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- face -->
+  <path d="M256 212 L303 205" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M337 205 L384 212" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="281" cy="239" r="15" fill="#fff" stroke="#111" stroke-width="5"/>
+  <circle cx="360" cy="239" r="15" fill="#fff" stroke="#111" stroke-width="5"/>
+  <circle cx="286" cy="242" r="6" fill="#111"/>
+  <circle cx="355" cy="242" r="6" fill="#111"/>
+  <circle cx="252" cy="289" r="12" fill="#ff8fa3" opacity="0.55"/>
+  <circle cx="390" cy="289" r="12" fill="#ff8fa3" opacity="0.55"/>
+  <path d="M258 291 C285 267 312 269 320 288 C328 269 357 267 382 291 C361 313 331 305 320 296 C309 305 279 313 258 291 Z" fill="#33231a" stroke="#111" stroke-width="4"/>
+
+  <!-- hands -->
+  <circle cx="205" cy="438" r="25" fill="#ffc9a3" stroke="#111" stroke-width="6"/>
+  <circle cx="436" cy="438" r="25" fill="#ffc9a3" stroke="#111" stroke-width="6"/>
+
+  <!-- hamburger -->
+  <g stroke-linejoin="round">
+    <path d="M214 421 C222 352 418 352 426 421 Z" fill="#f4c26a" stroke="#111" stroke-width="6"/>
+    <ellipse cx="267" cy="388" rx="9" ry="4" fill="#fff3d8" stroke="#111" stroke-width="3" transform="rotate(18 267 388)"/>
+    <ellipse cx="315" cy="378" rx="9" ry="4" fill="#fff3d8" stroke="#111" stroke-width="3" transform="rotate(-8 315 378)"/>
+    <ellipse cx="360" cy="386" rx="9" ry="4" fill="#fff3d8" stroke="#111" stroke-width="3" transform="rotate(14 360 386)"/>
+    <ellipse cx="395" cy="405" rx="8" ry="4" fill="#fff3d8" stroke="#111" stroke-width="3" transform="rotate(-18 395 405)"/>
+
+    <g fill="#58c75b" stroke="#111" stroke-width="5">
+      <circle cx="231" cy="435" r="15"/>
+      <circle cx="263" cy="431" r="15"/>
+      <circle cx="294" cy="435" r="15"/>
+      <circle cx="326" cy="430" r="15"/>
+      <circle cx="357" cy="435" r="15"/>
+      <circle cx="389" cy="431" r="15"/>
+      <circle cx="412" cy="436" r="14"/>
+    </g>
+
+    <rect x="223" y="455" width="194" height="22" rx="11" fill="#e94f3d" stroke="#111" stroke-width="5"/>
+    <path d="M222 479 L418 479 L386 516 L266 510 Z" fill="#ffd166" stroke="#111" stroke-width="5"/>
+    <rect x="223" y="506" width="194" height="30" rx="15" fill="#6f3f22" stroke="#111" stroke-width="6"/>
+    <path d="M221 537 C231 572 409 572 419 537 Z" fill="#eebb64" stroke="#111" stroke-width="6"/>
+  </g>
+</svg>

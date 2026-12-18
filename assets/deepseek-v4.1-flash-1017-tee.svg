@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Andy Warhol eating a hamburger</title>
+  <desc id="desc">A stylized pop-art vector illustration of Andy Warhol in silver hair and black glasses eating a hamburger.</desc>
+
+  <defs>
+    <pattern id="halftone" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.5" fill="#d81b60" opacity="0.22"/>
+    </pattern>
+    <pattern id="halftone2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="2.2" fill="#00acc1" opacity="0.20"/>
+    </pattern>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e8e8e8"/>
+      <stop offset="100%" stop-color="#bdbdbd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pop-art background -->
+  <rect width="800" height="800" fill="#ffd21f"/>
+  <rect width="800" height="800" fill="url(#halftone)"/>
+  <circle cx="118" cy="132" r="92" fill="#00bcd4" opacity="0.75"/>
+  <circle cx="684" cy="135" r="118" fill="#ff4fa3" opacity="0.68"/>
+  <circle cx="705" cy="684" r="130" fill="#00bcd4" opacity="0.58"/>
+  <circle cx="95" cy="690" r="105" fill="#ff4fa3" opacity="0.62"/>
+  <rect width="800" height="800" fill="url(#halftone2)"/>
+
+  <!-- Body and arms -->
+  <path d="M205 780 Q220 570 400 535 Q580 570 595 780 Z" fill="#1e1e1e" stroke="#000" stroke-width="5"/>
+  <path d="M245 700 Q240 575 285 515 L320 540 Q285 590 290 700 Z" fill="#1e1e1e" stroke="#000" stroke-width="4"/>
+  <path d="M555 700 Q560 575 515 515 L480 540 Q515 590 510 700 Z" fill="#1e1e1e" stroke="#000" stroke-width="4"/>
+
+  <!-- Neck and turtleneck collar -->
+  <rect x="360" y="405" width="80" height="130" rx="28" fill="#f3c6ae" stroke="#8a4a36" stroke-width="4"/>
+  <path d="M335 530 Q400 565 465 530 L455 492 Q400 522 345 492 Z" fill="#0f0f0f" stroke="#000" stroke-width="4"/>
+
+  <!-- Hair behind head -->
+  <path d="M260 332 L240 282 L276 292 L258 236 L298 252 L292 196 L328 222 L338 160 L368 202 L394 136 L414 192 L450 136 L460 192 L500 150 L500 206 L542 182 L526 232 L562 238 L532 282 L552 332 L516 306 C508 232 470 200 400 200 C330 200 294 232 284 306 Z"
+        fill="url(#silver)" stroke="#858585" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Ears -->
+  <ellipse cx="282" cy="315" rx="24" ry="33" fill="#f3c6ae" stroke="#8a4a36" stroke-width="4"/>
+  <ellipse cx="518" cy="315" rx="24" ry="33" fill="#f3c6ae" stroke="#8a4a36" stroke-width="4"/>
+  <path d="M278 306 Q290 312 282 326" stroke="#a4624c" stroke-width="3" fill="none"/>
+  <path d="M522 306 Q510 312 518 326" stroke="#a4624c" stroke-width="3" fill="none"/>
+
+  <!-- Face -->
+  <ellipse cx="400" cy="305" rx="118" ry="145" fill="#f3c6ae" stroke="#8a4a36" stroke-width="4"/>
+  <circle cx="325" cy="350" r="22" fill="#e88a8a" opacity="0.35"/>
+  <circle cx="475" cy="350" r="22" fill="#e88a8a" opacity="0.35"/>
+
+  <!-- Silver fringe -->
+  <path d="M296 244 Q330 198 400 198 Q470 198 504 244 Q462 216 400 216 Q338 216 296 244 Z"
+        fill="url(#silver)" stroke="#858585" stroke-width="3"/>
+  <path d="M320 220 Q360 205 400 208" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.8" stroke-linecap="round"/>
+  <path d="M430 208 Q466 216 486 238" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <path d="M286 300 Q276 330 286 365" stroke="#d0d0d0" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M514 300 Q524 330 514 365" stroke="#d0d0d0" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- Eyebrows -->
+  <path d="M325 264 Q348 250 372 260" stroke="#2b1a12" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M428 260 Q452 250 475 264" stroke="#2b1a12" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- Warhol glasses -->
+  <rect x="308" y="270" width="84" height="58" rx="18" fill="#101010" stroke="#000" stroke-width="5"/>
+  <rect x="408" y="270" width="84" height="58" rx="18" fill="#101010" stroke="#000" stroke-width="5"/>
+  <path d="M392 296 Q400 289 408 296" stroke="#000" stroke-width="9" fill="none"/>
+  <path d="M308 292 L286 288" stroke="#000" stroke-width="8" stroke-linecap="round"/>
+  <path d="M492 292 L514 288" stroke="#000" stroke-width="8" stroke-linecap="round"/>
+  <path d="M326 284 Q338 276 350 280" stroke="#ffffff" stroke-width="4" opacity="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M426 284 Q438 276 450 280" stroke="#ffffff" stroke-width="4" opacity="0.35" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M400 322 Q389 346 400 354 Q411 346 400 322" fill="none" stroke="#a4624c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M392 350 Q400 354 408 350" stroke="#a4624c" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Open mouth -->
+  <ellipse cx="400" cy="381" rx="48" ry="26" fill="#4a1010" stroke="#5a1a14" stroke-width="4"/>
+  <path d="M360 374 Q400 362 440 374" stroke="#ffffff" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <ellipse cx="400" cy="390" rx="24" ry="9" fill="#c14f5a"/>
+
+  <!-- Hamburger -->
+  <path d="M290 480 Q290 420 400 405 Q510 420 510 480 Z" fill="#e8a33d" stroke="#8a4b12" stroke-width="5"/>
+  <ellipse cx="350" cy="440" rx="9" ry="4" fill="#fff3cf" transform="rotate(-20 350 440)"/>
+  <ellipse cx="390" cy="427" rx="9" ry="4" fill="#fff3cf" transform="rotate(-5 390 427)"/>
+  <ellipse cx="430" cy="432" rx="9" ry="4" fill="#fff3cf" transform="rotate(12 430 432)"/>
+  <ellipse cx="470" cy="447" rx="9" ry="4" fill="#fff3cf" transform="rotate(22 470 447)"/>
+  <ellipse cx="410" cy="460" rx="9" ry="4" fill="#fff3cf" transform="rotate(-8 410 460)"/>
+
+  <path d="M280 478 Q294 500 308 478 Q322 500 336 478 Q350 500 364 478 Q378 500 392 478 Q406 500 420 478 Q434 500 448 478 Q462 500 476 478 Q490 500 504 478 Q518 500 532 478 L524 504 Q400 526 288 504 Z"
+        fill="#55b947" stroke="#2f6c2a" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M286 500 L514 500 L502 522 L484 510 L466 526 L448 514 L430 528 L412 516 L394 530 L376 516 L358 528 L340 514 L322 526 L304 512 L294 522 Z"
+        fill="#ffcc33" stroke="#c98b00" stroke-width="4" stroke-linejoin="round"/>
+
+  <rect x="290" y="520" width="220" height="40" rx="20" fill="#5c3317" stroke="#2b1608" stroke-width="4"/>
+  <circle cx="330" cy="540" r="4" fill="#7b4a27"/>
+  <circle cx="365" cy="535" r="4" fill="#7b4a27"/>
+  <circle cx="410" cy="542" r="4" fill="#7b4a27"/>
+  <circle cx="450" cy="536" r="4" fill="#7b4a27"/>
+  <circle cx="480" cy="542" r="4" fill="#7b4a27"/>
+
+  <path d="M296 554 Q400 590 504 554 L496 582 Q400 616 304 582 Z"
+        fill="#d58b2a" stroke="#8a4b12" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Hands holding the burger -->
+  <ellipse cx="278" cy="520" rx="36" ry="44" fill="#f3c6ae" stroke="#8a4a36" stroke-width="4"/>
+  <ellipse cx="522" cy="520" rx="36" ry="44" fill="#f3c6ae" stroke="#8a4a36" stroke-width="4"/>
+
+  <path d="M296 492 Q312 488 314 502 L310 522 Q304 532 296 524 Z" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3"/>
+  <path d="M288 510 Q306 506 308 520 L304 540 Q297 548 289 540 Z" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3"/>
+  <path d="M282 530 Q298 526 300 540 L296 558 Q289 566 282 558 Z" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3"/>
+  <ellipse cx="306" cy="552" rx="14" ry="23" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3" transform="rotate(25 306 552)"/>
+
+  <path d="M504 492 Q488 488 486 502 L490 522 Q496 532 504 524 Z" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3"/>
+  <path d="M512 510 Q494 506 492 520 L496 540 Q503 548 511 540 Z" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3"/>
+  <path d="M518 530 Q502 526 500 540 L504 558 Q511 566 518 558 Z" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3"/>
+  <ellipse cx="494" cy="552" rx="14" ry="23" fill="#f3c6ae" stroke="#8a4a36" stroke-width="3" transform="rotate(-25 494 552)"/>
+
+  <!-- Pop-art frame -->
+  <rect x="18" y="18" width="764" height="764" fill="none" stroke="#111" stroke-width="12"/>
+  <rect x="36" y="36" width="728" height="728" fill="none" stroke="#111" stroke-width="3"/>
+</svg>

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%" id="andy-warhol-eating-burger">
+  <defs>
+    <!-- Halftone Patterns for Pop Art Effect -->
+    <pattern id="halftone-black" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="3" fill="#000000" />
+    </pattern>
+    <pattern id="halftone-cyan" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.5" fill="#00FFFF" />
+    </pattern>
+    <pattern id="halftone-magenta" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.5" fill="#FF00FF" />
+    </pattern>
+    <pattern id="halftone-yellow" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="3" fill="#FFFF00" />
+    </pattern>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect width="800" height="800" fill="#FF00FF" />
+  <circle cx="400" cy="400" r="350" fill="#00FFFF" />
+  <rect width="800" height="800" fill="url(#halftone-black)" opacity="0.1" />
+
+  <!-- POP ART BACKGROUND BLOCKS -->
+  <rect x="150" y="150" width="500" height="550" fill="#FFFF00" opacity="0.3" />
+  <rect x="200" y="200" width="400" height="450" fill="#FF00FF" opacity="0.5" />
+
+  <!-- WARHOL QUOTE (Vertical Text) -->
+  <g font-family="Impact, Arial Black, sans-serif" font-size="24" fill="#000000" opacity="0.8">
+    <text x="40" y="180" transform="rotate(-90 40 180)">IN THE FUTURE</text>
+    <text x="70" y="420" transform="rotate(-90 70 420)">EVERYONE WILL BE</text>
+    <text x="100" y="720" transform="rotate(-90 100 720)">WORLD-FAMOUS FOR 15 MINUTES</text>
+  </g>
+
+  <!-- BANANA (Bottom Left) -->
+  <g transform="translate(40, 600)">
+    <path d="M 0 50 Q 70 0 120 60 Q 70 80 0 50 Z" fill="#FFFF00" stroke="#000000" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 0 50 Q -20 40 -30 60" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+    <path d="M 60 45 Q 80 50 90 40" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round" opacity="0.5" />
+  </g>
+
+  <!-- SOUP CAN (Bottom Right) -->
+  <g transform="translate(620, 620)">
+    <rect x="0" y="20" width="120" height="140" rx="10" fill="#FF0000" stroke="#000000" stroke-width="6" />
+    <rect x="0" y="20" width="120" height="30" rx="5" fill="#FFFFFF" stroke="#000000" stroke-width="6" />
+    <ellipse cx="60" cy="20" rx="60" ry="15" fill="#FF0000" stroke="#000000" stroke-width="6" />
+    <text x="60" y="95" font-family="Impact, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle">SOUP</text>
+    <circle cx="60" cy="120" r="15" fill="#FFFFFF" stroke="#000000" stroke-width="4" />
+  </g>
+
+  <!-- ANDY WARHOL FIGURE -->
+  
+  <!-- Hair (Back Layer) -->
+  <path d="M 240 320 C 200 200, 240 110, 310 90 C 360 70, 400 100, 420 140 C 450 80, 510 80, 550 100 C 610 130, 620 220, 560 320 C 540 280, 510 270, 490 290 C 460 250, 420 260, 400 290 C 380 260, 340 250, 310 290 C 280 270, 260 280, 240 320 Z" fill="#FFFFFF" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Stray Hair Spikes -->
+  <path d="M 310 90 Q 290 40 260 50" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 420 140 Q 400 80 370 70" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 550 100 Q 580 50 610 60" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 240 320 Q 210 350 200 380" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 560 320 Q 590 350 600 380" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Torso & Turtleneck -->
+  <path d="M 160 800 L 160 580 Q 180 510 260 490 L 540 490 Q 620 510 640 580 L 640 800 Z" fill="#1A1A1A" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Turtleneck Collar -->
+  <path d="M 260 490 Q 400 550 540 490 L 560 560 Q 400 620 240 560 Z" fill="#2A2A2A" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Turtleneck Folds -->
+  <path d="M 320 520 Q 400 560 480 520" fill="none" stroke="#444444" stroke-width="4" stroke-linecap="round" />
+  <path d="M 290 550 Q 400 600 510 550" fill="none" stroke="#444444" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Neck -->
+  <rect x="330" y="380" width="140" height="130" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- Face -->
+  <path d="M 270 240 L 250 400 C 250 490, 360 530, 400 530 C 440 530, 550 490, 550 400 L 530 240 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- Cheek Shading (Pop Art Halftone) -->
+  <path d="M 270 240 L 250 400 C 250 440, 270 490, 310 510 C 290 460, 290 350, 310 270 Z" fill="url(#halftone-magenta)" opacity="0.8" />
+  <path d="M 530 240 L 550 400 C 550 440, 530 490, 490 510 C 510 460, 510 350, 490 270 Z" fill="url(#halftone-cyan)" opacity="0.8" />
+
+  <!-- Glasses -->
+  <!-- Left Lens Frame -->
+  <rect x="270" y="270" width="110" height="70" rx="15" fill="none" stroke="#000000" stroke-width="14" />
+  <!-- Right Lens Frame -->
+  <rect x="420" y="270" width="110" height="70" rx="15" fill="none" stroke="#000000" stroke-width="14" />
+  <!-- Bridge -->
+  <line x1="380" y1="305" x2="420" y2="305" stroke="#000000" stroke-width="14" stroke-linecap="round" />
+  <!-- Lens Tint -->
+  <rect x="280" y="280" width="90" height="50" rx="8" fill="#00FFFF" opacity="0.4" />
+  <rect x="430" y="280" width="90" height="50" rx="8" fill="#00FFFF" opacity="0.4" />
+  <!-- Lens Reflection -->
+  <path d="M 290 290 L 320 290 L 320 310 L 290 310 Z" fill="#FFFFFF" opacity="0.6" />
+  <path d="M 440 290 L 470 290 L 470 310 L 440 310 Z" fill="#FFFFFF" opacity="0.6" />
+  
+  <!-- Eyes -->
+  <circle cx="325" cy="310" r="6" fill="#000000" />
+  <circle cx="475" cy="310" r="6" fill="#000000" />
+
+  <!-- Eyebrows -->
+  <path d="M 300 255 Q 325 245 350 255" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round" />
+  <path d="M 450 255 Q 475 245 500 255" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Nose -->
+  <path d="M 390 330 L 405 400 L 385 415" fill="none" stroke="#000000" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Mouth (Eating / Biting) -->
+  <path d="M 330 450 Q 400 490 470 450 Q 430 520 370 520 Z" fill="#000000" stroke="#000000" stroke-width="6" stroke-linejoin="round" />
+  <!-- Tongue -->
+  <path d="M 370 470 Q 400 495 430 470 Q 400 510 370 470 Z" fill="#FF0000" />
+  <!-- Stubble / Mustache Area -->
+  <path d="M 320 440 Q 400 470 480 440 Q 470 460 400 485 Q 330 460 320 440 Z" fill="#000000" opacity="0.3" />
+
+  <!-- Hair (Front Layer) -->
+  <path d="M 250 270 Q 240 170 310 140 Q 360 110 400 160 Q 440 110 490 140 Q 560 170 550 270 Q 530 230 490 250 Q 450 210 400 240 Q 350 210 310 250 Q 270 230 250 270 Z" fill="#FFFFFF" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- BURGER & HANDS -->
+  
+  <!-- Burger Shadow -->
+  <ellipse cx="400" cy="660" rx="130" ry="25" fill="#000000" opacity="0.6" />
+
+  <!-- Hands (Back Layer - Palms) -->
+  <!-- Left Hand Palm -->
+  <path d="M 150 580 Q 200 500 270 540 Q 250 620 180 660 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Right Hand Palm -->
+  <path d="M 650 580 Q 600 500 530 540 Q 550 620 620 660 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- HAMBURGER -->
+  <!-- Bottom Bun -->
+  <path d="M 300 620 Q 400 660 500 620 L 490 650 Q 400 680 310 650 Z" fill="#D2691E" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  
+  <!-- Patty -->
+  <rect x="290" y="580" width="220" height="40" rx="15" fill="#4A2511" stroke="#000000" stroke-width="8" />
+  <!-- Patty Texture -->
+  <path d="M 320 590 L 350 590 M 380 595 L 420 595 M 450 590 L 480 590" fill="none" stroke="#2A1500" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Cheese (Dripping) -->
+  <path d="M 285 580 L 310 605 L 340 580 L 370 605 L 400 580 L 430 605 L 460 580 L 490 605 L 515 580 L 515 615 L 285 615 Z" fill="#FFD700" stroke="#000000" stroke-width="6" stroke-linejoin="round" />
+  
+  <!-- Lettuce -->
+  <path d="M 285 570 Q 310 545 330 570 Q 350 545 370 570 Q 390 545 410 570 Q 430 545 450 570 Q 470 545 490 570 Q 510 545 515 580 L 285 580 Z" fill="#32CD32" stroke="#000000" stroke-width="6" stroke-linejoin="round" />
+  
+  <!-- Top Bun -->
+  <path d="M 295 570 Q 400 495 505 570 Z" fill="#D2691E" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  
+  <!-- Sesame Seeds -->
+  <g fill="#FFF8DC" stroke="#000000" stroke-width="2">
+    <ellipse cx="360" cy="550" rx="10" ry="5" transform="rotate(-30 360 550)" />
+    <ellipse cx="400" cy="540" rx="10" ry="5" transform="rotate(0 400 540)" />
+    <ellipse cx="440" cy="550" rx="10" ry="5" transform="rotate(30 440 550)" />
+    <ellipse cx="380" cy="560" rx="10" ry="5" transform="rotate(-15 380 560)" />
+    <ellipse cx="430" cy="560" rx="10" ry="5" transform="rotate(15 430 560)" />
+    <ellipse cx="400" cy="565" rx="10" ry="5" transform="rotate(5 400 565)" />
+  </g>
+
+  <!-- Hands (Front Layer - Fingers Wrapping) -->
+  <!-- Left Fingers -->
+  <path d="M 270 540 Q 310 520 330 550 Q 310 560 280 560 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <path d="M 280 560 Q 310 550 325 570 Q 310 585 280 585 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <path d="M 280 585 Q 310 580 320 600 Q 305 615 280 610 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <path d="M 280 610 Q 300 615 310 630 Q 290 640 270 630 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- Right Fingers -->
+  <path d="M 530 540 Q 490 520 470 550 Q 490 560 520 560 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <path d="M 520 560 Q 490 550 475 570 Q 490 585 520 585 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <path d="M 520 585 Q 490 580 480 600 Q 495 615 520 610 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <path d="M 520 610 Q 500 615 490 630 Q 510 640 530 630 Z" fill="#FFFCE0" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- FINAL POP ART OVERLAY (Halftone on Face/Skin) -->
+  <circle cx="400" cy="400" r="300" fill="url(#halftone-yellow)" opacity="0.15" />
+
+  <!-- BOLD POP ART TEXT -->
+  <text x="400" y="760" font-family="Impact, Arial Black, sans-serif" font-size="70" fill="#FFFF00" stroke="#000000" stroke-width="6" text-anchor="middle" transform="rotate(-3 400 760)">15 MINUTES</text>
+</svg>
