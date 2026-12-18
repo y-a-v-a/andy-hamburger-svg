@@ -1,0 +1,631 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="900" viewBox="0 0 800 900">
+  <title>Andy Warhol Eating a Hamburger</title>
+  <desc>
+    A pop-art portrait of Andy Warhol with silver hair, black glasses
+    and a black turtleneck, holding a hamburger against a colorful
+    screen-printed background.
+  </desc>
+
+  <defs>
+    <pattern id="dots" width="10" height="10"
+             patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.7" fill="#171323"/>
+    </pattern>
+
+    <pattern id="fineDots" width="6" height="6"
+             patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#451637"/>
+    </pattern>
+
+    <pattern id="yellowDots" width="12" height="12"
+             patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#ffe54a"/>
+    </pattern>
+
+    <clipPath id="portraitClip">
+      <rect x="22" y="22" width="756" height="856"/>
+    </clipPath>
+
+    <style>
+      .outline {
+        stroke: #161321;
+        stroke-width: 6;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .ink {
+        fill: none;
+        stroke: #161321;
+        stroke-width: 4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .detail {
+        fill: none;
+        stroke: #161321;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Paper and background -->
+  <rect width="800" height="900" fill="#fff3d9"/>
+
+  <g clip-path="url(#portraitClip)">
+    <rect width="800" height="900" fill="#f52c83"/>
+    <rect width="800" height="900" fill="url(#dots)" opacity=".18"/>
+
+    <path d="M0 0H800V232L0 681Z" fill="#00c9c4"/>
+    <path d="M0 0H800V232L0 681Z"
+          fill="url(#dots)" opacity=".13"/>
+
+    <!-- Graphic sunburst -->
+    <g fill="#ffdf37">
+      <path d="M400 371L-40 56V-40Z"/>
+      <path d="M400 371L155 -40H254Z"/>
+      <path d="M400 371L499 -40H598Z"/>
+      <path d="M400 371L840 13V135Z"/>
+      <path d="M400 371L840 323V415Z"/>
+      <path d="M400 371L840 594V733Z"/>
+      <path d="M400 371L-40 818V681Z"/>
+      <path d="M400 371L-40 440V349Z"/>
+    </g>
+
+    <circle cx="404" cy="357" r="300"
+            fill="#ffdd36" stroke="#161321" stroke-width="5"/>
+    <circle cx="404" cy="357" r="291"
+            fill="url(#dots)" opacity=".12"/>
+
+    <!-- Offset screen-print silhouette -->
+    <path d="M60 915L87 740Q97 674 269 610
+             L297 495Q212 392 226 224
+             Q232 93 414 78
+             Q614 69 618 257
+             Q618 406 520 509L549 610
+             Q730 656 751 755L790 915Z"
+          fill="#d51e72"/>
+
+    <!-- Shoulders -->
+    <path d="M38 914L65 751
+             Q76 691 153 660
+             L273 608L536 607
+             L664 659Q732 688 749 760
+             L782 914Z"
+          fill="#171522" class="outline"/>
+
+    <!-- Jacket highlights -->
+    <path d="M48 900L73 750Q80 705 150 672
+             L226 640L151 754L112 900Z"
+          fill="#28335a"/>
+    <path d="M756 900L739 755Q729 705 663 675
+             L583 637L663 758L699 900Z"
+          fill="#28335a"/>
+    <path d="M151 679Q94 710 87 786L73 893
+             M648 682Q704 715 720 801"
+          fill="none" stroke="#00bcb9" stroke-width="5"/>
+
+    <!-- Neck -->
+    <path d="M309 455L300 589
+             Q310 646 404 655
+             Q486 648 511 593L495 445Z"
+          fill="#f6ae7e" class="outline"/>
+
+    <path d="M310 470L492 467L501 565
+             Q465 611 401 618L312 564Z"
+          fill="#ed5680"/>
+
+    <path d="M312 477L487 478L491 550
+             Q430 585 364 566Z"
+          fill="url(#fineDots)" opacity=".6"/>
+
+    <!-- Turtleneck -->
+    <path d="M257 577Q300 608 405 619
+             Q494 615 548 578
+             L573 663Q538 708 404 715
+             Q294 710 237 664Z"
+          fill="#171522" class="outline"/>
+
+    <path d="M252 609Q385 678 557 609
+             M250 640Q390 703 566 643
+             M276 676Q398 723 537 674"
+          fill="none" stroke="#41416b" stroke-width="5"/>
+
+    <!-- Ears -->
+    <path d="M268 314
+             Q226 280 217 328
+             Q213 387 254 420
+             L279 401Z"
+          fill="#f7b17f" class="outline"/>
+    <path d="M539 314
+             Q579 280 590 328
+             Q595 387 551 420
+             L530 401Z"
+          fill="#ee8b82" class="outline"/>
+
+    <path d="M249 338Q225 320 237 358L252 383
+             M556 338Q582 321 570 356L558 381"
+          class="ink"/>
+
+    <!-- Face -->
+    <path d="M252 240
+             Q257 147 406 142
+             Q533 148 557 238
+             L551 347L531 433
+             Q521 475 482 514
+             L444 543
+             Q404 560 365 540
+             L319 509
+             Q284 477 273 431
+             L254 348Z"
+          fill="#ffc493" class="outline"/>
+
+    <!-- Facial shadow planes -->
+    <path d="M464 167Q545 182 557 243
+             L548 349L528 430
+             Q514 481 470 516
+             L441 538L414 543
+             L456 494L475 437
+             L468 382L493 329Z"
+          fill="#eb6382"/>
+
+    <path d="M274 357L295 379L315 443
+             L353 489L401 535
+             L367 535L320 504
+             Q289 473 278 424Z"
+          fill="#f18a77"/>
+
+    <path d="M481 202L550 246L546 350
+             L523 434Q505 482 467 507
+             L441 529L463 480L480 408Z"
+          fill="url(#fineDots)" opacity=".62"/>
+
+    <path d="M276 268Q317 211 382 214
+             L429 236L487 212L531 266
+             L482 253L407 272L336 249Z"
+          fill="#ed8c79"/>
+
+    <!-- Silver hair silhouette -->
+    <path d="M238 344
+             L219 304L226 281L204 255
+             L220 238L201 205L232 202
+             L212 172L243 173L227 142
+             L270 147L257 115L300 126
+             L300 91L339 106L358 68
+             L386 95L422 60L440 94
+             L483 72L482 106L527 94
+             L519 125L562 124L550 152
+             L590 168L568 190L602 216
+             L577 237L598 261L574 280
+             L577 308L557 343
+             L544 290L526 276L515 230
+             L493 250L478 221L452 246
+             L434 222L403 249L389 224
+             L354 251L344 224L311 258
+             L299 235L275 279L261 278Z"
+          fill="#f5f1e8" class="outline"/>
+
+    <!-- Hair shadow -->
+    <path d="M222 246L250 237L243 206L265 219
+             L266 177L286 200L301 153L314 191
+             L342 146L337 202L368 168L354 220
+             L323 244L310 230L285 266
+             L273 265L240 324Z"
+          fill="#a8b7cc"/>
+
+    <path d="M414 105L438 134L476 100L460 147
+             L513 125L494 164L540 145L524 187
+             L565 180L549 213L577 226L553 243
+             L570 266L552 308L532 263
+             L516 213L493 238L477 206
+             L455 232L445 198L416 222Z"
+          fill="#a9b8cc"/>
+
+    <path d="M236 194L273 173L254 195
+             M263 152L297 178L308 131
+             M317 117L336 159L357 107
+             M365 101L380 148L409 91
+             M428 102L441 151L466 118
+             M487 117L480 171L519 143
+             M524 159L514 194L552 176
+             M546 205L570 213L547 229"
+          class="ink"/>
+
+    <g fill="none" stroke="#636e88" stroke-width="4"
+       stroke-linecap="round">
+      <path d="M248 269L263 231L279 242L287 203"/>
+      <path d="M293 217L314 179L322 215L346 178"/>
+      <path d="M336 204L363 148L370 199L398 151"/>
+      <path d="M382 208L405 164L416 202L434 167"/>
+      <path d="M432 211L450 164L465 200L483 172"/>
+      <path d="M480 184L490 214L510 183L517 215"/>
+      <path d="M531 208L529 235L548 253L552 282"/>
+    </g>
+
+    <g fill="none" stroke="#ffffff" stroke-width="8"
+       stroke-linecap="round">
+      <path d="M264 178L284 158"/>
+      <path d="M311 147L326 125"/>
+      <path d="M348 136L365 113"/>
+      <path d="M392 131L410 104"/>
+      <path d="M453 142L463 120"/>
+      <path d="M492 154L516 136"/>
+    </g>
+
+    <!-- Eyebrows -->
+    <path d="M283 294Q326 272 370 296
+             M432 293Q483 271 523 296"
+          fill="none" stroke="#584348" stroke-width="9"
+          stroke-linecap="round"/>
+
+    <!-- Eyes -->
+    <path d="M290 332Q327 306 368 332
+             Q328 353 290 332Z"
+          fill="#fff5dc" class="detail"/>
+    <path d="M437 332Q477 306 514 332
+             Q475 353 437 332Z"
+          fill="#fff5dc" class="detail"/>
+
+    <ellipse cx="335" cy="334" rx="11" ry="13" fill="#477b89"/>
+    <ellipse cx="471" cy="334" rx="11" ry="13" fill="#477b89"/>
+    <circle cx="337" cy="336" r="7" fill="#161321"/>
+    <circle cx="469" cy="336" r="7" fill="#161321"/>
+    <circle cx="333" cy="331" r="3" fill="#fff"/>
+    <circle cx="465" cy="331" r="3" fill="#fff"/>
+
+    <!-- Under-eye lines -->
+    <path d="M298 356Q331 372 363 355
+             M440 356Q472 373 505 355
+             M309 368Q333 378 351 367
+             M451 368Q476 378 495 366"
+          class="detail"/>
+
+    <!-- Iconic dark glasses -->
+    <g stroke="#151321" stroke-linejoin="round">
+      <path d="M266 302Q318 285 383 305
+               L379 346Q373 378 334 381
+               Q288 382 278 350Z"
+            fill="#60ced0" fill-opacity=".12"
+            stroke-width="11"/>
+
+      <path d="M422 305Q483 285 540 302
+               L528 350Q517 382 471 381
+               Q432 378 426 346Z"
+            fill="#60ced0" fill-opacity=".12"
+            stroke-width="11"/>
+
+      <path d="M382 317Q403 306 424 317
+               M268 310L240 296
+               M537 309L567 296"
+            fill="none" stroke-width="11"
+            stroke-linecap="round"/>
+    </g>
+
+    <!-- Glass reflections -->
+    <path d="M287 310L310 304L290 331Z
+             M443 310L467 304L444 332Z"
+          fill="#fff" opacity=".7"/>
+
+    <!-- Nose -->
+    <path d="M400 336L388 384L373 406
+             Q376 416 395 416L408 422
+             L429 414L435 405L423 390"
+          fill="#f6a17b" class="ink"/>
+
+    <path d="M408 353L414 383L427 405
+             L416 414L402 411Z"
+          fill="#e65a75"/>
+
+    <path d="M381 408Q390 404 397 410
+             M414 410Q421 404 428 407"
+          class="detail"/>
+
+    <!-- Cheek and facial details -->
+    <path d="M323 398Q309 422 326 452
+             M479 397Q495 420 478 450
+             M338 414L345 426
+             M466 414L458 428
+             M397 425L396 436
+             M409 425L411 436"
+          class="detail"/>
+
+    <path d="M296 392L318 389L327 423
+             L306 414Z"
+          fill="#f76681" opacity=".7"/>
+
+    <path d="M485 393L510 383L505 414
+             L482 428Z"
+          fill="#d94576" opacity=".65"/>
+
+    <!-- Open mouth -->
+    <path d="M349 456
+             Q372 434 397 445
+             Q415 435 435 446
+             L458 461
+             Q444 495 403 498
+             Q363 497 349 456Z"
+          fill="#d93259" class="outline"/>
+
+    <path d="M357 461Q404 447 450 462
+             Q441 484 404 488
+             Q370 487 357 461Z"
+          fill="#2d1427"/>
+
+    <path d="M366 458Q405 450 442 459
+             L435 469Q400 474 372 467Z"
+          fill="#fff6df"/>
+
+    <!-- Hamburger shadow -->
+    <ellipse cx="414" cy="654" rx="157" ry="39"
+             fill="#080914" opacity=".8"/>
+
+    <!-- Hamburger -->
+    <g transform="rotate(-5 403 560)">
+      <!-- Lower bun -->
+      <path d="M269 584
+               Q400 568 537 584
+               L534 618
+               Q529 647 480 653
+               Q402 665 322 652
+               Q275 646 270 618Z"
+            fill="#f5a32f" class="outline"/>
+
+      <path d="M277 617Q400 641 531 615
+               Q524 645 475 648L324 647
+               Q286 642 277 617Z"
+            fill="#d76a27"/>
+
+      <path d="M296 628Q388 648 500 630"
+            fill="none" stroke="#ffcd57" stroke-width="6"
+            stroke-linecap="round"/>
+
+      <!-- Lettuce -->
+      <path d="M265 571
+               Q244 556 268 545
+               Q286 528 307 545
+               Q323 528 346 544
+               Q369 525 391 541
+               Q420 525 438 542
+               Q460 525 485 543
+               Q508 529 524 546
+               Q556 544 548 566
+               Q564 587 537 592
+               L512 586L492 602L464 590
+               L440 604L414 590L389 603
+               L363 589L338 604L311 590
+               L286 600L261 585Z"
+            fill="#91d636" class="outline"/>
+
+      <path d="M266 571L292 565L310 577L332 562
+               L360 578L387 565L415 578L446 564
+               L468 577L495 563L523 578L545 567"
+            fill="none" stroke="#378347" stroke-width="5"/>
+
+      <!-- Beef patty -->
+      <path d="M266 541
+               Q263 522 286 517
+               L516 516Q540 516 542 538
+               L541 562Q533 576 510 576
+               L293 576Q268 575 265 558Z"
+            fill="#6a2c31" class="outline"/>
+
+      <path d="M274 549L290 544L307 554L323 547
+               L341 557L368 545L390 554
+               L409 546L433 556L463 546
+               L486 553L506 545L533 551"
+            fill="none" stroke="#b95635" stroke-width="7"
+            stroke-linecap="round"/>
+
+      <!-- Cheese -->
+      <path d="M259 523L300 515L524 516
+               L551 535L498 536L468 559
+               L420 537L353 540L315 560
+               L291 539L262 541Z"
+            fill="#ffd82c" class="outline"/>
+
+      <!-- Tomato -->
+      <path d="M277 505
+               Q303 487 383 499
+               L506 496Q531 499 538 515
+               Q535 532 490 530
+               L319 531Q274 531 277 505Z"
+            fill="#f13a37" class="outline"/>
+
+      <path d="M292 515Q336 524 380 513
+               M429 514Q476 524 518 512"
+            fill="none" stroke="#ff8b59" stroke-width="5"/>
+
+      <!-- Top bun -->
+      <path d="M263 505
+               Q264 475 294 453
+               Q323 433 369 431
+               Q382 432 390 446
+               Q402 454 415 441
+               Q428 433 438 433
+               Q487 435 519 459
+               Q542 479 546 504
+               Q531 524 493 524
+               L314 524Q276 524 263 505Z"
+            fill="#efa33b" class="outline"/>
+
+      <path d="M272 492
+               Q285 453 340 446
+               L370 442Q388 461 405 458
+               Q423 458 435 444
+               Q504 447 532 488
+               Q471 470 402 476
+               Q333 471 272 492Z"
+            fill="#ffca60"/>
+
+      <path d="M274 499Q404 516 536 497
+               L538 507Q519 521 487 519
+               L317 519Q286 519 274 507Z"
+            fill="#d57828"/>
+
+      <!-- Sesame seeds -->
+      <g fill="#fff0bc" stroke="#ae652a" stroke-width="1">
+        <ellipse cx="306" cy="475" rx="7" ry="3"
+                 transform="rotate(-25 306 475)"/>
+        <ellipse cx="337" cy="455" rx="7" ry="3"
+                 transform="rotate(21 337 455)"/>
+        <ellipse cx="355" cy="481" rx="7" ry="3"
+                 transform="rotate(-15 355 481)"/>
+        <ellipse cx="382" cy="465" rx="7" ry="3"
+                 transform="rotate(30 382 465)"/>
+        <ellipse cx="407" cy="485" rx="7" ry="3"
+                 transform="rotate(-30 407 485)"/>
+        <ellipse cx="436" cy="458" rx="7" ry="3"
+                 transform="rotate(-15 436 458)"/>
+        <ellipse cx="459" cy="480" rx="7" ry="3"
+                 transform="rotate(28 459 480)"/>
+        <ellipse cx="485" cy="461" rx="7" ry="3"
+                 transform="rotate(22 485 461)"/>
+        <ellipse cx="508" cy="486" rx="7" ry="3"
+                 transform="rotate(-20 508 486)"/>
+        <ellipse cx="322" cy="493" rx="7" ry="3"/>
+        <ellipse cx="476" cy="496" rx="7" ry="3"/>
+      </g>
+    </g>
+
+    <!-- Left hand -->
+    <path d="M137 759L167 655
+             Q173 614 195 579
+             L218 529
+             Q228 509 245 517
+             Q260 524 251 548
+             L236 583
+             L262 544
+             Q278 523 292 536
+             Q305 549 290 570
+             L267 604
+             L290 581Q306 564 319 578
+             Q329 588 317 604
+             L285 640
+             Q308 630 323 637
+             Q341 651 320 669
+             L278 705
+             Q261 724 254 761
+             L238 805Z"
+          fill="#ffc394" class="outline"/>
+
+    <path d="M167 684L192 630L214 601
+             L210 632L235 655
+             L268 640L300 622
+             L284 648L309 651L273 687
+             L241 724L223 781L156 757Z"
+          fill="#ed7180"/>
+
+    <path d="M173 690L196 646L217 672
+             L246 684L225 729L210 786L157 759Z"
+          fill="url(#fineDots)" opacity=".5"/>
+
+    <!-- Left hand fingers -->
+    <path d="M235 582L214 615
+             M268 603L239 636
+             M284 639L257 659
+             M240 604Q245 611 259 610
+             M260 631Q266 640 276 638
+             M223 544Q234 538 245 546
+             M273 544Q285 545 288 553
+             M299 586L310 592
+             M209 663Q229 686 255 678"
+          class="detail"/>
+
+    <!-- Right hand -->
+    <path d="M665 752L638 665
+             Q628 622 607 586
+             L585 532
+             Q577 510 559 516
+             Q543 522 551 546
+             L565 582L539 548
+             Q525 526 509 539
+             Q497 551 510 572
+             L534 605L510 585
+             Q493 571 481 583
+             Q472 596 485 611
+             L516 643Q493 636 479 644
+             Q464 657 482 673
+             L528 708Q545 728 551 768
+             L565 799Z"
+          fill="#ffc394" class="outline"/>
+
+    <path d="M630 687L607 636L585 610
+             L587 640L564 658L529 647
+             L504 631L515 652L492 656
+             L529 688L562 729L579 783L647 753Z"
+          fill="#ed7180"/>
+
+    <path d="M626 689L606 649L586 673
+             L553 687L575 730L593 782L645 759Z"
+          fill="url(#fineDots)" opacity=".55"/>
+
+    <!-- Right hand fingers -->
+    <path d="M565 582L588 615
+             M534 605L563 637
+             M517 642L545 661
+             M561 607Q554 615 543 613
+             M542 633Q535 642 526 640
+             M578 544Q567 538 555 545
+             M530 546Q518 546 514 555
+             M501 591L490 597
+             M593 666Q572 687 545 682"
+          class="detail"/>
+
+    <!-- Sleeves and cuffs -->
+    <path d="M22 918L57 809
+             Q82 755 145 726
+             L257 776L249 923Z"
+          fill="#171522" class="outline"/>
+
+    <path d="M780 918L744 809
+             Q721 753 657 726
+             L545 776L553 923Z"
+          fill="#171522" class="outline"/>
+
+    <path d="M96 754L145 725L258 776L247 819
+             Q168 797 96 754Z"
+          fill="#31375c" class="outline"/>
+
+    <path d="M706 754L657 725L545 776L556 819
+             Q635 797 706 754Z"
+          fill="#31375c" class="outline"/>
+
+    <path d="M121 747L136 772
+             M145 749L165 785
+             M170 762L190 794
+             M198 773L215 801
+             M681 747L666 772
+             M657 749L637 785
+             M632 762L612 794
+             M604 773L587 801"
+          fill="none" stroke="#777a9d" stroke-width="3"/>
+
+    <!-- Screen-printed decorative accents -->
+    <g fill="#fff3da" stroke="#161321" stroke-width="3">
+      <path d="M100 203L110 235L142 245
+               L110 255L100 287L90 255
+               L58 245L90 235Z"/>
+      <path d="M684 111L691 133L714 140
+               L691 147L684 170L677 147
+               L654 140L677 133Z"/>
+      <path d="M691 437L698 459L721 466
+               L698 473L691 496L684 473
+               L661 466L684 459Z"/>
+    </g>
+
+    <!-- Small graphic action marks -->
+    <g fill="none" stroke="#161321" stroke-width="7"
+       stroke-linecap="round">
+      <path d="M160 454L124 434"/>
+      <path d="M150 484L105 481"/>
+      <path d="M164 515L130 533"/>
+      <path d="M634 513L668 532"/>
+      <path d="M648 481L693 480"/>
+    </g>
+  </g>
+
+  <!-- Poster frame -->
+  <rect x="22" y="22" width="756" height="856"
+        fill="none" stroke="#161321" stroke-width="7"/>
+</svg>

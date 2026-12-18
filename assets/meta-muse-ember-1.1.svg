@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Andy Warhol eating a hamburger</title>
+  <desc id="desc">A Pop Art style cartoon of Andy Warhol with silver hair and black sunglasses biting a large hamburger.</desc>
+
+  <defs>
+    <pattern id="halftone" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="6" fill="#FFFFFF" opacity="0.28"/>
+    </pattern>
+    <path id="sparkle" d="M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="#FFD700"/>
+  <circle cx="400" cy="355" r="300" fill="#FF2E88"/>
+  <circle cx="400" cy="355" r="300" fill="url(#halftone)" stroke="#111111" stroke-width="5"/>
+
+  <!-- Starburst -->
+  <polygon points="545,140 585,156 558,190 601,184 595,227 629,200 645,240 661,200 695,227 689,184 732,190 705,156 745,140 705,124 732,90 689,96 695,53 661,80 645,40 629,80 595,53 601,96 558,90 585,124"
+           fill="#00C2CB" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Title -->
+  <text x="28" y="50" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#111111">ANDY</text>
+  <text x="28" y="84" font-family="'Arial Black', Arial, sans-serif" font-size="30" font-weight="900" fill="#FF2E88" stroke="#111111" stroke-width="0.7">WARHOL</text>
+
+  <!-- Shirt / torso -->
+  <path d="M165 800 L190 585 Q255 500 360 488 L440 488 Q545 500 610 585 L635 800 Z"
+        fill="#151515" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Hair behind head -->
+  <ellipse cx="400" cy="247" rx="184" ry="160" fill="#CFCFD9" stroke="#111111" stroke-width="6"/>
+
+  <!-- Neck -->
+  <path d="M358 415 L358 505 Q400 525 442 505 L442 415 Z" fill="#F7D3B3" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Ears -->
+  <ellipse cx="274" cy="355" rx="24" ry="36" fill="#FFE8D0" stroke="#111111" stroke-width="5"/>
+  <ellipse cx="526" cy="355" rx="24" ry="36" fill="#FFE8D0" stroke="#111111" stroke-width="5"/>
+
+  <!-- Face -->
+  <path d="M400 188 C472 188 524 248 524 340 C524 424 474 486 400 486 C326 486 276 424 276 340 C276 248 328 188 400 188 Z"
+        fill="#FFF0DC" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Side hair locks -->
+  <path d="M280 255 C258 315 262 380 284 415 C298 385 300 325 294 280 C290 262 286 252 280 255 Z"
+        fill="#DEDEE8" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M520 255 C542 315 538 380 516 415 C502 385 500 325 506 280 C510 262 514 252 520 255 Z"
+        fill="#DEDEE8" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Fringe / mop-top wig -->
+  <path d="M270 305 C258 195 318 128 400 128 C482 128 542 195 530 305 C520 278 505 300 498 268 C488 305 462 272 452 300 C438 268 418 305 400 272 C382 305 362 268 348 300 C338 272 312 305 302 268 C295 300 280 278 270 305 Z"
+        fill="#E8E8F2" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Hair strands -->
+  <g fill="none" stroke="#9B9BAE" stroke-width="4" stroke-linecap="round">
+    <path d="M315 190 Q350 145 405 140"/>
+    <path d="M340 225 Q380 175 445 165"/>
+    <path d="M485 195 Q460 150 410 140"/>
+    <path d="M285 350 Q280 380 290 400"/>
+    <path d="M515 350 Q520 380 510 400"/>
+  </g>
+
+  <!-- Sunglasses -->
+  <g stroke="#111111" stroke-width="5" stroke-linejoin="round">
+    <rect x="288" y="300" width="94" height="60" rx="18" fill="#111111"/>
+    <rect x="418" y="300" width="94" height="60" rx="18" fill="#111111"/>
+    <rect x="382" y="316" width="36" height="12" fill="#111111" stroke="none"/>
+    <path d="M288 316 L268 304" fill="none" stroke-linecap="round"/>
+    <path d="M512 316 L532 304" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M308 360 L334 304 L350 304 L324 360 Z" fill="#FFFFFF" opacity="0.7"/>
+  <path d="M442 360 L468 304 L484 304 L458 360 Z" fill="#FFFFFF" opacity="0.7"/>
+
+  <!-- Cheeks and nose -->
+  <ellipse cx="330" cy="402" rx="26" ry="15" fill="#FF9EBB" opacity="0.55"/>
+  <ellipse cx="470" cy="402" rx="26" ry="15" fill="#FF9EBB" opacity="0.55"/>
+  <path d="M403 360 L392 398 Q390 410 404 412 Q420 413 424 402" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mouth behind the burger -->
+  <ellipse cx="400" cy="447" rx="44" ry="27" fill="#8E2323" stroke="#111111" stroke-width="5"/>
+  <path d="M366 438 Q400 426 434 438 L430 452 Q400 442 370 452 Z" fill="#FFFFFF" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Hamburger -->
+  <g>
+    <!-- Lettuce -->
+    <path d="M208 498 L592 498 L592 524 Q578 552 556 528 Q536 556 514 528 Q494 556 472 528 Q452 556 430 528 Q410 556 388 528 Q368 556 346 528 Q326 556 304 528 Q284 556 262 528 Q242 556 222 528 Q208 548 208 524 Z"
+          fill="#5BC94F" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Tomato -->
+    <rect x="250" y="542" width="300" height="26" rx="13" fill="#EE2B3B" stroke="#111111" stroke-width="5"/>
+    <ellipse cx="315" cy="551" rx="13" ry="4" fill="#FF8FA3"/>
+    <ellipse cx="485" cy="551" rx="13" ry="4" fill="#FF8FA3"/>
+
+    <!-- Patty -->
+    <rect x="238" y="578" width="324" height="44" rx="20" fill="#703A1E" stroke="#111111" stroke-width="6"/>
+    <g fill="none" stroke="#3F1D0B" stroke-width="4" stroke-linecap="round" opacity="0.55">
+      <path d="M275 600 Q295 606 315 600"/>
+      <path d="M360 604 Q380 610 400 604"/>
+      <path d="M455 602 Q475 608 495 602"/>
+      <path d="M515 600 Q535 606 550 600"/>
+    </g>
+
+    <!-- Bottom bun -->
+    <path d="M246 610 L554 610 C554 646 478 664 400 664 C322 664 246 646 246 610 Z"
+          fill="#E99A3B" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M285 632 Q400 652 515 632" fill="none" stroke="#C97A22" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Cheese -->
+    <path d="M232 558 L568 558 L568 576 L532 576 L518 602 L496 576 L442 576 L428 598 L406 576 L342 576 L328 604 L306 576 L232 576 Z"
+          fill="#FFB703" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Top bun -->
+    <path d="M232 524 C232 462 302 438 400 438 C498 438 568 462 568 524 Z"
+          fill="#F5A83D" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M282 492 Q306 458 354 451" fill="none" stroke="#FFC873" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Sesame seeds -->
+    <g fill="#FFE8B3" stroke="#B96F14" stroke-width="2">
+      <ellipse cx="292" cy="482" rx="11" ry="5" transform="rotate(-25 292 482)"/>
+      <ellipse cx="330" cy="462" rx="11" ry="5" transform="rotate(15 330 462)"/>
+      <ellipse cx="400" cy="492" rx="11" ry="5"/>
+      <ellipse cx="468" cy="462" rx="11" ry="5" transform="rotate(-15 468 462)"/>
+      <ellipse cx="508" cy="482" rx="11" ry="5" transform="rotate(25 508 482)"/>
+      <ellipse cx="340" cy="498" rx="11" ry="5" transform="rotate(-35 340 498)"/>
+      <ellipse cx="460" cy="498" rx="11" ry="5" transform="rotate(35 460 498)"/>
+      <ellipse cx="268" cy="508" rx="11" ry="5" transform="rotate(10 268 508)"/>
+      <ellipse cx="532" cy="508" rx="11" ry="5" transform="rotate(-10 532 508)"/>
+    </g>
+
+    <!-- Teeth biting the top bun -->
+    <path d="M371 444 Q400 433 429 444 L424 466 Q411 473 402 464 Q400 474 397 464 Q388 473 376 466 Z"
+          fill="#FFFFFF" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M371 444 Q400 433 429 444" fill="none" stroke="#E63946" stroke-width="6" stroke-linecap="round"/>
+    <path d="M400 445 L400 463" stroke="#111111" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Hands holding the burger -->
+  <g>
+    <path d="M202 588 Q200 548 240 545 Q280 544 286 584 Q292 626 268 652 Q244 674 218 657 Q200 645 202 588 Z"
+          fill="#FFE8D0" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+    <g fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round">
+      <path d="M224 562 Q216 598 228 634"/>
+      <path d="M250 558 Q244 600 256 640"/>
+      <path d="M272 572 Q268 606 276 632"/>
+    </g>
+    <ellipse cx="288" cy="618" rx="20" ry="34" transform="rotate(-28 288 618)" fill="#FFE8D0" stroke="#111111" stroke-width="5"/>
+  </g>
+  <g>
+    <path d="M598 588 Q600 548 560 545 Q520 544 514 584 Q508 626 532 652 Q556 674 582 657 Q600 645 598 588 Z"
+          fill="#FFE8D0" stroke="#111111" stroke-width="6" stroke-linejoin="round"/>
+    <g fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round">
+      <path d="M576 562 Q584 598 572 634"/>
+      <path d="M550 558 Q556 600 544 640"/>
+      <path d="M528 572 Q532 606 524 632"/>
+    </g>
+    <ellipse cx="512" cy="618" rx="20" ry="34" transform="rotate(28 512 618)" fill="#FFE8D0" stroke="#111111" stroke-width="5"/>
+  </g>
+
+  <!-- Crumbs and sparkles -->
+  <g fill="#D98E32" stroke="#111111" stroke-width="2">
+    <circle cx="345" cy="690" r="6"/>
+    <circle cx="385" cy="715" r="5"/>
+    <circle cx="455" cy="695" r="6"/>
+    <circle cx="490" cy="720" r="4"/>
+    <circle cx="285" cy="675" r="4"/>
+    <circle cx="520" cy="680" r="4"/>
+  </g>
+  <use href="#sparkle" transform="translate(160 475)"/>
+  <use href="#sparkle" transform="translate(645 460) scale(0.8)"/>
+  <use href="#sparkle" transform="translate(628 682) scale(0.9)"/>
+
+  <!-- POP! -->
+  <text x="645" y="155" text-anchor="middle" font-family="'Arial Black', Arial, sans-serif" font-size="42" font-weight="900" fill="#FFFFFF" stroke="#111111" stroke-width="1" transform="rotate(-8 645 140)">POP!</text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <!-- Pop Art background panels -->
+  <rect x="0" y="0" width="300" height="300" fill="#FF6B9D"/>
+  <rect x="300" y="0" width="300" height="300" fill="#FFD93D"/>
+  <rect x="0" y="300" width="300" height="300" fill="#6BCB77"/>
+  <rect x="300" y="300" width="300" height="300" fill="#4D96FF"/>
+
+  <!-- Figure (repeated in each panel with different colors) -->
+  <!-- Panel 1: Top-left -->
+  <g transform="translate(150, 160)">
+    <!-- Hair (silver wig shape) -->
+    <ellipse cx="0" cy="-75" rx="70" ry="45" fill="#C0C0C0"/>
+    <ellipse cx="-45" cy="-50" rx="25" ry="40" fill="#C0C0C0"/>
+    <ellipse cx="45" cy="-50" rx="25" ry="40" fill="#C0C0C0"/>
+    <!-- Face -->
+    <ellipse cx="0" cy="-30" rx="50" ry="55" fill="#FFE0BD"/>
+    <!-- Round glasses -->
+    <circle cx="-20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <circle cx="20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <line x1="-4" y1="-35" x2="4" y2="-35" stroke="#333" stroke-width="3"/>
+    <!-- Eyes -->
+    <circle cx="-20" cy="-35" r="4" fill="#333"/>
+    <circle cx="20" cy="-35" r="4" fill="#333"/>
+    <!-- Mouth (open, eating) -->
+    <ellipse cx="0" cy="5" rx="14" ry="10" fill="#8B0000"/>
+    <!-- Body -->
+    <path d="M -60,30 Q 0,20 60,30 L 70,120 L -70,120 Z" fill="#778899"/>
+    <!-- Arm holding burger up -->
+    <path d="M 45,40 Q 75,20 60,-5" fill="none" stroke="#FFE0BD" stroke-width="16" stroke-linecap="round"/>
+    <!-- Hamburger -->
+    <g transform="translate(55, -15)">
+      <ellipse cx="0" cy="-8" rx="22" ry="10" fill="#E8A33D"/>
+      <rect x="-22" y="-4" width="44" height="7" fill="#7CC576"/>
+      <rect x="-23" y="2" width="46" height="8" rx="2" fill="#6B3F23"/>
+      <rect x="-22" y="9" width="44" height="4" fill="#FFC93C"/>
+      <ellipse cx="0" cy="16" rx="22" ry="7" fill="#E8A33D"/>
+    </g>
+    <!-- Bite mark near mouth -->
+    <circle cx="0" cy="12" r="3" fill="#FFE0BD"/>
+  </g>
+
+  <!-- Panel 2: Top-right -->
+  <g transform="translate(450, 160)">
+    <ellipse cx="0" cy="-75" rx="70" ry="45" fill="#E8E8E8"/>
+    <ellipse cx="-45" cy="-50" rx="25" ry="40" fill="#E8E8E8"/>
+    <ellipse cx="45" cy="-50" rx="25" ry="40" fill="#E8E8E8"/>
+    <ellipse cx="0" cy="-30" rx="50" ry="55" fill="#FFD93D"/>
+    <circle cx="-20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <circle cx="20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <line x1="-4" y1="-35" x2="4" y2="-35" stroke="#333" stroke-width="3"/>
+    <circle cx="-20" cy="-35" r="4" fill="#333"/>
+    <circle cx="20" cy="-35" r="4" fill="#333"/>
+    <ellipse cx="0" cy="5" rx="14" ry="10" fill="#8B0000"/>
+    <path d="M -60,30 Q 0,20 60,30 L 70,120 L -70,120 Z" fill="#FF6B9D"/>
+    <path d="M 45,40 Q 75,20 60,-5" fill="none" stroke="#FFD93D" stroke-width="16" stroke-linecap="round"/>
+    <g transform="translate(55, -15)">
+      <ellipse cx="0" cy="-8" rx="22" ry="10" fill="#4D96FF"/>
+      <rect x="-22" y="-4" width="44" height="7" fill="#FF6B9D"/>
+      <rect x="-23" y="2" width="46" height="8" rx="2" fill="#6B3F23"/>
+      <rect x="-22" y="9" width="44" height="4" fill="#778899"/>
+      <ellipse cx="0" cy="16" rx="22" ry="7" fill="#4D96FF"/>
+    </g>
+  </g>
+
+  <!-- Panel 3: Bottom-left -->
+  <g transform="translate(150, 460)">
+    <ellipse cx="0" cy="-75" rx="70" ry="45" fill="#D8D8D8"/>
+    <ellipse cx="-45" cy="-50" rx="25" ry="40" fill="#D8D8D8"/>
+    <ellipse cx="45" cy="-50" rx="25" ry="40" fill="#D8D8D8"/>
+    <ellipse cx="0" cy="-30" rx="50" ry="55" fill="#6BCB77"/>
+    <circle cx="-20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <circle cx="20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <line x1="-4" y1="-35" x2="4" y2="-35" stroke="#333" stroke-width="3"/>
+    <circle cx="-20" cy="-35" r="4" fill="#333"/>
+    <circle cx="20" cy="-35" r="4" fill="#333"/>
+    <ellipse cx="0" cy="5" rx="14" ry="10" fill="#8B0000"/>
+    <path d="M -60,30 Q 0,20 60,30 L 70,120 L -70,120 Z" fill="#FFD93D"/>
+    <path d="M 45,40 Q 75,20 60,-5" fill="none" stroke="#6BCB77" stroke-width="16" stroke-linecap="round"/>
+    <g transform="translate(55, -15)">
+      <ellipse cx="0" cy="-8" rx="22" ry="10" fill="#FF6B9D"/>
+      <rect x="-22" y="-4" width="44" height="7" fill="#FFD93D"/>
+      <rect x="-23" y="2" width="46" height="8" rx="2" fill="#6B3F23"/>
+      <rect x="-22" y="9" width="44" height="4" fill="#4D96FF"/>
+      <ellipse cx="0" cy="16" rx="22" ry="7" fill="#FF6B9D"/>
+    </g>
+  </g>
+
+  <!-- Panel 4: Bottom-right -->
+  <g transform="translate(450, 460)">
+    <ellipse cx="0" cy="-75" rx="70" ry="45" fill="#F0F0F0"/>
+    <ellipse cx="-45" cy="-50" rx="25" ry="40" fill="#F0F0F0"/>
+    <ellipse cx="45" cy="-50" rx="25" ry="40" fill="#F0F0F0"/>
+    <ellipse cx="0" cy="-30" rx="50" ry="55" fill="#4D96FF"/>
+    <circle cx="-20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <circle cx="20" cy="-35" r="16" fill="none" stroke="#333" stroke-width="3"/>
+    <line x1="-4" y1="-35" x2="4" y2="-35" stroke="#333" stroke-width="3"/>
+    <circle cx="-20" cy="-35" r="4" fill="#333"/>
+    <circle cx="20" cy="-35" r="4" fill="#333"/>
+    <ellipse cx="0" cy="5" rx="14" ry="10" fill="#8B0000"/>
+    <path d="M -60,30 Q 0,20 60,30 L 70,120 L -70,120 Z" fill="#6BCB77"/>
+    <path d="M 45,40 Q 75,20 60,-5" fill="none" stroke="#4D96FF" stroke-width="16" stroke-linecap="round"/>
+    <g transform="translate(55, -15)">
+      <ellipse cx="0" cy="-8" rx="22" ry="10" fill="#FFD93D"/>
+      <rect x="-22" y="-4" width="44" height="7" fill="#6BCB76"/>
+      <rect x="-23" y="2" width="46" height="8" rx="2" fill="#6B3F23"/>
+      <rect x="-22" y="9" width="44" height="4" fill="#FF6B9D"/>
+      <ellipse cx="0" cy="16" rx="22" ry="7" fill="#FFD93D"/>
+    </g>
+  </g>
+
+  <!-- Caption -->
+  <text x="300" y="590" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#FFFFFF">
+    "IN THE FUTURE, EVERYONE WILL HAVE A QUICK LUNCH"
+  </text>
+</svg>

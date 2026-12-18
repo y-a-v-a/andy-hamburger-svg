@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 800 800"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Andy Warhol eating a hamburger</title>
+  <desc id="desc">A stylized pop-art illustration of Andy Warhol,
+  wearing sunglasses and enjoying a large hamburger.</desc>
+
+  <defs>
+    <pattern id="halftone" width="20" height="20"
+             patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.4" fill="#d89a83"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="#f7e8c3"/>
+  <rect width="800" height="800" fill="url(#halftone)"/>
+  <circle cx="400" cy="300" r="250" fill="#ffd447"/>
+  <path d="M40 40H210L40 210Z" fill="#4cc9c0" opacity="0.75"/>
+  <path d="M760 40V230L570 40Z" fill="#ef476f" opacity="0.75"/>
+
+  <!-- Pop-art bursts -->
+  <path d="M120 120L132 150L162 152L139 171L146 201L120 184L94 201L101 171L78 152L108 150Z"
+        fill="#ef476f" stroke="#171717" stroke-width="5"/>
+  <path d="M680 190L690 215L716 217L696 234L702 260L680 246L658 260L664 234L644 217L670 215Z"
+        fill="#4cc9c0" stroke="#171717" stroke-width="5"/>
+
+  <!-- Shirt and neck -->
+  <path d="M145 780L175 665Q190 575 285 545H515Q610 575 625 665L655 780Z"
+        fill="#1b1b1b" stroke="#171717" stroke-width="8"/>
+  <path d="M330 440V555Q400 600 470 555V440Z"
+        fill="#f4b39a" stroke="#171717" stroke-width="8"/>
+
+  <!-- Hair, ears, and face -->
+  <path d="M225 350Q195 145 320 85Q400 45 480 85Q605 145 575 350L535 380H265Z"
+        fill="#17151a" stroke="#171717" stroke-width="8"/>
+  <circle cx="260" cy="340" r="35" fill="#f4b39a"
+          stroke="#171717" stroke-width="8"/>
+  <circle cx="540" cy="340" r="35" fill="#f4b39a"
+          stroke="#171717" stroke-width="8"/>
+  <path d="M265 185Q400 125 535 185L520 385Q505 495 400 520Q295 495 280 385Z"
+        fill="#f4b39a" stroke="#171717" stroke-width="8"/>
+  <path d="M250 250V160Q400 90 540 160V250L515 220H285Z"
+        fill="#17151a" stroke="#171717" stroke-width="8"/>
+
+  <!-- Sunglasses -->
+  <rect x="275" y="270" width="125" height="72" rx="28"
+        fill="#111111" stroke="#111111" stroke-width="8"/>
+  <rect x="405" y="270" width="125" height="72" rx="28"
+        fill="#111111" stroke="#111111" stroke-width="8"/>
+  <path d="M400 290H405M275 285L250 275M530 285L555 275"
+        fill="none" stroke="#171717" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300 290L335 282M430 290L465 282"
+        stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Nose and open mouth -->
+  <path d="M400 330L385 385Q400 397 418 385"
+        fill="none" stroke="#9b4d42" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="400" cy="425" rx="58" ry="42"
+           fill="#71283a" stroke="#171717" stroke-width="7"/>
+  <path d="M350 405Q400 385 450 405L445 425Q400 410 355 425Z"
+        fill="#fff8e7"/>
+  <ellipse cx="400" cy="450" rx="32" ry="14" fill="#e56b7f"/>
+
+  <!-- Arm holding the hamburger -->
+  <path d="M610 780L655 660L705 585Q720 555 690 540L625 515L550 475Q515 455 490 480Q465 505 490 535L575 630Q555 700 560 780Z"
+        fill="#f4b39a" stroke="#171717" stroke-width="8"
+        stroke-linejoin="round"/>
+  <path d="M555 780L570 665L705 585Q740 610 760 655L665 780Z"
+        fill="#1b1b1b" stroke="#171717" stroke-width="8"
+        stroke-linejoin="round"/>
+
+  <!-- Hamburger -->
+  <g transform="translate(400 520) rotate(-10) scale(0.85)"
+     stroke="#171717" stroke-width="7" stroke-linejoin="round">
+    <path d="M-125 5Q-115-85 0-100Q115-85 125 5Z"
+          fill="#f2a65a"/>
+
+    <!-- Sesame seeds -->
+    <g fill="#fff2c2" stroke="none">
+      <ellipse cx="-60" cy="-45" rx="10" ry="4" transform="rotate(-20 -60 -45)"/>
+      <ellipse cx="-15" cy="-70" rx="10" ry="4" transform="rotate(15 -15 -70)"/>
+      <ellipse cx="40" cy="-55" rx="10" ry="4" transform="rotate(-15 40 -55)"/>
+      <ellipse cx="75" cy="-25" rx="10" ry="4" transform="rotate(25 75 -25)"/>
+      <ellipse cx="-80" cy="-15" rx="10" ry="4" transform="rotate(15 -80 -15)"/>
+    </g>
+
+    <!-- Lettuce and cheese -->
+    <path d="M-140 30V10L-120 0L-100 12L-75 0L-50 15L-20 0L10 15L40 0L70 14L100 0L125 10L140 30Z"
+          fill="#69a84f"/>
+    <path d="M-130 30H130L105 70L55 50L20 85L-30 52L-75 78L-95 50L-125 65Z"
+          fill="#ffd447"/>
+
+    <!-- Patty and bottom bun -->
+    <rect x="-135" y="70" width="270" height="48" rx="22"
+          fill="#6b3a2e"/>
+    <path d="M-125 118Q0 145 125 118L115 155Q0 185-115 155Z"
+          fill="#f2a65a"/>
+  </g>
+
+  <!-- Fingers over the bun -->
+  <path d="M500 490Q540 485 550 510Q555 530 530 535"
+        fill="#f4b39a" stroke="#171717" stroke-width="7"
+        stroke-linecap="round"/>
+  <path d="M518 507L540 500M515 520L538 514"
+        fill="none" stroke="#9b4d42" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Frame -->
+  <rect x="16" y="16" width="768" height="768"
+        fill="none" stroke="#171717" stroke-width="12"/>
+</svg>

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="800" viewBox="0 0 800 800"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">Andy Warhol eating a hamburger</title>
+  <desc id="desc">A colorful pop-art illustration of a stylized Andy Warhol,
+  wearing a silver wig and round glasses, holding a large hamburger to his mouth.</desc>
+
+  <defs>
+    <pattern id="halftone" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3.5" fill="#111111" opacity="0.16"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="800" height="800" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Pop-art background -->
+    <rect width="800" height="800" fill="#ffd166"/>
+    <path d="M0 0H250L120 800H0Z" fill="#ef476f"/>
+    <circle cx="665" cy="155" r="180" fill="#4cc9f0"/>
+    <path d="M610 800L800 590V800Z" fill="#06d6a0"/>
+    <rect width="800" height="800" fill="url(#halftone)"/>
+
+    <g stroke="#151515" stroke-width="8"
+       stroke-linecap="round" stroke-linejoin="round">
+
+      <!-- Jacket and torso -->
+      <path d="M80 800L125 690Q160 605 285 565L335 545H455L520 575
+               Q640 610 690 800Z"
+            fill="#118ab2"/>
+
+      <!-- Neck and shirt -->
+      <path d="M320 475L315 575Q375 630 460 575L450 470Z"
+            fill="#f2c6a0"/>
+      <path d="M315 575L385 640L460 575L500 600L450 800H280L275 600Z"
+            fill="#f8f9fa"/>
+
+      <!-- Jacket lapels -->
+      <path d="M285 565L385 640L330 690L275 600Z" fill="#0b6e85"/>
+      <path d="M455 545L385 640L445 690L520 575Z" fill="#0b6e85"/>
+      <path d="M330 555L385 640L445 555L425 545H350Z" fill="#222222"/>
+
+      <!-- Silver wig, back -->
+      <path d="M205 510C155 420 170 260 225 180
+               C290 85 475 95 545 185
+               C610 270 575 445 510 525
+               L455 500L275 500Z"
+            fill="#d9d9d9"/>
+
+      <!-- Ears -->
+      <ellipse cx="245" cy="380" rx="30" ry="45" fill="#f2c6a0"/>
+      <ellipse cx="495" cy="380" rx="30" ry="45" fill="#f2c6a0"/>
+
+      <!-- Face -->
+      <path d="M275 245C320 195 445 200 490 260
+               C525 320 510 435 465 495
+               C425 550 340 555 285 505
+               C235 455 225 320 275 245Z"
+            fill="#f2c6a0"/>
+
+      <!-- Silver wig, front -->
+      <path d="M220 285C215 195 285 125 380 125
+               C475 125 535 195 545 285
+               C505 240 475 215 440 200
+               C385 235 320 210 275 250
+               C250 275 235 315 225 355
+               C215 335 212 310 220 285Z"
+            fill="#eeeeee"/>
+
+      <!-- Wig strands -->
+      <g fill="none" stroke="#929292" stroke-width="5">
+        <path d="M250 240Q290 160 360 150"/>
+        <path d="M290 220Q340 150 410 150"/>
+        <path d="M350 205Q410 145 475 180"/>
+        <path d="M205 330Q190 245 235 195"/>
+        <path d="M535 320Q555 240 515 190"/>
+      </g>
+
+      <!-- Eyebrows -->
+      <path d="M265 315Q310 290 355 318" fill="none"/>
+      <path d="M400 318Q445 290 490 315" fill="none"/>
+
+      <!-- Round glasses -->
+      <circle cx="310" cy="365" r="55" fill="#ffffff" fill-opacity="0.2"/>
+      <circle cx="440" cy="365" r="55" fill="#ffffff" fill-opacity="0.2"/>
+      <path d="M365 358Q377 346 385 358M255 350L225 335M495 350L525 330"
+            fill="none"/>
+      <circle cx="310" cy="365" r="8" fill="#151515" stroke="none"/>
+      <circle cx="440" cy="365" r="8" fill="#151515" stroke="none"/>
+
+      <!-- Nose -->
+      <path d="M378 360L358 420Q377 438 403 420" fill="none"/>
+
+      <!-- Open mouth -->
+      <path d="M350 465Q405 435 465 465
+               Q430 525 365 500Q350 485 350 465Z"
+            fill="#6f1d2c"/>
+      <path d="M360 465Q405 450 450 465L445 480
+               Q400 470 365 482Z"
+            fill="#ffffff" stroke-width="4"/>
+      <path d="M385 505Q415 480 440 500Q415 520 385 505Z"
+            fill="#ef476f" stroke-width="4"/>
+
+      <!-- Hamburger -->
+      <g transform="rotate(-8 585 440)">
+        <!-- Bottom bun -->
+        <path d="M470 500Q585 470 705 500L695 545
+                 Q685 580 585 585Q490 580 475 545Z"
+              fill="#f4a261"/>
+
+        <!-- Patty -->
+        <path d="M455 445Q580 420 715 445L705 500
+                 Q580 525 465 500Z"
+              fill="#5c2e1f"/>
+
+        <!-- Cheese -->
+        <path d="M460 420H710L680 465L635 440L595 478
+                 L550 440L505 465Z"
+              fill="#ffd23f"/>
+
+        <!-- Lettuce -->
+        <path d="M450 410Q475 385 500 410Q525 380 550 410
+                 Q575 380 600 410Q625 380 650 410
+                 Q675 385 720 410L705 440
+                 Q580 460 460 435Z"
+              fill="#70e000"/>
+
+        <!-- Top bun -->
+        <path d="M455 405C465 335 525 295 595 300
+                 C665 305 710 345 720 405
+                 Q590 435 455 405Z"
+              fill="#f4a261"/>
+
+        <!-- Sesame seeds -->
+        <g fill="#fff3cd" stroke-width="3">
+          <ellipse cx="520" cy="355" rx="10" ry="5" transform="rotate(-20 520 355)"/>
+          <ellipse cx="570" cy="330" rx="10" ry="5" transform="rotate(15 570 330)"/>
+          <ellipse cx="625" cy="340" rx="10" ry="5" transform="rotate(-15 625 340)"/>
+          <ellipse cx="665" cy="370" rx="10" ry="5" transform="rotate(20 665 370)"/>
+          <ellipse cx="555" cy="380" rx="10" ry="5" transform="rotate(-10 555 380)"/>
+        </g>
+      </g>
+
+      <!-- Sleeve -->
+      <path d="M745 565L800 535V800H640
+               C655 720 695 635 745 565Z"
+            fill="#118ab2"/>
+
+      <!-- Hand gripping the burger -->
+      <path d="M705 585C680 555 685 515 710 495
+               C730 478 755 485 770 510
+               L800 490V535L770 555L775 610
+               C780 645 755 675 720 665
+               C695 655 685 620 705 585Z"
+            fill="#f2c6a0"/>
+
+      <!-- Thumb over the burger -->
+      <path d="M720 515C690 495 665 465 675 440
+               C685 415 715 425 738 452
+               L775 510C790 535 778 560 755 565
+               C738 568 728 540 720 515Z"
+            fill="#f2c6a0"/>
+
+      <!-- Finger details -->
+      <g fill="none" stroke-width="5">
+        <path d="M745 590L775 580"/>
+        <path d="M740 620L770 610"/>
+        <path d="M695 455Q710 450 725 465"/>
+      </g>
+
+      <!-- Eating action lines -->
+      <g fill="none">
+        <path d="M440 330L405 300"/>
+        <path d="M450 300L430 260"/>
+        <path d="M715 285L750 250"/>
+      </g>
+    </g>
+
+    <!-- Comic-book caption -->
+    <text x="625" y="175"
+          text-anchor="middle"
+          transform="rotate(8 625 175)"
+          font-family="Arial Black, Arial, sans-serif"
+          font-size="54"
+          font-weight="900"
+          fill="#ffffff"
+          stroke="#151515"
+          stroke-width="10"
+          paint-order="stroke fill">CHOMP!</text>
+
+    <!-- Border -->
+    <rect x="12" y="12" width="776" height="776" rx="22"
+          fill="none" stroke="#151515" stroke-width="16"/>
+  </g>
+</svg>

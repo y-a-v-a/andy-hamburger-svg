@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Clip path for the overall canvas -->
+    <clipPath id="canvas">
+      <rect width="500" height="500" />
+    </clipPath>
+  </defs>
+
+  <!-- Background: Pop Art Split Screen -->
+  <g clip-path="url(#canvas)">
+    <rect x="0" y="0" width="250" height="500" fill="#00FFFF" /> <!-- Cyan -->
+    <rect x="250" y="0" width="250" height="500" fill="#FF00FF" /> <!-- Magenta -->
+    
+    <!-- Yellow Halo / Spotlight behind head -->
+    <circle cx="250" cy="220" r="180" fill="#FFD700" opacity="0.85" />
+    
+    <!-- Diagonal Pop Art Stripes (Decorative) -->
+    <path d="M 0 100 L 100 0 M 0 140 L 140 0" stroke="#000" stroke-width="6" opacity="0.3" />
+    <path d="M 500 400 L 400 500 M 500 440 L 440 500" stroke="#000" stroke-width="6" opacity="0.3" />
+  </g>
+
+  <!-- POP ART MISREGISTRATION LAYER: CYAN (Offset -8, -8) -->
+  <g transform="translate(-8, -8)" fill="#00FFFF" stroke="none">
+    <!-- Hair -->
+    <path d="M 140 160 L 100 120 L 130 80 L 110 40 L 160 60 L 180 20 L 210 50 L 230 10 L 260 40 L 290 10 L 310 50 L 340 20 L 350 60 L 390 40 L 370 80 L 400 120 L 360 160 C 360 160 340 100 250 100 C 160 100 140 160 140 160 Z" />
+    <!-- Face -->
+    <path d="M 160 160 C 160 110 340 110 340 160 C 340 220 320 280 300 320 C 280 380 220 380 200 320 C 180 280 160 220 160 160 Z" />
+    <!-- Turtleneck -->
+    <path d="M 120 500 L 140 400 C 180 420 220 430 250 430 C 280 430 320 420 360 400 L 380 500 Z" />
+    <!-- Hands -->
+    <path d="M 60 440 L 100 380 C 120 360 150 370 160 400 L 150 460 Z" />
+    <path d="M 440 440 L 400 380 C 380 360 350 370 340 400 L 350 460 Z" />
+  </g>
+
+  <!-- POP ART MISREGISTRATION LAYER: MAGENTA (Offset +8, +8) -->
+  <g transform="translate(8, 8)" fill="#FF00FF" stroke="none">
+    <!-- Hair -->
+    <path d="M 140 160 L 100 120 L 130 80 L 110 40 L 160 60 L 180 20 L 210 50 L 230 10 L 260 40 L 290 10 L 310 50 L 340 20 L 350 60 L 390 40 L 370 80 L 400 120 L 360 160 C 360 160 340 100 250 100 C 160 100 140 160 140 160 Z" />
+    <!-- Face -->
+    <path d="M 160 160 C 160 110 340 110 340 160 C 340 220 320 280 300 320 C 280 380 220 380 200 320 C 180 280 160 220 160 160 Z" />
+    <!-- Turtleneck -->
+    <path d="M 120 500 L 140 400 C 180 420 220 430 250 430 C 280 430 320 420 360 400 L 380 500 Z" />
+    <!-- Hands -->
+    <path d="M 60 440 L 100 380 C 120 360 150 370 160 400 L 150 460 Z" />
+    <path d="M 440 440 L 400 380 C 380 360 350 370 340 400 L 350 460 Z" />
+  </g>
+
+  <!-- MAIN FOREGROUND LAYER (With Black Outlines) -->
+  
+  <!-- Turtleneck -->
+  <path d="M 120 500 L 140 400 C 180 420 220 430 250 430 C 280 430 320 420 360 400 L 380 500 Z" fill="#000000" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  
+  <!-- Neck -->
+  <rect x="210" y="370" width="80" height="60" fill="#FDF5E6" stroke="#000000" stroke-width="8" />
+
+  <!-- Face -->
+  <path d="M 160 160 C 160 110 340 110 340 160 C 340 220 320 280 300 320 C 280 380 220 380 200 320 C 180 280 160 220 160 160 Z" fill="#FDF5E6" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- Hair (White Wig) -->
+  <path d="M 140 160 L 100 120 L 130 80 L 110 40 L 160 60 L 180 20 L 210 50 L 230 10 L 260 40 L 290 10 L 310 50 L 340 20 L 350 60 L 390 40 L 370 80 L 400 120 L 360 160 C 360 160 340 100 250 100 C 160 100 140 160 140 160 Z" fill="#FFFFFF" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  
+  <!-- Hair Texture / Inner Lines -->
+  <path d="M 170 80 Q 190 100 200 130" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" />
+  <path d="M 220 50 Q 230 80 240 110" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" />
+  <path d="M 280 50 Q 270 80 260 110" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" />
+  <path d="M 330 80 Q 310 100 300 130" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" />
+  <path d="M 130 130 Q 150 140 160 150" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" />
+  <path d="M 370 130 Q 350 140 340 150" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Eyebrows -->
+  <path d="M 160 150 Q 200 120 230 145" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" />
+  <path d="M 270 145 Q 300 120 340 150" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Glasses (Thick Black Frames) -->
+  <circle cx="200" cy="205" r="45" fill="#FFFFFF" fill-opacity="0.2" stroke="#000000" stroke-width="12" />
+  <circle cx="300" cy="205" r="45" fill="#FFFFFF" fill-opacity="0.2" stroke="#000000" stroke-width="12" />
+  <!-- Glasses Bridge -->
+  <path d="M 245 205 Q 250 195 255 205" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round" />
+  <!-- Glasses Arms -->
+  <path d="M 155 200 L 130 180" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" />
+  <path d="M 345 200 L 370 180" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Eyes -->
+  <circle cx="200" cy="205" r="12" fill="#000000" />
+  <circle cx="300" cy="205" r="12" fill="#000000" />
+  <!-- Eye Highlights -->
+  <circle cx="195" cy="200" r="4" fill="#FFFFFF" />
+  <circle cx="295" cy="200" r="4" fill="#FFFFFF" />
+
+  <!-- Nose -->
+  <path d="M 250 210 L 240 275 Q 250 290 260 275" fill="none" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Mouth (Open, chewing) -->
+  <ellipse cx="250" cy="310" rx="35" ry="20" fill="#000000" stroke="#000000" stroke-width="6" />
+  <path d="M 220 315 Q 250 335 280 315" fill="none" stroke="#FF0000" stroke-width="6" stroke-linecap="round" /> <!-- Tongue -->
+
+  <!-- HAMBURGER -->
+  <g id="hamburger">
+    <!-- Top Bun -->
+    <path d="M 140 330 Q 250 250 360 330 Z" fill="#D2691E" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+    <!-- Sesame Seeds -->
+    <ellipse cx="200" cy="295" rx="8" ry="4" fill="#FFFFFF" stroke="#000000" stroke-width="3" transform="rotate(-30 200 295)" />
+    <ellipse cx="250" cy="280" rx="8" ry="4" fill="#FFFFFF" stroke="#000000" stroke-width="3" transform="rotate(15 250 280)" />
+    <ellipse cx="300" cy="295" rx="8" ry="4" fill="#FFFFFF" stroke="#000000" stroke-width="3" transform="rotate(40 300 295)" />
+    <ellipse cx="170" cy="315" rx="8" ry="4" fill="#FFFFFF" stroke="#000000" stroke-width="3" transform="rotate(10 170 315)" />
+    <ellipse cx="330" cy="315" rx="8" ry="4" fill="#FFFFFF" stroke="#000000" stroke-width="3" transform="rotate(-20 330 315)" />
+    
+    <!-- Lettuce -->
+    <path d="M 130 330 Q 150 360 170 335 Q 190 365 210 335 Q 230 365 250 335 Q 270 365 290 335 Q 310 365 330 335 Q 350 360 370 330" fill="#32CD32" stroke="#000000" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Cheese -->
+    <polygon points="140,345 170,360 200,345 230,360 260,345 290,360 320,345 350,360 360,345" fill="#FFD700" stroke="#000000" stroke-width="6" stroke-linejoin="round" />
+    
+    <!-- Patty -->
+    <rect x="145" y="355" width="210" height="30" rx="15" fill="#4A2F1D" stroke="#000000" stroke-width="8" />
+    
+    <!-- Bottom Bun -->
+    <path d="M 150 380 L 350 380 Q 320 440 250 440 Q 180 440 150 380 Z" fill="#D2691E" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  </g>
+
+  <!-- HANDS (Holding the burger) -->
+  <!-- Left Hand -->
+  <path d="M 60 440 L 100 370 C 120 340 150 360 160 390 L 150 470 Z" fill="#FDF5E6" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Left Fingers -->
+  <path d="M 110 360 Q 130 350 140 370" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 100 380 Q 120 370 130 390" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 90 400 Q 110 390 120 410" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Right Hand -->
+  <path d="M 440 440 L 400 370 C 380 340 350 360 340 390 L 350 470 Z" fill="#FDF5E6" stroke="#000000" stroke-width="8" stroke-linejoin="round" />
+  <!-- Right Fingers -->
+  <path d="M 390 360 Q 370 350 360 370" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 400 380 Q 380 370 370 390" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+  <path d="M 410 400 Q 390 390 380 410" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" />
+
+  <!-- POP ART DETAILS / FINISHING TOUCHES -->
+  <!-- Airbrush / Screenprint splatter dots -->
+  <circle cx="80" cy="80" r="6" fill="#000000" opacity="0.4" />
+  <circle cx="100" cy="60" r="4" fill="#000000" opacity="0.4" />
+  <circle cx="420" cy="420" r="8" fill="#000000" opacity="0.4" />
+  <circle cx="450" cy="400" r="5" fill="#000000" opacity="0.4" />
+  <circle cx="400" cy="450" r="4" fill="#000000" opacity="0.4" />
+
+  <!-- Signature-ish Warhol Pop Art text at bottom right -->
+  <text x="380" y="480" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#000000" opacity="0.7">15 MIN</text>
+</svg>
