@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <!-- Background with pop art color blocks -->
+  <rect x="0" y="0" width="300" height="300" fill="#FF2D55"/>
+  <rect x="300" y="0" width="300" height="300" fill="#FFD600"/>
+  <rect x="0" y="300" width="300" height="300" fill="#00E5FF"/>
+  <rect x="300" y="300" width="300" height="300" fill="#FF6D00"/>
+
+  <!-- Halftone dot pattern overlay -->
+  <g opacity="0.1">
+    <circle cx="50" cy="50" r="3" fill="#000"/><circle cx="80" cy="50" r="3" fill="#000"/>
+    <circle cx="110" cy="50" r="3" fill="#000"/><circle cx="140" cy="50" r="3" fill="#000"/>
+    <circle cx="170" cy="50" r="3" fill="#000"/><circle cx="200" cy="50" r="3" fill="#000"/>
+    <circle cx="400" cy="150" r="3" fill="#000"/><circle cx="430" cy="150" r="3" fill="#000"/>
+    <circle cx="460" cy="150" r="3" fill="#000"/><circle cx="490" cy="150" r="3" fill="#000"/>
+    <circle cx="520" cy="150" r="3" fill="#000"/><circle cx="550" cy="150" r="3" fill="#000"/>
+    <circle cx="100" cy="400" r="3" fill="#000"/><circle cx="130" cy="400" r="3" fill="#000"/>
+    <circle cx="160" cy="400" r="3" fill="#000"/><circle cx="450" cy="450" r="3" fill="#000"/>
+    <circle cx="480" cy="450" r="3" fill="#000"/><circle cx="510" cy="450" r="3" fill="#000"/>
+  </g>
+
+  <!-- Body / Suit -->
+  <path d="M180,520 Q180,420 240,380 L300,360 L360,380 Q420,420 420,520 Z" fill="#1A1A2E" stroke="#000" stroke-width="3"/>
+  <!-- Shirt -->
+  <path d="M270,360 L300,430 L330,360 Z" fill="#FFFFFF" stroke="#000" stroke-width="2"/>
+  <!-- Tie -->
+  <path d="L295,400 L300,480 L305,400 Z" fill="#FF2D55" stroke="#000" stroke-width="1.5"/>
+  <!-- Pocket square -->
+  <rect x="340" y="400" width="20" height="12" fill="#00E5FF" stroke="#000" stroke-width="1.5" rx="1"/>
+
+  <!-- Neck -->
+  <rect x="275" y="330" width="50" height="40" fill="#FFDAB9" stroke="#000" stroke-width="2"/>
+
+  <!-- Head -->
+  <ellipse cx="300" cy="240" rx="85" ry="95" fill="#FFDAB9" stroke="#000" stroke-width="3"/>
+
+  <!-- Warhol's iconic white/blonde wig -->
+  <ellipse cx="300" cy="170" rx="95" ry="65" fill="#F5F5DC" stroke="#000" stroke-width="3"/>
+  <!-- Hair volume on sides -->
+  <ellipse cx="215" cy="210" rx="30" ry="50" fill="#F5F5DC" stroke="#000" stroke-width="3"/>
+  <ellipse cx="385" cy="210" rx="30" ry="50" fill="#F5F5DC" stroke="#000" stroke-width="3"/>
+  <!-- Hair front swoop -->
+  <path d="M210,200 Q230,140 300,130 Q370,140 390,200 Q380,160 300,150 Q220,160 210,200 Z" fill="#EDE8D0" stroke="#000" stroke-width="2"/>
+  <!-- Hair texture lines -->
+  <path d="M240,160 Q260,145 280,155" fill="none" stroke="#000" stroke-width="1.5" opacity="0.3"/>
+  <path d="M320,155 Q340,145 360,160" fill="none" stroke="#000" stroke-width="1.5" opacity="0.3"/>
+  <path d="M250,175 Q270,160 290,170" fill="none" stroke="#000" stroke-width="1.5" opacity="0.3"/>
+  <path d="M310,170 Q330,160 350,175" fill="none" stroke="#000" stroke-width="1.5" opacity="0.3"/>
+
+  <!-- Dark eyes (Warhol's heavy eyeliner look) -->
+  <ellipse cx="265" cy="235" rx="18" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+  <ellipse cx="335" cy="235" rx="18" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+  <!-- Eyes white -->
+  <ellipse cx="265" cy="236" rx="10" ry="7" fill="#FFFFFF"/>
+  <ellipse cx="335" cy="236" rx="10" ry="7" fill="#FFFFFF"/>
+  <!-- Pupils -->
+  <circle cx="267" cy="237" r="5" fill="#1A1A2E"/>
+  <circle cx="337" cy="237" r="5" fill="#1A1A2E"/>
+  <!-- Eye shine -->
+  <circle cx="269" cy="234" r="2" fill="#FFFFFF"/>
+  <circle cx="339" cy="234" r="2" fill="#FFFFFF"/>
+  <!-- Heavy eyeliner upper -->
+  <path d="M247,230 Q265,222 283,230" fill="none" stroke="#000" stroke-width="3"/>
+  <path d="M317,230 Q335,222 353,230" fill="none" stroke="#000" stroke-width="3"/>
+
+  <!-- Eyebrows -->
+  <path d="M248,218 Q265,210 282,218" fill="none" stroke="#000" stroke-width="2.5"/>
+  <path d="M318,218 Q335,210 352,218" fill="none" stroke="#000" stroke-width="2.5"/>
+
+  <!-- Nose -->
+  <path d="M295,245 Q290,265 285,275 Q295,280 305,275 Q300,265 295,245 Z" fill="#F0C8A0" stroke="#000" stroke-width="1.5"/>
+
+  <!-- Mouth (eating, open) -->
+  <ellipse cx="300" cy="300" rx="22" ry="15" fill="#8B0000" stroke="#000" stroke-width="2"/>
+  <!-- Tongue -->
+  <ellipse cx="300" cy="308" rx="12" ry="7" fill="#FF6B6B"/>
+  <!-- Teeth top -->
+  <rect x="285" y="290" width="30" height="8" fill="#FFFFFF" stroke="#000" stroke-width="1" rx="2"/>
+
+  <!-- Ears -->
+  <ellipse cx="212" cy="250" rx="12" ry="18" fill="#FFDAB9" stroke="#000" stroke-width="2"/>
+  <ellipse cx="388" cy="250" rx="12" ry="18" fill="#FFDAB9" stroke="#000" stroke-width="2"/>
+
+  <!-- Sunglasses on head -->
+  <g transform="translate(0, -15)">
+    <rect x="245" y="140" width="40" height="25" rx="5" fill="#1A1A2E" stroke="#000" stroke-width="2"/>
+    <rect x="315" y="140" width="40" height="25" rx="5" fill="#1A1A2E" stroke="#000" stroke-width="2"/>
+    <line x1="285" y1="152" x2="315" y2="152" stroke="#000" stroke-width="2"/>
+    <line x1="245" y1="152" x2="235" y2="148" stroke="#000" stroke-width="2"/>
+    <line x1="355" y1="152" x2="365" y2="148" stroke="#000" stroke-width="2"/>
+    <!-- Lens reflection -->
+    <line x1="250" y1="145" x2="260" y2="158" stroke="#FFFFFF" stroke-width="1" opacity="0.4"/>
+    <line x1="320" y1="145" x2="330" y2="158" stroke="#FFFFFF" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <!-- Left hand holding burger -->
+  <g transform="translate(250, 370)">
+    <!-- Arm -->
+    <path d="M-30,20 Q-20,0 0,-10" fill="none" stroke="#000" stroke-width="28" stroke-linecap="round"/>
+    <path d="M-30,20 Q-20,0 0,-10" fill="none" stroke="#1A1A2E" stroke-width="24" stroke-linecap="round"/>
+    <!-- Hand -->
+    <ellipse cx="0" cy="-15" rx="20" ry="16" fill="#FFDAB9" stroke="#000" stroke-width="2"/>
+    <!-- Fingers -->
+    <path d="M-10,-25 Q-12,-35 -8,-38" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-3,-28 Q-5,-38 -1,-40" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M5,-27 Q6,-37 10,-39" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M12,-23 Q14,-32 17,-34" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right hand helping -->
+  <g transform="translate(370, 380)">
+    <path d="M30,20 Q20,0 0,-10" fill="none" stroke="#000" stroke-width="28" stroke-linecap="round"/>
+    <path d="M30,20 Q20,0 0,-10" fill="none" stroke="#1A1A2E" stroke-width="24" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-15" rx="20" ry="16" fill="#FFDAB9" stroke="#000" stroke-width="2"/>
+    <path d="M-10,-25 Q-12,-35 -8,-38" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-3,-28 Q-5,-38 -1,-40" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M5,-27 Q6,-37 10,-39" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- THE HAMBURGER -->
+  <g transform="translate(300, 355)">
+    <!-- Bottom bun -->
+    <path d="M-45,25 Q-50,40 -40,45 L40,45 Q50,40 45,25 Z" fill="#D4913B" stroke="#000" stroke-width="2.5"/>
+    <!-- Sesame seeds bottom bun -->
+    <!-- Meat patty -->
+    <rect x="-48" y="15" width="96" height="14" rx="4" fill="#5C3317" stroke="#000" stroke-width="2"/>
+    <!-- Cheese (dripping) -->
+    <path d="M-50,15 L-48,8 Q-40,12 -35,8 Q-30,12 -25,8 Q-20,12 -15,8 Q-10,12 -5,8 Q0,12 5,8 Q10,12 15,8 Q20,12 25,8 Q30,12 35,8 Q40,12 48,8 L50,15 Z" fill="#FFD700" stroke="#000" stroke-width="2"/>
+    <!-- Lettuce -->
+    <path d="M-50,5 Q-45,-2 -40,2 Q-35,-4 -30,2 Q-25,-2 -20,2 Q-15,-4 -10,2 Q-5,-2 0,2 Q5,-4 10,2 Q15,-2 20,2 Q25,-4 30,2 Q35,-2 40,2 Q45,-4 50,5 Z" fill="#4CAF50" stroke="#000" stroke-width="2"/>
+    <!-- Tomato -->
+    <rect x="-42" y="-2" width="84" height="8" rx="3" fill="#FF4444" stroke="#000" stroke-width="1.5"/>
+    <!-- Onion rings -->
+    <ellipse cx="-20" cy="-1" rx="8" ry="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <ellipse cx="10" cy="0" rx="6" ry="2.5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Top bun -->
+    <path d="M-45,-2 Q-50,-25 0,-32 Q50,-25 45,-2 Q45,2 -45,2 Z" fill="#E8A317" stroke="#000" stroke-width="2.5"/>
+    <!-- Sesame seeds on top bun -->
+    <ellipse cx="-20" cy="-18" rx="5" ry="3" fill="#FFF8DC" stroke="#000" stroke-width="0.8" transform="rotate(-15,-20,-18)"/>
+    <ellipse cx="5" cy="-22" rx="5" ry="3" fill="#FFF8DC" stroke="#000" stroke-width="0.8" transform="rotate(10,5,-22)"/>
+    <ellipse cx="25" cy="-15" rx="5" ry="3" fill="#FFF8DC" stroke="#000" stroke-width="0.8" transform="rotate(-5,25,-15)"/>
+    <ellipse cx="-5" cy="-12" rx="4" ry="2.5" fill="#FFF8DC" stroke="#000" stroke-width="0.8" transform="rotate(20,-5,-12)"/>
+    <ellipse cx="15" cy="-8" rx="4" ry="2.5" fill="#FFF8DC" stroke="#000" stroke-width="0.8" transform="rotate(-10,15,-8)"/>
+    <!-- Bite mark -->
+    <circle cx="40" cy="5" r="18" fill="#FF2D55" stroke="#000" stroke-width="0"/>
+    <path d="M40,-13 Q55,5 40,23 Q25,5 40,-13 Z" fill="#FFDAB9" stroke="#000" stroke-width="2"/>
+  </g>
+
+  <!-- Pop art text bubble -->
+  <g transform="translate(450, 120)">
+    <ellipse cx="0" cy="0" rx="65" ry="40" fill="#FFFFFF" stroke="#000" stroke-width="3"/>
+    <polygon points="-20,35 -30,55 -10,35" fill="#FFFFFF" stroke="#000" stroke-width="3"/>
+    <text x="0" y="5" font-family="Arial Black, Arial, sans-serif" font-size="16" font-weight="900" fill="#000" text-anchor="middle">POP!</text>
+    <text x="0" y="22" font-family="Arial Black, Arial, sans-serif" font-size="14" font-weight="900" fill="#FF2D55" text-anchor="middle">YUM!</text>
+  </g>
+
+  <!-- Decorative pop art stars -->
+  <g fill="#FFD600" stroke="#000" stroke-width="1.5">
+    <polygon points="80,80 85,95 100,95 88,105 92,120 80,110 68,120 72,105 60,95 75,95" transform="scale(0.7) translate(20,10)"/>
+    <polygon points="80,80 85,95 100,95 88,105 92,120 80,110 68,120 72,105 60,95 75,95" transform="scale(0.6) translate(500,10)"/>
+  </g>
+
+  <!-- Bold pop art title -->
+  <text x="300" y="560" font-family="Arial Black, Impact, sans-serif" font-size="28" font-weight="900" fill="#FFFFFF" stroke="#000" stroke-width="2" text-anchor="middle" letter-spacing="3">
+    WARHOL EATS!
+  </text>
+
+  <!-- Border -->
+  <rect x="5" y="5" width="590" height="590" rx="10" fill="none" stroke="#000" stroke-width="6"/>
+</svg>

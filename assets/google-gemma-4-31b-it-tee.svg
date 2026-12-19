@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: Classic Pop Art Yellow -->
+  <rect width="400" height="400" fill="#FFD700" />
+
+  <!-- Shadow/Offset Layer (Cyan) -->
+  <g transform="translate(5, 5)" fill="#00FFFF" stroke="#000" stroke-width="3">
+    <!-- Head Shape -->
+    <path d="M120 150 Q120 80 200 80 Q280 80 280 150 L270 250 Q200 280 130 250 Z" />
+    <!-- Hair -->
+    <path d="M120 150 Q110 100 150 70 Q200 50 250 70 Q290 100 280 150 L290 130 L270 120 L250 130 L230 120 L210 130 L190 120 L170 130 L150 120 L130 130 Z" />
+  </g>
+
+  <!-- Main Figure (Pink/Magenta Skin) -->
+  <g fill="#FF69B4" stroke="#000" stroke-width="3">
+    <!-- Head Shape -->
+    <path d="M120 150 Q120 80 200 80 Q280 80 280 150 L270 250 Q200 280 130 250 Z" />
+    <!-- Hair (Silver/White) -->
+    <path d="M120 150 Q110 100 150 70 Q200 50 250 70 Q290 100 280 150 L290 130 L270 120 L250 130 L230 120 L210 130 L190 120 L170 130 L150 120 L130 130 Z" fill="#E0E0E0" />
+    
+    <!-- Glasses (Iconic Warhol Frames) -->
+    <rect x="150" y="140" width="40" height="30" rx="5" fill="#000" />
+    <rect x="210" y="140" width="40" height="30" rx="5" fill="#000" />
+    <line x1="190" y1="150" x2="210" y2="150" stroke="#000" stroke-width="3" />
+  </g>
+
+  <!-- The Hamburger -->
+  <g transform="translate(150, 210)">
+    <!-- Bottom Bun -->
+    <path d="M10 40 Q10 60 50 60 Q90 60 90 40 Z" fill="#D2691E" stroke="#000" stroke-width="3" />
+    <!-- Patty -->
+    <rect x="5" y="30" width="90" height="15" rx="5" fill="#5D2906" stroke="#000" stroke-width="3" />
+    <!-- Lettuce/Cheese -->
+    <rect x="5" y="25" width="90" height="8" fill="#32CD32" stroke="#000" stroke-width="3" />
+    <!-- Top Bun -->
+    <path d="M10 30 Q10 0 50 0 Q90 0 90 30 Z" fill="#D2691E" stroke="#000" stroke-width="3" />
+    <!-- Sesame Seeds -->
+    <ellipse cx="30" cy="10" rx="2" ry="4" fill="#FFF" />
+    <ellipse cx="50" cy="5" rx="2" ry="4" fill="#FFF" />
+    <ellipse cx="70" cy="12" rx="2" ry="4" fill="#FFF" />
+  </g>
+
+  <!-- Mouth (Open eating the burger) -->
+  <path d="M170 210 Q200 230 230 210" fill="none" stroke="#000" stroke-width="4" />
+  
+  <!-- Stylized "WARHOL" text -->
+  <text x="20" y="370" font-family="Arial Black, sans-serif" font-size="40" fill="#000" letter-spacing="5">WARHOL</text>
+  <text x="280" y="370" font-family="Arial Black, sans-serif" font-size="40" fill="#000" letter-spacing="5">BURGER</text>
+</svg>

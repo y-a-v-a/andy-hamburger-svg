@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Andy Warhol Eating a Hamburger</title>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="#FFD400"/>
+  <circle cx="400" cy="360" r="290" fill="#E6007E"/>
+  <circle cx="400" cy="360" r="290" fill="none" stroke="#000" stroke-width="6"/>
+
+  <!-- Shirt / Body -->
+  <path d="M 180 800 L 180 630 Q 400 545 620 630 L 620 800 Z" fill="#111111" stroke="#000" stroke-width="6"/>
+  <path d="M 365 500 L 435 500 L 435 620 L 365 620 Z" fill="#FFE6C7" stroke="#000" stroke-width="5"/>
+
+  <!-- Head -->
+  <ellipse cx="400" cy="340" rx="150" ry="175" fill="#FFE6C7" stroke="#000" stroke-width="6"/>
+
+  <!-- Warhol Wig -->
+  <path d="M 248 345 Q 235 145 400 140 Q 565 145 552 345 
+           Q 535 260 485 235 Q 440 200 400 205 
+           Q 360 200 315 235 Q 265 260 248 345 Z"
+        fill="#F9E08D" stroke="#000" stroke-width="6"/>
+  <path d="M 248 345 Q 265 260 315 235" fill="none" stroke="#000" stroke-width="4"/>
+  <path d="M 552 345 Q 535 260 485 235" fill="none" stroke="#000" stroke-width="4"/>
+
+  <!-- Sunglasses -->
+  <rect x="282" y="325" width="115" height="72" rx="32" fill="#000"/>
+  <rect x="403" y="325" width="115" height="72" rx="32" fill="#000"/>
+  <rect x="397" y="350" width="6" height="12" fill="#000"/>
+  <rect x="295" y="335" width="45" height="16" rx="8" fill="#FFFFFF" opacity="0.35"/>
+  <rect x="416" y="335" width="45" height="16" rx="8" fill="#FFFFFF" opacity="0.35"/>
+
+  <!-- Nose -->
+  <path d="M 400 405 Q 388 445 410 455 Q 420 460 425 450" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Mouth behind burger -->
+  <ellipse cx="400" cy="505" rx="48" ry="20" fill="#6E1423" stroke="#000" stroke-width="4"/>
+
+  <!-- Hands -->
+  <ellipse cx="248" cy="585" rx="58" ry="38" fill="#FFE6C7" stroke="#000" stroke-width="5"/>
+  <ellipse cx="552" cy="585" rx="58" ry="38" fill="#FFE6C7" stroke="#000" stroke-width="5"/>
+
+  <!-- Hamburger -->
+  <g stroke="#000" stroke-width="5">
+    <!-- Top Bun with bite -->
+    <path d="M 250 525 A 150 115 0 0 1 545 525 L 515 525 Q 520 505 500 500 Q 485 485 470 505 L 250 525 Z" fill="#FFC75F"/>
+    
+    <!-- Sesame Seeds -->
+    <g fill="#FFF" stroke="none">
+      <ellipse cx="330" cy="455" rx="10" ry="6" transform="rotate(-20 330 455)"/>
+      <ellipse cx="400" cy="435" rx="10" ry="6" transform="rotate(10 400 435)"/>
+      <ellipse cx="470" cy="455" rx="10" ry="6" transform="rotate(25 470 455)"/>
+      <ellipse cx="370" cy="485" rx="10" ry="6" transform="rotate(-10 370 485)"/>
+      <ellipse cx="440" cy="485" rx="10" ry="6" transform="rotate(15 440 485)"/>
+    </g>
+
+    <!-- Lettuce -->
+    <path d="M 250 525 Q 275 545 300 525 Q 325 550 350 525 Q 375 550 400 525 Q 425 550 450 525 Q 475 550 500 525 Q 525 545 550 525 L 550 545 L 250 545 Z" fill="#3EBD55"/>
+
+    <!-- Tomato -->
+    <rect x="270" y="545" width="260" height="28" rx="8" fill="#E63946"/>
+
+    <!-- Cheese -->
+    <polygon points="270,573 530,573 530,595 490,595 480,615 450,595 410,595 400,618 370,595 330,595 320,612 290,595 270,595" fill="#FFD60A"/>
+
+    <!-- Patty -->
+    <rect x="268" y="615" width="264" height="36" rx="12" fill="#7B4B2A"/>
+
+    <!-- Bottom Bun -->
+    <path d="M 268 651 L 532 651 L 532 668 Q 532 698 502 698 L 298 698 Q 268 698 268 668 Z" fill="#FFC75F"/>
+  </g>
+
+  <!-- Caption -->
+  <text x="400" y="765" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="36" font-weight="900" fill="#000" letter-spacing="3">WARHOL'S LUNCH</text>
+</svg>

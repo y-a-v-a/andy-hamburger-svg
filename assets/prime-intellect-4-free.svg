@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <pattern id="halftone" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="4" fill="#ff4f9a" fill-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="#f7d94b"/>
+  <rect width="800" height="800" fill="url(#halftone)"/>
+
+  <!-- Turtleneck / shoulders -->
+  <path d="M 230 500 L 570 500 L 640 800 L 160 800 Z" fill="#121212" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="378" y="430" width="44" height="70" fill="#f6d5c0" stroke="#000" stroke-width="4"/>
+
+  <!-- Face -->
+  <ellipse cx="400" cy="300" rx="105" ry="145" fill="#f6d5c0" stroke="#000" stroke-width="4"/>
+
+  <!-- Cheek shading (silkscreen style) -->
+  <circle cx="330" cy="340" r="26" fill="#ff8fab" fill-opacity="0.45"/>
+  <circle cx="470" cy="340" r="26" fill="#ff8fab" fill-opacity="0.45"/>
+
+  <!-- The famous white wig -->
+  <path d="M 280 250 C 245 150 265 70 400 55 C 535 70 555 150 520 250 C 535 290 520 330 470 330 L 330 330 C 280 330 265 290 280 250 Z" fill="#ffffff" stroke="#000" stroke-width="4"/>
+  <ellipse cx="268" cy="332" rx="22" ry="38" fill="#ffffff" stroke="#000" stroke-width="4"/>
+  <ellipse cx="532" cy="332" rx="22" ry="38" fill="#ffffff" stroke="#000" stroke-width="4"/>
+  <!-- wispy strands -->
+  <path d="M 300 320 Q 288 365 294 410" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+  <path d="M 340 322 Q 332 370 338 415" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+  <path d="M 380 320 Q 374 368 380 412" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+  <path d="M 420 320 Q 426 368 420 412" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+  <path d="M 460 322 Q 468 370 462 415" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+  <path d="M 500 320 Q 512 365 506 410" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+
+  <!-- Eyebrows -->
+  <path d="M 318 268 Q 348 254 384 268" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 416 268 Q 452 254 482 268" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Glasses -->
+  <circle cx="352" cy="292" r="34" fill="#cfe8f7" fill-opacity="0.85" stroke="#000" stroke-width="9"/>
+  <circle cx="448" cy="292" r="34" fill="#cfe8f7" fill-opacity="0.85" stroke="#000" stroke-width="9"/>
+  <rect x="390" y="285" width="20" height="8" fill="#000" stroke="#000" stroke-width="2"/>
+  <circle cx="352" cy="292" r="5" fill="#000"/>
+  <circle cx="448" cy="292" r="5" fill="#000"/>
+
+  <!-- Nose -->
+  <path d="M 400 300 L 396 348" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="383" cy="356" r="5" fill="#f6d5c0" stroke="#000" stroke-width="3"/>
+  <circle cx="417" cy="356" r="5" fill="#f6d5c0" stroke="#000" stroke-width="3"/>
+
+  <!-- Open mouth, mid-bite -->
+  <path d="M 332 400 Q 400 430 468 400 L 468 420 Q 400 448 332 420 Z" fill="#4a1f1f" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 332 400 Q 400 385 468 400" fill="none" stroke="#e08090" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- ===== HAMBURGER (rotated, pressed into the bite) ===== -->
+  <g transform="rotate(-8 400 440)">
+    <!-- top bun -->
+    <path d="M 290 385 C 290 330 330 298 400 298 C 470 298 510 330 510 385 L 510 435 L 290 435 Z" fill="#f2b144" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+    <!-- sesame seeds -->
+    <ellipse cx="330" cy="322" rx="6" ry="3.5" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <ellipse cx="375" cy="312" rx="6" ry="3.5" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <ellipse cx="425" cy="312" rx="6" ry="3.5" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <ellipse cx="470" cy="322" rx="6" ry="3.5" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <ellipse cx="352" cy="340" rx="5" ry="3" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <ellipse cx="448" cy="340" rx="5" ry="3" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <ellipse cx="400" cy="330" rx="6" ry="3.5" fill="#fff7e8" stroke="#000" stroke-width="1"/>
+    <!-- ketchup drip -->
+    <path d="M 440 320 Q 452 350 438 380" fill="none" stroke="#e53935" stroke-width="7" stroke-linecap="round"/>
+    <!-- lettuce -->
+    <path d="M 275 432 Q 320 416 360 434 Q 400 446 440 434 Q 480 418 525 432 L 525 462 Q 470 448 400 466 Q 330 448 275 462 Z" fill="#4caf50" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+    <!-- tomato -->
+    <ellipse cx="400" cy="472" rx="100" ry="17" fill="#e53935" stroke="#000" stroke-width="4"/>
+    <path d="M 300 472 Q 400 484 500 472" fill="none" stroke="#9e0000" stroke-width="3"/>
+    <!-- patty -->
+    <ellipse cx="400" cy="505" rx="95" ry="25" fill="#5a3820" stroke="#000" stroke-width="4"/>
+    <path d="M 315 505 Q 400 518 485 505" fill="none" stroke="#3a2414" stroke-width="4"/>
+    <!-- melting cheese drips -->
+    <path d="M 315 500 Q 300 530 308 555" fill="#ffd93d" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 485 500 Q 500 530 492 555" fill="#ffd93d" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+    <!-- bottom bun -->
+    <path d="M 300 518 C 300 560 340 578 400 578 C 460 578 500 560 500 518 L 500 495 L 300 495 Z" fill="#e8a83c" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Hands gripping the burger -->
+  <path d="M 246 470 C 234 420 256 398 288 408 C 312 416 306 444 296 468 C 288 492 268 505 250 498 C 238 493 236 478 246 470 Z" fill="#f6d5c0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 554 470 C 566 420 544 398 512 408 C 488 416 494 444 504 468 C 512 492 532 505 550 498 C 562 493 564 478 554 470 Z" fill="#f6d5c0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- thumb-ish bumps -->
+  <ellipse cx="262" cy="452" rx="14" ry="10" fill="#f6d5c0" stroke="#000" stroke-width="4" transform="rotate(-20 262 452)"/>
+  <ellipse cx="538" cy="452" rx="14" ry="10" fill="#f6d5c0" stroke="#000" stroke-width="4" transform="rotate(20 538 452)"/>
+</svg>
