@@ -10,8 +10,10 @@
 //   FORCE               if "1", regenerate even when the output already exists
 //   ONLY                comma-separated substrings; only models whose id matches
 //                       at least one are queried (e.g. ONLY=claude,gpt,llama)
-//   AUTO_SKIP           if "0", don't add models that return a 400, 403, 404,
-//                       429 or no <svg> to skip.json
+//   AUTO_SKIP           if "0", don't add models to skip.json or failures.json
+//   MAX_FAILURES        failed attempts (429, 5xx, timeout) before a model is
+//                       added to skip.json (default 2)
+//   VERBOSE             if "1", list every skipped model and why
 //
 // Args:
 //   --add-skip <id>     add a model id to skip.json and exit (repeatable)
@@ -24,7 +26,8 @@ const ROOT = __dirname;
 const ASSETS = path.join(ROOT, "assets");
 const REJECTED = path.join(ROOT, "rejected");
 const SKIP_FILE = path.join(ROOT, "skip.json");
-const AUTO_SKIP_STATUSES = new Set([400, 403, 404, 429]);
+const FAILURES_FILE = path.join(ROOT, "failures.json");
+const AUTO_SKIP_STATUSES = new Set([400, 403, 404]);
 
 // `--add-skip <id>` (repeatable, or --add-skip=<id>) appends model ids to
 // skip.json, keeping it sorted and deduplicated, then exits.
@@ -36,9 +39,13 @@ if (argv.includes("--help") || argv.includes("-h")) {
 Asks every text->text model on OpenRouter to draw Andy Warhol eating a
 hamburger as an SVG, and saves the first <svg>...</svg> block in each
 response to assets/<slug>.svg. Models that already have an SVG, are
-listed in skip.json, have a rejected SVG in rejected/, or have a ":batch"
-suffix are skipped. Models that return a 400, 403, 404, 429 or no <svg>
-are added to skip.json.
+listed in skip.json, have a rejected SVG in rejected/, have a ":batch"
+suffix, or are a "-latest" alias are skipped. Models that return a 400,
+403, 404 or no <svg> are added to skip.json. A 429 (paid model), 5xx or
+timeout is counted in failures.json; after MAX_FAILURES of those without
+a success in between, the model is added to skip.json. A 429 on a ":free"
+model means the account's free-model limit is reached: the other ":free"
+models are left for a later run.
 
 Options:
   --add-skip <id>     add a model id to skip.json and exit (repeatable,
@@ -53,9 +60,10 @@ Environment variables:
   ONLY                comma-separated substrings; only models whose id
                       matches at least one are queried (e.g. ONLY=claude,gpt)
   SKIP                comma-separated model ids to skip for this run only
-  AUTO_SKIP=0         don't add models that return a 400, 403, 404, 429 or
-                      no <svg> to skip.json
-  DRY=1              list which models would be queried, without calling them
+  AUTO_SKIP=0         don't add models to skip.json or failures.json
+  MAX_FAILURES        failed attempts before a model is skipped (default 2)
+  DRY=1               list which models would be queried, without calling them
+  VERBOSE=1           list every skipped model and why
   TIMEOUT             request timeout in seconds (default 180)
   SLEEP               pause between requests in seconds (default 2)
 
@@ -245,59 +253,134 @@ function extractSvg(text) {
 }
 
 const DRY = process.env.DRY === "1";
+const VERBOSE = process.env.VERBOSE === "1";
+const MAX_FAILURES = Number(process.env.MAX_FAILURES ?? 2);
+
+const isLatestAlias = (id) => /-latest(:|$)/i.test(id);
+const isFree = (id) => id.endsWith(":free");
+
+function skipReason(id, existing, claimed) {
+  if (SKIP.has(id)) return ["skip-list"];
+  if (id.endsWith(":batch")) return ["batch"];
+  if (isLatestAlias(id)) return ["latest"];
+  const slug = canonicalSlug(id);
+  if (claimed.has(slug)) return ["duplicate", `same file as ${claimed.get(slug)}`];
+  const hit = !FORCE && existingFor(id, existing);
+  if (hit) return ["existing", `matches ${hit}`];
+  return null;
+}
+
+function plan(models, existing) {
+  const skipped = { "skip-list": [], batch: [], latest: [], existing: [], duplicate: [] };
+  const claimed = new Map();
+  const queue = [];
+  for (const m of models) {
+    const reason = skipReason(m.id, existing, claimed);
+    if (reason) {
+      skipped[reason[0]].push(reason[1] ? `${m.id} (${reason[1]})` : m.id);
+      continue;
+    }
+    claimed.set(canonicalSlug(m.id), m.id);
+    queue.push(m.id);
+  }
+  return { skipped, queue };
+}
+
+const readFailures = () =>
+  fs.existsSync(FAILURES_FILE) ? JSON.parse(fs.readFileSync(FAILURES_FILE, "utf8")) : {};
+
+function writeFailures(failures) {
+  const sorted = Object.fromEntries(Object.entries(failures).sort(([a], [b]) => a.localeCompare(b)));
+  fs.writeFileSync(FAILURES_FILE, JSON.stringify(sorted, null, 2) + "\n");
+}
+
+function clearFailure(id) {
+  const failures = readFailures();
+  if (!(id in failures)) return;
+  delete failures[id];
+  writeFailures(failures);
+}
+
+const isRetryable = (err) => err.status === 429 || err.status >= 500 || err.name === "TimeoutError";
 
 (async () => {
   const existing = buildExistingIndex();
   const models = (await listModels())
     .filter(isTextToText)
     .filter((m) => !ONLY.length || ONLY.some((s) => m.id.toLowerCase().includes(s)));
+  const { skipped, queue } = plan(models, existing);
 
-  console.log(`${models.length} text->text models match`);
+  const counts = Object.entries(skipped)
+    .filter(([, ids]) => ids.length)
+    .map(([reason, ids]) => `${ids.length} ${reason}`)
+    .join(", ");
+  console.log(`${models.length} text->text models match, skipped: ${counts || "none"}`);
+  console.log(`${queue.length} candidate(s), asking up to ${LIMIT}`);
+  if (VERBOSE) {
+    for (const [reason, ids] of Object.entries(skipped)) {
+      for (const id of ids) console.log(`  skip [${reason}] ${id}`);
+    }
+  }
 
   let done = 0;
   let saved = 0;
   let autoSkipped = 0;
+  let freeLimitReached = false;
   const autoSkip = (id, reason) => {
-    if (!AUTO_SKIP || !addToSkipFile([id]).length) return;
+    if (!AUTO_SKIP) return;
+    clearFailure(id);
+    if (!addToSkipFile([id]).length) return;
     autoSkipped++;
     console.log(`  added ${id} to skip.json (${reason})`);
   };
-  for (const m of models) {
+  const recordFailure = (id, reason) => {
+    if (!AUTO_SKIP) return;
+    const failures = readFailures();
+    const count = (failures[id]?.count ?? 0) + 1;
+    if (count >= MAX_FAILURES) {
+      autoSkip(id, `${count} failures, last: ${reason}`);
+      return;
+    }
+    failures[id] = { count, last: reason };
+    writeFailures(failures);
+    console.log(`  failure ${count}/${MAX_FAILURES} recorded in failures.json`);
+  };
+
+  for (const id of queue) {
     if (done >= LIMIT) break;
-    if (SKIP.has(m.id)) {
-      console.log(`skip ${m.id} (skip-list)`);
+    if (freeLimitReached && isFree(id)) {
+      console.log(`skip ${id} (free-model limit reached)`);
       continue;
     }
-    if (m.id.endsWith(":batch")) {
-      console.log(`skip ${m.id} (batch model)`);
-      continue;
-    }
-    const hit = !FORCE && existingFor(m.id, existing);
-    if (hit) {
-      console.log(`skip ${m.id} (matches ${hit})`);
-      continue;
-    }
-    const out = outPath(m.id);
+    const out = outPath(id);
     done++;
     if (DRY) {
-      console.log(`[${done}/${LIMIT}] ${m.id} -> ${path.relative(ROOT, out)} (dry)`);
+      console.log(`[${done}/${LIMIT}] ${id} -> ${path.relative(ROOT, out)} (dry)`);
       continue;
     }
-    process.stdout.write(`[${done}/${LIMIT}] ${m.id} -> ${path.basename(out)} ... `);
+    process.stdout.write(`[${done}/${LIMIT}] ${id} -> ${path.basename(out)} ... `);
     try {
-      const text = await ask(m.id);
+      const text = await ask(id);
       const svg = extractSvg(text);
       if (!svg) {
         console.log("no <svg> in response");
-        autoSkip(m.id, "no <svg>");
+        autoSkip(id, "no <svg>");
       } else {
         fs.writeFileSync(out, svg);
         saved++;
+        clearFailure(id);
         console.log(`saved ${path.relative(ROOT, out)}`);
       }
     } catch (err) {
       console.log(`error: ${err.message}`);
-      if (AUTO_SKIP_STATUSES.has(err.status)) autoSkip(m.id, String(err.status));
+      if (err.status === 429 && isFree(id)) {
+        freeLimitReached = true;
+        console.log("  free-model limit reached, other :free models are left for a later run");
+      } else if (AUTO_SKIP_STATUSES.has(err.status)) {
+        autoSkip(id, String(err.status));
+      } else if (isRetryable(err)) {
+        recordFailure(id, err.message);
+      }
     }
     if (done < LIMIT) await sleep(SLEEP_MS);
   }

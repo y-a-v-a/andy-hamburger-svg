@@ -14,7 +14,9 @@ Inspired by Simon Willison's [pelican on a bicycle](https://simonwillison.net/20
 
 ## Generating SVGs
 
-`generate-svgs.js` sends the prompt to every text-to-text model on [OpenRouter](https://openrouter.ai) and saves the first `<svg>…</svg>` block from each response to `assets/<slug>.svg`. It skips a model if it already has an SVG in `assets/` or `rejected/`, is listed in `skip.json`, or has a `:batch` suffix. A model that returns a 400, 403, 404, 429 (rate limited) or a response without an `<svg>` is added to `skip.json`, so later runs skip it. Timeouts, 5xx errors, 401 and 402 are not, because they are usually temporary or caused by your own key or credit.
+`generate-svgs.js` sends the prompt to every text-to-text model on [OpenRouter](https://openrouter.ai) and saves the first `<svg>…</svg>` block from each response to `assets/<slug>.svg`. Before sending any request, it sorts out the models to skip: those that already have an SVG in `assets/` or `rejected/`, are listed in `skip.json`, have a `:batch` suffix, or are a `-latest` alias (such as `~openai/gpt-mini-latest`, which points to whatever model is newest). It also skips a model that would write to the same file as another model in the queue. It prints how many models were skipped for each reason, and asks up to `LIMIT` of the rest.
+
+A model that returns a 400, 403, 404 or a response without an `<svg>` is added to `skip.json`, so later runs skip it. A 429 (rate limited), 5xx error or timeout may be temporary, so it is counted in `failures.json` with the last error. After `MAX_FAILURES` of those without a success in between, the model is added to `skip.json`. A 429 on a `:free` model usually means your account reached [OpenRouter's free-model limit](https://openrouter.ai/docs/api-reference/limits), which applies to all free models together. It is not counted against that model, and the other `:free` models are left for a later run. 401, 402 and network errors are not counted, because they are caused by your own key, credit or connection.
 
 ```sh
 node generate-svgs.js [options]
@@ -37,7 +39,9 @@ node generate-svgs.js [options]
 | `FORCE`              | —              | Set to `1` to regenerate even when an SVG already exists.                                    |
 | `ONLY`               | —              | Comma-separated substrings. Only models whose id contains at least one of them are queried.  |
 | `SKIP`               | —              | Comma-separated model ids to skip for this run only.                                         |
-| `AUTO_SKIP`          | —              | Set to `0` to stop adding models that return a 400, 403, 404, 429 or no `<svg>` to `skip.json`. |
+| `AUTO_SKIP`          | —              | Set to `0` to stop adding models to `skip.json` and `failures.json`.                       |
+| `MAX_FAILURES`       | `2`            | Number of failed attempts (429, 5xx, timeout) before a model is added to `skip.json`.       |
+| `VERBOSE`            | —              | Set to `1` to list every skipped model and why.                                             |
 | `DRY`                | —              | Set to `1` to list which models would be queried, without calling them.                      |
 | `TIMEOUT`            | `180`          | Request timeout in seconds.                                                                  |
 | `SLEEP`              | `2`            | Pause between requests in seconds.                                                           |
@@ -60,11 +64,11 @@ OPENROUTER_API_KEY=... npm run pipeline
 
 This runs the following steps in order:
 
-1. Checks that you are on `main` and that `assets/`, `index.html` and `skip.json` have no uncommitted changes, then fetches and fast-forwards `main` to `origin/main`. The pipeline stops if any check fails.
+1. Checks that you are on `main` and that `assets/`, `index.html`, `skip.json` and `failures.json` have no uncommitted changes, then fetches and fast-forwards `main` to `origin/main`. The pipeline stops if any check fails.
 2. `generate-svgs.js` queries 10 models (override with `LIMIT`; the other environment variables above also apply).
 3. `validate-svgs.js --fix --reject` checks each new SVG and tries these mechanical repairs on invalid ones: add a missing `xmlns` or `xmlns:xlink` declaration to the root `<svg>`, remove attributes without a value, keep only the last of duplicate attributes, escape a stray `&`, and replace common HTML entities such as `&nbsp;` with numeric ones. A file is only rewritten when the repaired version is valid. Otherwise the original is moved to `rejected/` (ignored by git) and its errors are added to `rejected/rejected.log`, so you can review it by hand. A rejected model is not added to `skip.json`, but it is not asked again while its SVG is in `rejected/`. Move a repaired file to `assets/`, or delete it to try that model again.
 4. `update-svgs.sh` updates the SVG list in `index.html`.
-5. The new SVGs, `index.html` and `skip.json` (when models were added to it) are committed as "adds new svgs", or "updates skip list" when there are no new SVGs. Anything else you had changed or staged is left out of the commit.
+5. The new SVGs, `index.html`, `skip.json` and `failures.json` (when they changed) are committed as "adds new svgs", or "updates skip list" when there are no new SVGs. Anything else you had changed or staged is left out of the commit.
 6. The commit is pushed to `origin/main`. If the push fails, the commit stays local and you can push it yourself.
 
 An SVG is valid when it is well-formed XML, every namespace prefix (such as `xlink:`) is declared, and the root is `<svg>` in the `http://www.w3.org/2000/svg` namespace. These are the requirements for `index.html` to render it through `<object type="image/svg+xml">`.

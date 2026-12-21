@@ -2,7 +2,8 @@
 // Runs the full flow on main: fast-forward to origin/main, generate SVGs
 // (LIMIT models, default 10), validate the new ones (invalid files are moved
 // to rejected/ and logged in rejected/rejected.log), update index.html, then
-// commit the new SVGs, index.html and skip.json and push to origin/main.
+// commit the new SVGs, index.html, skip.json and failures.json and push to
+// origin/main.
 
 const path = require("node:path");
 const { execFileSync } = require("node:child_process");
@@ -25,9 +26,9 @@ const untrackedSvgs = () =>
 const branch = git("rev-parse", "--abbrev-ref", "HEAD").trim();
 if (branch !== BRANCH) fail(`On branch "${branch}". Switch to ${BRANCH} first.`);
 
-const dirty = git("status", "--porcelain", "--", "assets", "index.html", "skip.json").trimEnd();
+const dirty = git("status", "--porcelain", "--", "assets", "index.html", "skip.json", "failures.json").trimEnd();
 if (dirty) {
-  fail(`Uncommitted changes in assets/, index.html or skip.json would end up in index.html or the commit. Commit or discard them first:\n${dirty}`);
+  fail(`Uncommitted changes in assets/, index.html, skip.json or failures.json would end up in index.html or the commit. Commit or discard them first:\n${dirty}`);
 }
 
 console.log(`Updating ${BRANCH} from origin/${BRANCH}...`);
@@ -53,7 +54,9 @@ if (valid.length) {
   run(path.join(ROOT, "update-svgs.sh"), []);
   paths.push("index.html");
 }
-if (git("status", "--porcelain", "--", "skip.json")) paths.push("skip.json");
+for (const file of ["skip.json", "failures.json"]) {
+  if (git("status", "--porcelain", "--", file)) paths.push(file);
+}
 
 if (rejected.length) {
   console.log(`\nRejected ${rejected.length} SVG(s), see rejected/rejected.log:\n  ${rejected.join("\n  ")}`);
