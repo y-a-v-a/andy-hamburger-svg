@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <title>Andy Warhol eating a hamburger</title>
+
+  <!-- Background -->
+  <rect width="600" height="700" fill="#d9d3c7"/>
+
+  <!-- Suit jacket -->
+  <path d="M90 600 Q100 410 220 370 L300 400 L380 370 Q500 410 510 600 Z" fill="#22242b"/>
+
+  <!-- Neck -->
+  <path d="M265 300 L265 385 Q300 410 335 385 L335 300 Z" fill="#e8c3ae"/>
+
+  <!-- Shirt, tie, lapels -->
+  <path d="M250 378 L300 405 L350 378 L330 520 L270 520 Z" fill="#f4f4f0"/>
+  <path d="M290 405 L310 405 L320 510 L300 535 L280 510 Z" fill="#111"/>
+  <path d="M250 375 L220 370 L245 450 L225 465 L285 560 Z" fill="#30333c"/>
+  <path d="M350 375 L380 370 L355 450 L375 465 L315 560 Z" fill="#30333c"/>
+
+  <!-- Wig, back layer -->
+  <path d="M205 270 Q175 130 270 95 Q370 60 415 150 Q440 215 405 310 L385 280 L215 285 L190 310 Z" fill="#c9c8c2"/>
+
+  <!-- Ears -->
+  <ellipse cx="215" cy="240" rx="16" ry="27" fill="#e8c3ae"/>
+  <ellipse cx="385" cy="240" rx="16" ry="27" fill="#e8c3ae"/>
+
+  <!-- Face -->
+  <path d="M220 200 Q225 125 300 125 Q380 125 380 205 Q385 290 345 335 Q300 375 255 335 Q215 290 220 200 Z" fill="#f1d1bd"/>
+
+  <!-- Wig, messy fringe -->
+  <path d="M208 245 Q185 140 250 105 L240 90 L280 100 L295 78 L315 98 L355 85 L352 105 Q420 125 395 245
+           L375 200 L370 165 L340 185 L345 155 Q300 195 245 205 L265 175 L230 208 L232 185 Z" fill="#e4e3dd"/>
+  <g stroke="#a9a8a1" stroke-width="2" fill="none">
+    <path d="M330 105 Q290 160 240 195"/>
+    <path d="M350 120 Q325 155 290 175"/>
+    <path d="M280 110 Q245 135 225 185"/>
+    <path d="M365 125 Q390 165 385 215"/>
+  </g>
+
+  <!-- Eyebrows -->
+  <path d="M243 215 Q262 206 282 214 M320 214 Q340 206 358 215" stroke="#9b8272" stroke-width="4" fill="none"/>
+
+  <!-- Eyes -->
+  <ellipse cx="263" cy="237" rx="7" ry="5" fill="#3b2f2a"/>
+  <ellipse cx="338" cy="237" rx="7" ry="5" fill="#3b2f2a"/>
+
+  <!-- Glasses -->
+  <g fill="#ffffff" fill-opacity="0.15" stroke="#8a6f5c" stroke-width="5">
+    <rect x="232" y="219" width="61" height="43" rx="17"/>
+    <rect x="307" y="219" width="61" height="43" rx="17"/>
+    <path d="M293 234 Q300 228 307 234 M232 232 L215 228 M368 232 L385 228" fill="none"/>
+  </g>
+
+  <!-- Nose -->
+  <path d="M298 240 Q295 268 286 283 Q298 294 312 283" stroke="#c99781" stroke-width="3" fill="none"/>
+
+  <!-- Mouth, open for a bite -->
+  <ellipse cx="300" cy="318" rx="25" ry="17" fill="#6d2e30"/>
+  <path d="M280 309 Q300 303 320 309 L318 314 Q300 310 282 314 Z" fill="#fff"/>
+
+  <!-- Table -->
+  <rect y="560" width="600" height="140" fill="#8b5a3c"/>
+  <rect y="560" width="600" height="12" fill="#a9734f"/>
+
+  <!-- Arm to the burger -->
+  <path d="M135 455 Q120 560 185 560 L260 405" stroke="#2b2e36" stroke-width="65" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Hamburger -->
+  <g transform="translate(300 355) rotate(-6)">
+    <!-- top bun with bite taken out -->
+    <path d="M-78 0 Q-75 -48 -22 -50 Q-18 -30 0 -34 Q15 -30 25 -48 Q76 -42 78 0 Z" fill="#d99440"/>
+    <g fill="#fbe8b5">
+      <ellipse cx="-52" cy="-24" rx="4" ry="2"/>
+      <ellipse cx="-30" cy="-35" rx="4" ry="2"/>
+      <ellipse cx="-20" cy="-15" rx="4" ry="2"/>
+      <ellipse cx="34" cy="-31" rx="4" ry="2"/>
+      <ellipse cx="52" cy="-16" rx="4" ry="2"/>
+      <ellipse cx="13" cy="-14" rx="4" ry="2"/>
+    </g>
+    <path d="M-82 0 Q-68 15 -54 3 Q-40 18 -24 4 Q-8 17 8 3 Q24 18 40 4 Q57 17 82 0 Z" fill="#62a23b"/>
+    <rect x="-74" y="7" width="148" height="10" rx="5" fill="#c9362b"/>
+    <path d="M-75 15 L75 15 L58 23 L45 36 L32 23 L-75 21 Z" fill="#f5be2e"/>
+    <rect x="-79" y="21" width="158" height="21" rx="10" fill="#633621"/>
+    <path d="M-76 42 L76 42 Q73 64 50 64 L-50 64 Q-73 64 -76 42 Z" fill="#c98235"/>
+  </g>
+
+  <!-- Hand holding the burger -->
+  <g fill="#f1d1bd" stroke="#c99781" stroke-width="2">
+    <ellipse cx="232" cy="405" rx="27" ry="23"/>
+    <rect x="232" y="387" width="44" height="15" rx="7"/>
+    <rect x="237" y="403" width="46" height="15" rx="7"/>
+    <rect x="236" y="419" width="40" height="14" rx="7"/>
+  </g>
+
+  <!-- Resting arm and hand -->
+  <path d="M465 460 Q500 570 390 575" stroke="#2b2e36" stroke-width="62" stroke-linecap="round" fill="none"/>
+  <ellipse cx="362" cy="577" rx="33" ry="21" fill="#f1d1bd"/>
+
+  <!-- Paper bag -->
+  <path d="M455 480 L470 492 L485 478 L500 492 L517 478 L532 492 L550 480 L558 625 L448 625 Z" fill="#c59a68"/>
+  <circle cx="502" cy="548" r="30" fill="#f4e3bd"/>
+  <text x="502" y="545" font-family="Arial Black, Arial" font-size="13" font-weight="bold" text-anchor="middle" fill="#c9362b">BURGER</text>
+  <text x="502" y="561" font-family="Arial Black, Arial" font-size="13" font-weight="bold" text-anchor="middle" fill="#c9362b">KING</text>
+
+  <!-- Ketchup bottle -->
+  <path d="M72 480 L98 480 L100 515 Q118 530 118 550 L118 630 Q85 642 52 630 L52 550 Q52 530 70 515 Z" fill="#b8241c"/>
+  <rect x="70" y="465" width="30" height="18" rx="3" fill="#eee"/>
+  <rect x="56" y="562" width="58" height="44" rx="6" fill="#f4eedc"/>
+  <text x="85" y="590" font-family="Georgia, serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#b8241c">HEINZ</text>
+
+  <!-- Caption -->
+  <text x="300" y="675" font-family="Courier New, monospace" font-size="22" text-anchor="middle" fill="#fff">"My name is Andy Warhol, and I just ate a hamburger."</text>
+</svg>

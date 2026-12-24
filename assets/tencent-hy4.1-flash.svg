@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Andy Warhol Eating a Hamburger</title>
+  <desc id="desc">A four-panel Pop Art screenprint featuring Andy Warhol with his signature silver wig and dark round glasses, taking a bite of a hamburger, rendered in bright misregistered CMYK-inspired color palettes with halftone shading.</desc>
+
+  <style>
+    /* Each panel defines its own ink palette via CSS custom properties */
+    .p1 {
+      --bg: #00d4ff; --skin: #fff2b2; --hair: #ff2a9d; --shirt: #141414;
+      --glasses: #141414; --lens: #00d4ff; --bun: #ff9500; --patty: #5a2a0c;
+      --lettuce: #39ff14; --cheese: #ffe600; --line: #141414;
+      --offset: #ff2a9d; --halftone: url(#ht1);
+    }
+    .p2 {
+      --bg: #ffe600; --skin: #ff99cc; --hair: #00e5ff; --shirt: #4a00e0;
+      --glasses: #141414; --lens: #ffe600; --bun: #ff3300; --patty: #2b00b8;
+      --lettuce: #00ff66; --cheese: #00ffff; --line: #141414;
+      --offset: #00e5ff; --halftone: url(#ht2);
+    }
+    .p3 {
+      --bg: #ff2a9d; --skin: #ccff00; --hair: #ff6600; --shirt: #0000cc;
+      --glasses: #0000cc; --lens: #ccff00; --bun: #ffe600; --patty: #141414;
+      --lettuce: #00ffff; --cheese: #ff3300; --line: #141414;
+      --offset: #ffe600; --halftone: url(#ht3);
+    }
+    .p4 {
+      --bg: #ff3300; --skin: #ffffff; --hair: #ffe600; --shirt: #141414;
+      --glasses: #ff3300; --lens: #ffffff; --bun: #00ffff; --patty: #141414;
+      --lettuce: #ccff00; --cheese: #ff2a9d; --line: #141414;
+      --offset: #0000cc; --halftone: url(#ht4);
+    }
+  </style>
+
+  <defs>
+    <!-- Halftone dot patterns (defined per-panel so they inherit correctly) -->
+    <pattern id="ht1" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="2" fill="#ff2a9d"/>
+    </pattern>
+    <pattern id="ht2" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="2" fill="#141414"/>
+    </pattern>
+    <pattern id="ht3" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="2" fill="#ffffff"/>
+    </pattern>
+    <pattern id="ht4" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="2" fill="#0000cc"/>
+    </pattern>
+
+    <!-- Outer silhouette used for the misregistered silkscreen ink bleed -->
+    <g id="silhouette">
+      <path d="M 95 400 L 115 295 Q 140 258 175 252 L 225 252 Q 260 258 285 295 L 305 400 Z"/>
+      <path d="M 145 155 Q 130 148 133 172 Q 137 188 148 182 Z"/>
+      <path d="M 255 155 Q 270 148 267 172 Q 263 188 252 182 Z"/>
+      <path d="M 145 118 C 145 72, 255 72, 255 118 C 262 150, 256 186, 236 216 C 220 238, 210 246, 200 246 C 190 246, 180 238, 164 216 C 144 186, 138 150, 145 118 Z"/>
+      <path d="M 125 165 C 102 125, 112 58, 175 42 C 222 30, 278 48, 288 95 C 296 128, 286 158, 276 172 C 276 140, 265 120, 250 115 L 236 100 L 215 116 L 195 90 L 170 116 L 150 100 L 135 138 Z"/>
+      <g transform="translate(295, 222) rotate(-25)">
+        <path d="M -44 -10 C -44 -50, 44 -50, 44 -10 Z"/>
+        <path d="M -42 10 Q 0 26 42 10 L 40 24 Q 0 38 -40 24 Z"/>
+        <path d="M 12 22 C 32 26, 48 42, 54 72 L 72 105 L 22 105 C 14 74, -2 42, 12 22 Z"/>
+      </g>
+    </g>
+
+    <!-- Master 400x400 artwork -->
+    <g id="art">
+      <!-- Background -->
+      <rect width="400" height="400" fill="var(--bg)"/>
+      <polygon points="0,0 140,0 0,140" fill="var(--halftone)"/>
+      <polygon points="400,400 260,400 400,260" fill="var(--halftone)"/>
+
+      <!-- Offset ink layer (screenprint misregistration) -->
+      <use href="#silhouette" x="7" y="6" fill="var(--offset)"/>
+
+      <!-- Turtleneck & Shoulders -->
+      <path d="M 95 400 L 115 295 Q 140 258 175 252 L 225 252 Q 260 258 285 295 L 305 400 Z" 
+            fill="var(--shirt)" stroke="var(--line)" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 178 225 L 178 265 Q 200 278 222 265 L 222 225 Z" 
+            fill="var(--skin)" stroke="var(--line)" stroke-width="4"/>
+      <path d="M 172 248 Q 200 262 228 248 L 232 282 Q 200 298 168 282 Z" 
+            fill="var(--shirt)" stroke="var(--line)" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 185 258 L 183 284 M 200 262 L 200 288 M 215 258 L 217 284" 
+            stroke="var(--offset)" stroke-width="2" opacity="0.6"/>
+
+      <!-- Ears -->
+      <path d="M 145 155 Q 130 148 133 172 Q 137 188 148 182 Z" fill="var(--skin)" stroke="var(--line)" stroke-width="4"/>
+      <path d="M 255 155 Q 270 148 267 172 Q 263 188 252 182 Z" fill="var(--skin)" stroke="var(--line)" stroke-width="4"/>
+
+      <!-- Face -->
+      <path d="M 145 118 C 145 72, 255 72, 255 118 C 262 150, 256 186, 236 216 C 220 238, 210 246, 200 246 C 190 246, 180 238, 164 216 C 144 186, 138 150, 145 118 Z" 
+            fill="var(--skin)" stroke="var(--line)" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Cheek halftone shadows -->
+      <path d="M 146 175 Q 155 210 180 228 Q 158 225 145 195 Z" fill="var(--halftone)"/>
+      <path d="M 254 175 Q 245 210 225 225 Q 245 220 255 195 Z" fill="var(--halftone)"/>
+
+      <!-- Iconic swept silver wig -->
+      <path d="M 125 165 C 102 125, 112 58, 175 42 C 222 30, 278 48, 288 95 C 296 128, 286 158, 276 172 C 276 140, 265 120, 250 115 L 236 100 L 215 116 L 195 90 L 170 116 L 150 100 L 135 138 Z" 
+            fill="var(--hair)" stroke="var(--line)" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 155 70 Q 180 55 210 60 M 235 65 Q 260 70 270 95 M 130 120 Q 125 140 135 155" 
+            fill="none" stroke="var(--line)" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+
+      <!-- Round dark glasses -->
+      <circle cx="172" cy="162" r="27" fill="var(--glasses)" stroke="var(--line)" stroke-width="5"/>
+      <circle cx="228" cy="162" r="27" fill="var(--glasses)" stroke="var(--line)" stroke-width="5"/>
+      <path d="M 199 157 Q 200 152 201 157" fill="none" stroke="var(--line)" stroke-width="5"/>
+      <line x1="145" y1="158" x2="132" y2="153" stroke="var(--line)" stroke-width="4"/>
+      <line x1="255" y1="158" x2="268" y2="153" stroke="var(--line)" stroke-width="4"/>
+      <!-- Lens reflections -->
+      <path d="M 158 148 L 168 138 M 163 153 L 174 142" stroke="var(--lens)" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M 214 148 L 224 138 M 219 153 L 230 142" stroke="var(--lens)" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Nose & Open Mouth -->
+      <path d="M 200 165 L 194 194 Q 198 200 207 195" fill="none" stroke="var(--line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 184 216 Q 204 207 223 219 Q 213 235 192 230 Z" fill="var(--line)"/>
+      <path d="M 190 216 Q 205 211 219 219 Q 205 219 190 216 Z" fill="var(--skin)"/>
+      <!-- Flying crumbs -->
+      <polygon points="232,212 237,208 236,215" fill="var(--bun)"/>
+      <polygon points="240,226 245,224 243,230" fill="var(--bun)"/>
+
+      <!-- Hamburger & Hand -->
+      <g transform="translate(295, 222) rotate(-25)">
+        <path d="M -42 10 Q 0 26 42 10 L 40 24 Q 0 38 -40 24 Z" 
+              fill="var(--bun)" stroke="var(--line)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -46 -2 Q 0 12 46 -2 L 44 12 Q 0 26 -44 12 Z" 
+              fill="var(--patty)" stroke="var(--line)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -42 -6 L 42 -6 L 28 16 L 8 0 L -12 20 L -30 0 Z" 
+              fill="var(--cheese)" stroke="var(--line)" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M -48 -10 Q -38 -22 -28 -10 Q -18 -22 -8 -10 Q 2 -22 12 -10 Q 22 -22 32 -10 Q 42 -22 48 -10 L 46 -2 Q 0 10 -46 -2 Z" 
+              fill="var(--lettuce)" stroke="var(--line)" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M -44 -10 C -44 -50, 44 -50, 44 -10 Z" 
+              fill="var(--bun)" stroke="var(--line)" stroke-width="4" stroke-linejoin="round"/>
+        
+        <!-- Sesame seeds -->
+        <ellipse cx="-12" cy="-32" rx="3.5" ry="1.8" transform="rotate(-20 -12 -32)" fill="var(--bg)"/>
+        <ellipse cx="8" cy="-38" rx="3.5" ry="1.8" transform="rotate(15 8 -38)" fill="var(--bg)"/>
+        <ellipse cx="24" cy="-26" rx="3.5" ry="1.8" transform="rotate(-35 24 -26)" fill="var(--bg)"/>
+        <ellipse cx="2" cy="-24" rx="3.5" ry="1.8" transform="rotate(30 2 -24)" fill="var(--bg)"/>
+        <ellipse cx="-25" cy="-20" rx="3.5" ry="1.8" transform="rotate(10 -25 -20)" fill="var(--bg)"/>
+
+        <!-- Bite cutouts (punched out using the panel's background color) -->
+        <circle cx="-40" cy="-22" r="17" fill="var(--bg)"/>
+        <circle cx="-46" cy="0" r="11" fill="var(--bg)"/>
+        <path d="M -32 -34 A 17 17 0 0 1 -25 -8" fill="none" stroke="var(--halftone)" stroke-width="4"/>
+
+        <!-- Hand & thumb -->
+        <path d="M 12 22 C 32 26, 48 42, 54 72 L 72 105 L 22 105 C 14 74, -2 42, 12 22 Z" 
+              fill="var(--skin)" stroke="var(--line)" stroke-width="4.5" stroke-linejoin="round"/>
+        <path d="M -16 8 Q -2 23 20 19 Q 30 15 26 4 Q 10 9 -6 -4 Z" 
+              fill="var(--skin)" stroke="var(--line)" stroke-width="4.5" stroke-linejoin="round"/>
+        <path d="M 22 48 Q 36 52 46 62 M 28 68 Q 42 72 50 80" 
+              fill="none" stroke="var(--line)" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 2x2 Pop Art Grid -->
+  <g class="p1"><use href="#art" x="0" y="0"/></g>
+  <g class="p2"><use href="#art" x="400" y="0"/></g>
+  <g class="p3"><use href="#art" x="0" y="400"/></g>
+  <g class="p4"><use href="#art" x="400" y="400"/></g>
+
+  <!-- Screenprint sheet borders / gutters -->
+  <rect x="2" y="2" width="796" height="796" fill="none" stroke="#141414" stroke-width="4"/>
+  <line x1="400" y1="0" x2="400" y2="800" stroke="#141414" stroke-width="4"/>
+  <line x1="0" y1="400" x2="800" y2="400" stroke="#141414" stroke-width="4"/>
+</svg>
